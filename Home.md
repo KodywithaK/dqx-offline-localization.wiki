@@ -1,0 +1,78 @@
+# Story
+
+ ## Story of Ship Shapers
+  ### Cutscenes
+   - eventTextCsZ21Client.win32.json
+   - eventTextCsZ31Client.win32.json
+   - eventTextCsZ41Client.win32.json
+  ### Dialog
+   -
+
+ ## Story of Grand Titus
+  ### Cutscenes
+   - eventTextCsY22Client.json
+   - eventTextCsY32Client.json
+  ### Dialog
+   -
+
+ ## 3 Butterflies
+  ### Cutscenes
+   - eventTextCsN12Client.win32.json
+  ### Dialog
+   - eventTextIeR2SanmGatefServer.win32
+
+ ## Story of Melsandy
+  ### Cutscenes
+   - eventTextCsN22Client.win32.json
+  ### Dialog
+   -
+
+ ## Story of Celed
+  ### Cutscenes
+   - eventTextCsN32Client.win32.json
+  ### Dialog
+   -
+
+ ## Story of Arahaghiro
+  ### Cutscenes
+   - eventTextCsN42Client.win32.json
+  ### Dialog
+   -
+
+ ## Story of Gran Zedora
+  ### Cutscenes
+   - eventTextCsN52Client.win32.json 
+   - eventTextCsN62Client.win32.json 
+   - eventTextCsN72Client.win32.json 
+  ### Dialog
+   - eventTextIeR2GranTownfServer.win32
+   - eventTextIeR2GramBrgr1Server.win32.json
+   - eventTextIeR2GramCstr1Server.win32.json
+   - eventTextIeR2GramTowr1Server.win32.json
+
+ ## 重なりし運命の大地のおはなし
+  ### Cutscenes
+   - eventTextCsS12Client.win32.json
+  ### Dialog
+   - eventTextIeR2GranCastrServer.win32.json
+
+ ## 
+  ### Cutscenes
+   -
+  ### Dialog
+   -
+
+---
+# Substory
+
+---
+# Vocations
+ ## Warrior (134-137)
+  ### Cutscenes
+   - eventTextCsJq10011Client.win32.json
+   - eventTextCsJq10012Client.win32.json
+   - eventTextCsJq10013Client.win32.json
+   - eventTextCsJq10014Client.win32.json
+  ### Dialog
+   - eventTextIeO2GlenTownServer.win32.json
+   - eventTextIeO2BecoDungServer.win32.json
