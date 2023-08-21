@@ -56,6 +56,13 @@
   ### Dialog
    - eventTextIeR2GranCastrServer.win32.json
 
+## Story of True Melsandy Village
+  ### Cutscenes
+   - eventTextCsMq2001hClient.win32.json
+   - eventTextCsMq20011Client.win32.json
+  ### Dialog
+   - eventTextIeR3MelsTownrServer.win32.json
+
  ## 
   ### Cutscenes
    -
