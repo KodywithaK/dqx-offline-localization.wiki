@@ -1,85 +1,93 @@
 # Story
 
  ## Story of Ship Shapers
-  ### Cutscenes
+  #### Cutscenes
    - eventTextCsZ21Client.win32.json
    - eventTextCsZ31Client.win32.json
    - eventTextCsZ41Client.win32.json
-  ### Dialog
+  #### Dialog
    -
 
  ## Story of Grand Titus
-  ### Cutscenes
+  #### Cutscenes
    - eventTextCsY22Client.json
    - eventTextCsY32Client.json
-  ### Dialog
+  #### Dialog
    -
 
  ## 3 Butterflies
-  ### Cutscenes
+  #### Cutscenes
    - eventTextCsN12Client.win32.json
-  ### Dialog
+  #### Dialog
    - eventTextIeR2SanmGatefServer.win32
 
  ## Story of Melsandy
-  ### Cutscenes
+  #### Cutscenes
    - eventTextCsN22Client.win32.json
-  ### Dialog
+  #### Dialog
    -
 
  ## Story of Celed
-  ### Cutscenes
+  #### Cutscenes
    - eventTextCsN32Client.win32.json
-  ### Dialog
+  #### Dialog
    -
 
  ## Story of Arahaghiro
-  ### Cutscenes
+  #### Cutscenes
    - eventTextCsN42Client.win32.json
-  ### Dialog
+  #### Dialog
    -
 
  ## Story of Gran Zedora
-  ### Cutscenes
+  #### Cutscenes
    - eventTextCsN52Client.win32.json 
    - eventTextCsN62Client.win32.json 
    - eventTextCsN72Client.win32.json 
-  ### Dialog
+  #### Dialog
    - eventTextIeR2GranTownfServer.win32
    - eventTextIeR2GramBrgr1Server.win32.json
    - eventTextIeR2GramCstr1Server.win32.json
    - eventTextIeR2GramTowr1Server.win32.json
 
  ## 重なりし運命の大地のおはなし
-  ### Cutscenes
+  #### Cutscenes
    - eventTextCsS12Client.win32.json
-  ### Dialog
+  #### Dialog
    - eventTextIeR2GranCastrServer.win32.json
 
 ## Story of True Melsandy Village
-  ### Cutscenes
+  ##### Cutscenes
    - eventTextCsMq2001hClient.win32.json
    - eventTextCsMq20011Client.win32.json
-  ### Dialog
+   - eventTextCsMq20012Client.win32.json
+   - eventTextCsMq20013Client.win32.json
+   - eventTextCsMq20014Client.win32.json
+  ##### Dialog
    - eventTextIeR3MelsTownrServer.win32.json
+   - eventTextIeR3RonuFldrServer.win32.json
 
  ## 
-  ### Cutscenes
+  #### Cutscenes
    -
-  ### Dialog
+  #### Dialog
    -
 
 ---
 # Substory
-
+ ## 
+  #### Cutscenes
+   -
+  #### Dialog
+   -
 ---
 # Vocations
  ## Warrior (134-137)
-  ### Cutscenes
+  #### Cutscenes
    - eventTextCsJq10011Client.win32.json
    - eventTextCsJq10012Client.win32.json
    - eventTextCsJq10013Client.win32.json
    - eventTextCsJq10014Client.win32.json
-  ### Dialog
+  #### Dialog
    - eventTextIeO2GlenTownServer.win32.json
    - eventTextIeO2BecoDungServer.win32.json
