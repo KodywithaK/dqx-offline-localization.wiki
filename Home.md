@@ -75,6 +75,13 @@
 
 ---
 # Substory
+ ## Hero & Witch Finale (242-244; Story of True Melsandy Village Epilogue)
+  #### Cutscenes
+   - eventTextCsAq20161Client.win32.json
+   - eventTextCsAq20162Client.win32.json
+   - eventTextCsAq20163Client.win32.json
+  #### Dialog
+   - eventTextIeR3MelsTownfServer.win32.json
  ## 
   #### Cutscenes
    -
