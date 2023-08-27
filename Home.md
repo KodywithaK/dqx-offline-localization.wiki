@@ -56,7 +56,7 @@
   #### Dialog
    - eventTextIeR2GranCastrServer.win32.json
 
-## Story of True Melsandy Village
+## Story of True Melsandy Village (226-230; Tale of a Hero & a Girl)
   ##### Cutscenes
    - eventTextCsMq2001hClient.win32.json
    - eventTextCsMq20011Client.win32.json
@@ -64,8 +64,21 @@
    - eventTextCsMq20013Client.win32.json
    - eventTextCsMq20014Client.win32.json
   ##### Dialog
+   - eventTextIeR3MelsTownfServer.win32.json
    - eventTextIeR3MelsTownrServer.win32.json
    - eventTextIeR3RonuFldrServer.win32.json
+
+ ## Story of True Celed (231-235; Life & Death Overlap)
+  #### Cutscenes
+   - eventTextCsS32Client.win32.json
+   - eventTextCsMq20021Client.win32.json
+   - eventTextCsMq20022Client.win32.json
+   - eventTextCsMq20023Client.win32.json
+   - eventTextCsMq20024Client.win32.json
+   - eventTextCsMq20025Client.win32.json
+  #### Dialog
+   - eventTextIeR4CeleTownfServer.win32.json
+   - eventTextIeR4CeleTownrServer.win32.json
 
  ## 
   #### Cutscenes
@@ -82,6 +95,19 @@
    - eventTextCsAq20163Client.win32.json
   #### Dialog
    - eventTextIeR3MelsTownfServer.win32.json
+   - eventTextIeR3MelsTownrServer.win32.json
+
+ ## Level Cap Increases
+  #### Cutscenes
+   - eventTextCsKq10221Client.win32.json
+   - eventTextCsKq10222Client.win32.json
+   - eventTextCsKq10223Client.win32.json
+   - eventTextCsKq10224Client.win32.json
+   - eventTextCsKq10225Client.win32.json
+  #### Dialog
+   - eventTextIeE1TuskFldServer.win32.json
+   - eventTextIeP3LmonIdo1Server.win32.json
+
  ## 
   #### Cutscenes
    -
@@ -89,12 +115,18 @@
    -
 ---
 # Vocations
- ## Warrior (134-137)
+ ## Warrior (134-138)
   #### Cutscenes
    - eventTextCsJq10011Client.win32.json
    - eventTextCsJq10012Client.win32.json
    - eventTextCsJq10013Client.win32.json
    - eventTextCsJq10014Client.win32.json
+   - eventTextCsJq10015Client.win32.json
   #### Dialog
    - eventTextIeO2GlenTownServer.win32.json
    - eventTextIeO2BecoDungServer.win32.json
+---
+# Sound Effects
+  ## <me ##>
+   - 57: Level Up
+   - 60: Got Key Item
