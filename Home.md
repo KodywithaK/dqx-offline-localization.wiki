@@ -81,6 +81,17 @@
    - eventTextIeR4CeleTownfServer.win32.json
    - eventTextIeR4CeleTownrServer.win32.json
 
+ ## Story of True Arahaghiro (236-; Dawn of Arahaghiro)
+  Cutscenes
+   - eventTextCsMq20031Client.win32.json
+   - eventTextCsMq20032Client.win32.json
+   - eventTextCsMq20033Client.win32.json
+   - eventTextCsMq20034Client.win32.json
+   - eventTextCsMq20035Client.win32.json
+  Dialog
+   - eventTextIeR5NasmEvtrServer.win32.json
+   - eventTextIeR5ArahTownrServer.win32.json
+
 ---
 # Substory
  ## Hero & Witch Finale (242-244; Story of True Melsandy Village Epilogue)
