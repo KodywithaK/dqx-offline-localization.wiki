@@ -81,7 +81,7 @@
    - eventTextIeR4CeleTownfServer.win32.json
    - eventTextIeR4CeleTownrServer.win32.json
 
- ## Story of True Arahaghiro (236-; Dawn of Arahaghiro)
+ ## Story of True Arahaghiro (236-240; Dawn of Arahaghiro)
   Cutscenes
    - eventTextCsMq20031Client.win32.json
    - eventTextCsMq20032Client.win32.json
@@ -91,6 +91,13 @@
   Dialog
    - eventTextIeR5NasmEvtrServer.win32.json
    - eventTextIeR5ArahTownrServer.win32.json
+   - eventTextIeR5ArahTownfServer.win32.json
+
+ ## Assignment From Lushenda (241)
+  Cutscenes
+   - eventTextCsMq200511To*Client.win32.json
+  Dialog
+   - eventTextIeR2GranCastrServer.win32.json
 
 ---
 # Substory
@@ -103,6 +110,11 @@
    - eventTextIeR3MelsTownfServer.win32.json
    - eventTextIeR3MelsTownrServer.win32.json
 
+ ## Keymasters' Challenge (30,256; Thief Keys)
+  Dialog
+   - eventTextIeP3MegiCastServer.win32.json
+   - eventTextIeR5ArahTownrServer.win32.json
+
  ## Level Cap Increases
   Cutscenes
    - eventTextCsKq10221Client.win32.json
@@ -114,11 +126,6 @@
    - eventTextIeE1TuskFldServer.win32.json
    - eventTextIeP3LmonIdo1Server.win32.json
 
- ## 
-  Cutscenes
-   -
-  Dialog
-   -
 ---
 # Vocations
  ## Warrior (134-138)
@@ -136,6 +143,9 @@
   ## <me ##>
    - 57: Level Up
    - 60: Got Key Item
+   - 71: Super Useful Item
+  ## <se_nots .*>
+   - Joutyu_SE 57: Door unlocks
 ---
  ## 
   Cutscenes
