@@ -178,6 +178,17 @@
  Dialog
   - eventTextIeO2GlenTownServer.win32.json
   - eventTextIeO2BecoDungServer.win32.json
+
+ ## Martial Artist (149-; Mighty Martial Artist's Footsteps)
+  Cutscenes
+
+  Dialog
+
+ ## Battle Master (164-; Mask of the Battle Master)
+  Cutscenes
+
+  Dialog
+   - eventTextIeG1RackColoServer.win32.json
 ---
 # Sound Effects
  ## <me ##>
