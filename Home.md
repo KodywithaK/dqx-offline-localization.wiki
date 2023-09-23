@@ -186,6 +186,11 @@
 
  ## Battle Master (164-; Mask of the Battle Master)
   Cutscenes
+   - eventTextCsJq10071Client.win32.json
+   - eventTextCsJq10072Client.win32.json
+   - eventTextCsJq10073Client.win32.json
+   - eventTextCsJq10074Client.win32.json
+   - eventTextCsJq10075Client.win32.json
 
   Dialog
    - eventTextIeG1RackColoServer.win32.json
