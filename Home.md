@@ -1,5 +1,82 @@
 # Story
 
+## Story of Rangao Village (Prologue - Ogre)
+ Cutscenes
+  - eventTextCsO11Client.win32.json
+
+ Dialog
+  - eventTextIeO1RangTownServer.win32.json
+
+## Story of Glen Castle (Key Emblem - Black)
+ Cutscenes
+  - eventTextCsO21Client.win32.json
+
+ Dialog
+  - eventTextIeO2GlenTownServer.win32.json 
+
+## Story of Orphea (Key Emblem - White)
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+## Story of Julet (Key Emblem - Blue)
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+## Story of Azlan (Key Emblem - Green)
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+## Story of Gatara (Key Emblem - Yellow)
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+## Story of Verinard (Key Emblem - Silver)
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+## Story of Gartlant (Key Emblem - Red)
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+## Story of Kamiharumui (Key Emblem - Sakura)
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+## Story of Dolworm (Key Emblem - Gold)
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+## Story of Megistris (Key Emblem - Purple)
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
  ## Story of Ship Shapers
  Cutscenes
   - eventTextCsZ21Client.win32.json
@@ -17,28 +94,29 @@
  Dialog
   - TBD
 
- ## 3 Butterflies
+ ## Story of 3 Butterflies
  Cutscenes
   - eventTextCsN12Client.win32.json
 
  Dialog
   - eventTextIeR2SanmGatefServer.win32
 
- ## Story of Melsandy
+ ## Story of F. Melsandy (3 Butterflies - Silver)
  Cutscenes
   - eventTextCsN22Client.win32.json
 
  Dialog
-  - TBD
+  - eventTextIeR3MelsTownfServer.win32.json
 
- ## Story of Celed
+ ## Story of F. Celed (3 Butterflies - Amber)
  Cutscenes
   - eventTextCsN32Client.win32.json
 
  Dialog
-  - TBD
+  - eventTextIeR4CeleTownfServer.win32.json
+  - eventTextIeR4CeleCrchfServer.win32.json
 
- ## Story of Arahaghiro
+ ## Story of F. Arahaghiro (3 Butterflies - Green)
  Cutscenes
   - eventTextCsN42Client.win32.json
 
@@ -64,7 +142,7 @@
  Dialog
   - eventTextIeR2GranCastrServer.win32.json
 
-## Story of True Melsandy Village (226-230; Tale of a Hero & a Girl)
+## Story of T. Melsandy Village (226-230; Tale of a Hero & a Girl)
  Cutscenes
   - eventTextCsMq2001hClient.win32.json
   - eventTextCsMq20011Client.win32.json
@@ -77,7 +155,7 @@
   - eventTextIeR3MelsTownrServer.win32.json
   - eventTextIeR3RonuFldrServer.win32.json
 
- ## Story of True Celed (231-235; Life & Death Overlap)
+ ## Story of T. Celed (231-235; Life & Death Overlap)
  Cutscenes
   - eventTextCsS32Client.win32.json
   - eventTextCsMq20021Client.win32.json
@@ -91,7 +169,7 @@
   - eventTextIeR4CeleTownfServer.win32.json
   - eventTextIeR4CeleTownrServer.win32.json
 
- ## Story of True Arahaghiro (236-240; Dawn of Arahaghiro)
+ ## Story of T. Arahaghiro (236-240; Dawn of Arahaghiro)
  Cutscenes
   - eventTextCsMq20031Client.win32.json
   - eventTextCsMq20032Client.win32.json
@@ -138,7 +216,7 @@
 
 ---
 # Substories
- ## Hero & Witch Finale (242-244; Story of True Melsandy Village Epilogue)
+ ## Hero & Witch Finale (242-244; Story of T. Melsandy Village Epilogue)
  Cutscenes
   - eventTextCsAq20161Client.win32.json
   - eventTextCsAq20162Client.win32.json
