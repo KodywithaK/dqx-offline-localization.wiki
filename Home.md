@@ -1,11 +1,30 @@
 # Story
 
+## Prologues
+
 ## Story of Rangao Village (Prologue - Ogre)
  Cutscenes
   - eventTextCsO11Client.win32.json
 
  Dialog
   - eventTextIeO1RangTownServer.win32.json
+
+---
+## Key Emblems
+
+## Story of Gatara (Key Emblem - Yellow)
+ Cutscenes
+  - eventTextCsD21Client.win32.json
+
+ Dialog
+  - TBD
+
+## Story of Azlan (Key Emblem - Green)
+ Cutscenes
+  - eventTextCsE21Client.win32.json
+
+ Dialog
+  - TBD
 
 ## Story of Glen Castle (Key Emblem - Black)
  Cutscenes
@@ -16,68 +35,55 @@
 
 ## Story of Orphea (Key Emblem - White)
  Cutscenes
-  - TBD
+  - eventTextCsP21Client.win32.json
 
  Dialog
   - TBD
 
 ## Story of Julet (Key Emblem - Blue)
  Cutscenes
-  - TBD
-
- Dialog
-  - TBD
-
-## Story of Azlan (Key Emblem - Green)
- Cutscenes
-  - TBD
-
- Dialog
-  - TBD
-
-## Story of Gatara (Key Emblem - Yellow)
- Cutscenes
-  - TBD
-
- Dialog
-  - TBD
-
-## Story of Verinard (Key Emblem - Silver)
- Cutscenes
-  - TBD
-
- Dialog
-  - TBD
-
-## Story of Gartlant (Key Emblem - Red)
- Cutscenes
-  - TBD
-
- Dialog
-  - TBD
-
-## Story of Kamiharumui (Key Emblem - Sakura)
- Cutscenes
-  - TBD
+  - eventTextCsW21Client.win32.json
 
  Dialog
   - TBD
 
 ## Story of Dolworm (Key Emblem - Gold)
  Cutscenes
+  - eventTextCsD31Client.win32.json
+
+ Dialog
   - TBD
+
+## Story of Kamiharumui (Key Emblem - Sakura)
+ Cutscenes
+  - eventTextCsE31Client.win32.json
+
+ Dialog
+  - TBD
+
+## Story of Gartlant (Key Emblem - Red)
+ Cutscenes
+  - eventTextCsO31Client.win32.json
 
  Dialog
   - TBD
 
 ## Story of Megistris (Key Emblem - Purple)
  Cutscenes
-  - TBD
+  - eventTextCsP31Client.win32.json
 
  Dialog
   - TBD
 
- ## Story of Ship Shapers
+ ## Story of Verinard (Key Emblem - Silver)
+ Cutscenes
+  - eventTextCsW31Client.win32.json
+
+ Dialog
+  - TBD
+
+---
+## Story of Ship Shapers
  Cutscenes
   - eventTextCsZ21Client.win32.json
   - eventTextCsZ31Client.win32.json
@@ -123,7 +129,7 @@
  Dialog
   - TBD
 
- ## Story of Gran Zedora
+ ## Story of F. Gran Zedora
  Cutscenes
   - eventTextCsN52Client.win32.json 
   - eventTextCsN62Client.win32.json 
@@ -262,7 +268,7 @@
 
   Dialog
 
- ## Battle Master (164-; Mask of the Battle Master)
+ ## Battle Master (164-169; Mask of the Battle Master)
   Cutscenes
    - eventTextCsJq10071Client.win32.json
    - eventTextCsJq10072Client.win32.json
