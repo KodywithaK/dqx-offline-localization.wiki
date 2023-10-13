@@ -215,10 +215,41 @@
 
  ## Where's Toma? (260)
  Cutscenes
-  - TBD
+  - eventTextCsMq20091Client.win32.json
 
  Dialog
   - eventTextIeR2GranCastrServer.win32.json
+  - eventTextIeR5ArahTownrServer.win32.json
+  - eventTextIeR5DefeFldrServer.win32.json
+  - STT_PT_Talk:PT_TALK_TXT_27_30_436_30
+
+ ## Secret Hot Spring Flower (261)
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+ ## Voice On The Waves (262)
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+ ## Exploring Ancient Ruins (264)
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+ ## With Love From The Captain (265)
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
 
 ---
 # Substories
