@@ -1,4 +1,4 @@
-# Story
+# Main Story
 
 ## Prologues
 
@@ -202,6 +202,7 @@
  Dialog
   - eventTextIeR2GranCastrServer.win32.json
   - eventTextIeR2GranTownrServer.win32.json
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_008_1_*
 
  ## Creeping Dark Footsteps (259)
  Cutscenes
@@ -221,7 +222,7 @@
   - eventTextIeR2GranCastrServer.win32.json
   - eventTextIeR5ArahTownrServer.win32.json
   - eventTextIeR5DefeFldrServer.win32.json
-  - STT_PT_Talk:PT_TALK_TXT_27_30_436_30
+  - STT_PT_Talk:PT_TALK_TXT_27_30_436_30_*
 
  ## Secret Hot Spring Flower (261)
  Cutscenes
@@ -252,7 +253,7 @@
   - TBD
 
 ---
-# Substories
+# Sub Story
  ## Hero & Witch Finale (242-244; Story of T. Melsandy Village Epilogue)
  Cutscenes
   - eventTextCsAq20161Client.win32.json
@@ -263,10 +264,118 @@
   - eventTextIeR3MelsTownfServer.win32.json
   - eventTextIeR3MelsTownrServer.win32.json
 
- ## Keymasters' Challenge (30,256; Thief Keys)
+# Quests
+ ## (XXX) Template
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_xQ_xxx_x_*
+
+ ## (001) Love & Trust Depository
+ Dialog
+  - TBD
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_001_1_*
+
+ ## (002) Welcome to the Adventurers' Tavern!
+ Dialog
+  - TBD
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_007_1_*
+
+ ## (003) Travel Concierge
+ Dialog
+  - TBD
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_005_1_*
+
+ ## (005) Herbal Warrior & Rich Soil
+ Dialog
+  - TBD
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_FQ_009_1_*
+
+ ## (030) Keymaster's Box [Keymasters' Challenges] {Super Useful}
+ Dialog
+  - eventTextIeP3MegiCastServer.win32.json
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_020_1_*
+
+ ## (226) Fairy-Tale Town [Tale Of A Hero & A Girl] {Main Story}
+ Cutscenes
+  - eventTextCsMq2001hClient.win32.json
+
+ Dialog
+  - eventTextIeR3MelsTownrServer.win32.json
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_001_1_*
+
+ ## (227) Chasing Rabbits [Tale Of A Hero & A Girl] {Main Story}
+ Cutscenes
+  - eventTextCsMq20011Client.win32.json
+
+ Dialog
+  - eventTextIeR3MelsTownrServer.win32.json
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_001_2_*
+
+ ## (228) Sinful Hero [Tale Of A Hero & A Girl] {Main Story}
+ Cutscenes
+  - eventTextCsMq20012Client.win32.json
+
+ Dialog
+  - eventTextIeR3MelsTownrServer.win32.json
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_001_3_*
+
+ ## (229) Witches & Chickens [Tale Of A Hero & A Girl] {Main Story}
+ Cutscenes
+  - eventTextCsMq20013Client.win32.json
+
+ Dialog
+  - eventTextIeR3MelsTownrServer.win32.json
+  - eventTextIeR3RonuFldrServer.win32.json
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_001_4_*
+
+ ## (230) Little Hero Zankrone [Tale Of A Hero & A Girl] {Main Story}
+ Cutscenes
+  - eventTextCsMq20014Client.win32.json
+
+ Dialog
+  - eventTextIeR3MelsTownrServer.win32.json
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_001_5_*
+
+ ## (256) Forbidden Box [Keymasters' Challenges] {Super Useful}
  Dialog
   - eventTextIeP3MegiCastServer.win32.json
   - eventTextIeR5ArahTownrServer.win32.json
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_020_2_*
+
+ ## (258) Queen Julia's Wish {Main Story}
+ Cutscenes
+  - eventTextCsMq20081Client.win32.json
+
+ Dialog
+  - eventTextIeR2GranCastrServer.win32.json
+  - eventTextIeR2GranTownrServer.win32.json
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_008_1_*
+
+ ## (259) Creeping Dark Footsteps {Main Story}
+ Cutscenes
+  - eventTextCsMq20061Client.win32.json
+
+ Dialog
+  - eventTextIeR2GranCastrServer.win32.json
+  - eventTextIeR3WaldFldfServer.win32.json
+  - eventTextIeR3RonuFldfServer.win32.json
+  - eventTextIeR5DefeFldfServer.win32.json
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_006_1_*
+
+ ## (260) Where's Toma? {Main Story}
+ Cutscenes
+  - eventTextCsMq20091Client.win32.json
+
+ Dialog
+  - eventTextIeR2GranCastrServer.win32.json
+  - eventTextIeR5ArahTownrServer.win32.json
+  - eventTextIeR5DefeFldrServer.win32.json
+  - STT_PT_Talk:PT_TALK_TXT_27_30_436_30_*
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_009_1_*
+
 
  ## Level Cap Increases
  Cutscenes
