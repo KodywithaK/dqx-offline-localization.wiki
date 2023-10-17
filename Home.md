@@ -345,6 +345,13 @@
   - eventTextIeR5ArahTownrServer.win32.json
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_020_2_*
 
+ ## (257) Wish For Legendary Armor {Super Useful}
+ Dialog
+  - eventTextIeR2GranTownrServer.win32.json
+  - eventTextIeR5ArahTownrServer.win32.json
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_139_1_*
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_139_1_20
+
  ## (258) Queen Julia's Wish {Main Story}
  Cutscenes
   - eventTextCsMq20081Client.win32.json
@@ -426,3 +433,16 @@
   - 71: Super Useful Item
  ## <se_nots .*>
   - Joutyu_SE 57: Door unlocks
+  - joutyu tag_KQ_139_1_000_kagi_tsukuru: Hammer on anvil
+  - joutyu tag_nots_map_r2020_8: Iron Safe opens
+
+---
+# Notes
+ ## STT_PT_Talk
+  - PT_TALK_TXT_\*_**#**_\*
+    - 1 = Maiyu
+    - 2 = Hyuza
+    - 3 = Fuura
+    - 4 = Duston
+    - 5 = Raguas
+    - 6 = Anlucia
