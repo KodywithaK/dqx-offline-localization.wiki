@@ -442,22 +442,17 @@
 
 </details>
 
-<details>
+> [!NOTE]  
+> Sound Effects
+>  ## <me ##>
+>    - 57: Level Up
+>    - 60: Got Key Item
+>    - 71: Super Useful Item
+>  ## <se_nots .*>
+>    - Joutyu_SE 57: Door unlocks
+>    - joutyu tag_KQ_139_1_000_kagi_tsukuru: Hammer on anvil
+>    - joutyu tag_nots_map_r2020_8: Iron Safe opens
 
-<summary>Sound Effects</summary>
-
- ## <me ##>
-  - 57: Level Up
-  - 60: Got Key Item
-  - 71: Super Useful Item
- ## <se_nots .*>
-  - Joutyu_SE 57: Door unlocks
-  - joutyu tag_KQ_139_1_000_kagi_tsukuru: Hammer on anvil
-  - joutyu tag_nots_map_r2020_8: Iron Safe opens
-
-</details>
-
-[!NOTE]  Test
  ## STT_PT_Talk
   - PT_TALK_TXT_\*_**#**_\*
     - 1 = Maiyu
