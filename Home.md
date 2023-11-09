@@ -1,4 +1,6 @@
-# Main Story
+<details>
+
+<summary>Main Story</summary>
 
 ## Prologues
 
@@ -252,8 +254,12 @@
  Dialog
   - TBD
 
----
-# Sub Story
+</details>
+
+<details>
+
+<summary>Sub Story</summary>
+
  ## Hero & Witch Finale (242-244; Story of T. Melsandy Village Epilogue)
  Cutscenes
   - eventTextCsAq20161Client.win32.json
@@ -264,7 +270,12 @@
   - eventTextIeR3MelsTownfServer.win32.json
   - eventTextIeR3MelsTownrServer.win32.json
 
-# Quests
+</details>
+
+<details>
+
+<summary>Quests</summary>
+
  ## (XXX) Template
  Cutscenes
   - TBD
@@ -383,6 +394,7 @@
   - STT_PT_Talk:PT_TALK_TXT_27_30_436_30_*
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_009_1_*
 
+</details>
 
  ## Level Cap Increases
  Cutscenes
@@ -396,8 +408,10 @@
   - eventTextIeE1TuskFldServer.win32.json
   - eventTextIeP3LmonIdo1Server.win32.json
 
----
-# Vocations
+<details>
+
+<summary>Vocations</summary>
+
  ## Warrior (134-138; Warrior's Gate)
  Cutscenes
   - eventTextCsJq10011Client.win32.json
@@ -425,8 +439,13 @@
 
   Dialog
    - eventTextIeG1RackColoServer.win32.json
----
-# Sound Effects
+
+</details>
+
+<details>
+
+<summary>Sound Effects</summary>
+
  ## <me ##>
   - 57: Level Up
   - 60: Got Key Item
@@ -436,8 +455,9 @@
   - joutyu tag_KQ_139_1_000_kagi_tsukuru: Hammer on anvil
   - joutyu tag_nots_map_r2020_8: Iron Safe opens
 
----
-# Notes
+</details>
+
+[!NOTE]  Test
  ## STT_PT_Talk
   - PT_TALK_TXT_\*_**#**_\*
     - 1 = Maiyu
