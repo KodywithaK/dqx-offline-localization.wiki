@@ -453,6 +453,11 @@
 >    - joutyu tag_KQ_139_1_000_kagi_tsukuru: Hammer on anvil
 >    - joutyu tag_nots_map_r2020_8: Iron Safe opens
 
+ ## STT_GameOption
+  - \<emoji FaceButton_X\>
+    - Bottom = `B`
+    - Right = `A`
+
  ## STT_PT_Talk
   - PT_TALK_TXT_\*_**#**_\*
     - 1 = Maiyu
