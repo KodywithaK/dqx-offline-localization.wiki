@@ -109,14 +109,14 @@
  Dialog
   - eventTextIeR2SanmGatefServer.win32
 
- ## Story of F. Melsandy (3 Butterflies - Silver)
+ ## Story of F. Melsandy [3 Butterflies - Silver]
  Cutscenes
   - eventTextCsN22Client.win32.json
 
  Dialog
   - eventTextIeR3MelsTownfServer.win32.json
 
- ## Story of F. Celed (3 Butterflies - Amber)
+ ## Story of F. Celed [3 Butterflies - Amber]
  Cutscenes
   - eventTextCsN32Client.win32.json
 
@@ -124,14 +124,14 @@
   - eventTextIeR4CeleTownfServer.win32.json
   - eventTextIeR4CeleCrchfServer.win32.json
 
- ## Story of F. Arahaghiro (3 Butterflies - Green)
+ ## Story of F. Arahaghiro [3 Butterflies - Green]
  Cutscenes
   - eventTextCsN42Client.win32.json
 
  Dialog
   - TBD
 
- ## Story of F. Gran Zedora
+ ## (???) Story of F. Gran Zedora [3 Butterflies - Anlucia's Memories] {Main Story}
  Cutscenes
   - eventTextCsN52Client.win32.json 
   - eventTextCsN62Client.win32.json 
