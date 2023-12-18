@@ -138,10 +138,32 @@
   - eventTextCsN72Client.win32.json
 
  Dialog
-  - eventTextIeR2GranTownfServer.win32
+  - eventTextIeR2GranTownfServer.win32.json
+  - eventTextIeR2GranCastfServer.win32.json
   - eventTextIeR2GramBrgr1Server.win32.json
   - eventTextIeR2GramCstr1Server.win32.json
   - eventTextIeR2GramTowr1Server.win32.json
+
+ The Story So Far
+  - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_001
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_001
+    - STT_PT_Talk:PT_TALK_TXT_25_10_x_x
+  - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_002
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_002
+    - STT_PT_Talk:PT_TALK_TXT_25_15_x_x
+      - STT_PT_Talk:PT_TALK_TXT_25_11_3_x (Fuura)
+  - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_004
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_004
+    - STT_PT_Talk:PT_TALK_TXT_25_20_x_x
+  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_xQ_xxx_x_*
 
  ## Land of Overlapping Fates
  Cutscenes
@@ -308,6 +330,18 @@
  Dialog
   - eventTextIeP3MegiCastServer.win32.json
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_020_1_*
+
+## (213) Titus' Compass {Main Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+ The Story So Far
+  - STT_CareerStoryVer2:SYSTXT_CAREER_STORY_xxxx_xxx
+  - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_xxxx_xxx
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_xQ_xxx_x_*
 
  ## (226) Fairy-Tale Town [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
