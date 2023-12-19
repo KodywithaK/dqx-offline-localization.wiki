@@ -155,13 +155,27 @@
   - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_004
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_004
     - STT_PT_Talk:PT_TALK_TXT_25_20_x_x
-  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_005
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_005
+    - STT_PT_Talk:PT_TALK_TXT_25_30_x_x
   - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:
+    - STT_PT_Talk:
   - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:
+    - STT_PT_Talk:
   - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:
+    - STT_PT_Talk:
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:
+    - STT_PT_Talk:
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:
+    - STT_PT_Talk:
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:
+    - STT_PT_Talk:
 
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_xQ_xxx_x_*
 
