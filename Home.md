@@ -139,6 +139,7 @@
 
  Dialog
   - eventTextIeR2GranTownfServer.win32.json
+  - eventTextIeR2GranBrigfServer.win32.json
   - eventTextIeR2GranCastfServer.win32.json
   - eventTextIeR2GramBrgr1Server.win32.json
   - eventTextIeR2GramCstr1Server.win32.json
@@ -158,24 +159,23 @@
   - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_005
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_005
     - STT_PT_Talk:PT_TALK_TXT_25_30_x_x
-  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:
-    - STT_PT_Talk:
-  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:
-    - STT_PT_Talk:
-  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:
-    - STT_PT_Talk:
+  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_006
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_006
+  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_007
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_007
+    - STT_PT_Talk:PT_TALK_TXT_25_40_X_X
+  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_008
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_008
+    - STT_PT_Talk:PT_TALK_TXT_25_50_X_X
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:
-    - STT_PT_Talk:
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_00
+    - STT_PT_Talk:PT_TALK_TXT_
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:
-    - STT_PT_Talk:
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_00
+    - STT_PT_Talk:PT_TALK_TXT_
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:
-    - STT_PT_Talk:
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_00
+    - STT_PT_Talk:PT_TALK_TXT_
 
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_xQ_xxx_x_*
 
@@ -318,7 +318,12 @@
 
  Dialog
   - TBD
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_xQ_xxx_x_*
+
+ The Story So Far
+  - `(0/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_
 
  ## (001) Love & Trust Depository
  Dialog
@@ -397,6 +402,30 @@
  Dialog
   - eventTextIeR3MelsTownrServer.win32.json
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_001_5_*
+
+ ## (242-244) Hero & Witch Finale [Story of T. Melsandy Village Epilogue]
+ Cutscenes
+  - eventTextCsAq20161Client.win32.json
+  - eventTextCsAq20162Client.win32.json
+  - eventTextCsAq20163Client.win32.json
+
+ Dialog
+  - eventTextIeR3MelsTownfServer.win32.json
+  - eventTextIeR3MelsTownrServer.win32.json
+
+ ## (248) The Frozen People [Desert Thirst Quencher]
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_xQ_xxx_x_*
+
+ The Story So Far
+  - `(0/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_
 
  ## (256) Forbidden Box [Keymasters' Challenges] {Super Useful}
  Dialog
@@ -502,9 +531,11 @@
 >    - joutyu tag_nots_map_r2020_8: Iron Safe opens
 
  ## STT_GameOption
-  - \<emoji FaceButton_X\>
-    - Bottom = `B`
+  - \<emoji FaceButton_\>
+    - Top = `X`
     - Right = `A`
+    - Bottom = `B`
+    - Left = `Y`
 
  ## STT_PT_Talk
   - PT_TALK_TXT_\*_**#**_\*
@@ -514,3 +545,8 @@
     - 4 = Duston
     - 5 = Raguas
     - 6 = Anlucia
+
+> [!NOTE]
+> Special Event Placeholders
+>
+> `<%sEV_NUIGURUMI>` = TBD
