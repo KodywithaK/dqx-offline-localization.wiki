@@ -116,6 +116,43 @@
  Dialog
   - eventTextIeR3MelsTownfServer.win32.json
 
+<details><summary>The Story So Far</summary>
+
+  - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_001
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_001
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_002
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_002
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_003
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_003
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_005
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_005
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_006
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_006
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_008
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_008
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_009
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_009
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_010
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_010
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_011
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_011
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_014
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_014
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_015
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_015
+    - STT_PT_Talk:PT_TALK_TXT_
+</details>
+
  ## Story of F. Celed [3 Butterflies - Amber]
  Cutscenes
   - eventTextCsN32Client.win32.json
@@ -124,6 +161,52 @@
   - eventTextIeR4CeleTownfServer.win32.json
   - eventTextIeR4CeleCrchfServer.win32.json
 
+<details><summary>The Story So Far</summary>
+
+  - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_001
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_001
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_002
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_002
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_003
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_003
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_004
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_004
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_005
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_005
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_006
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_006
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_007
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_007
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_008
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_008
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_009
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_009
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_011
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_011
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_013
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_013
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(12/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_014
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_014
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(13/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_016
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_016
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(14/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_018
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_018
+    - STT_PT_Talk:PT_TALK_TXT_
+</details>
+
  ## Story of F. Arahaghiro [3 Butterflies - Green]
  Cutscenes
   - eventTextCsN42Client.win32.json
@@ -131,9 +214,47 @@
  Dialog
   - TBD
 
+<details><summary>The Story So Far</summary>
+
+  - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_001
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_001
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_002
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_002
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_004
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_004
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_006
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_006
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_007
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_007
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_010
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_010
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_011
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_011
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_012
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_012
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_013
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_013
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_015
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_015
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_016
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_016
+    - STT_PT_Talk:PT_TALK_TXT_
+</details>
+
  ## (???) Story of F. Gran Zedora [3 Butterflies - Anlucia's Memories] {Main Story}
  Cutscenes
-  - eventTextCsN52Client.win32.json 
+  - eventTextCsN52Client.win32.json
+  - eventTextCsC22Client.win32.json (Gate of Trials)
   - eventTextCsN62Client.win32.json 
   - eventTextCsN72Client.win32.json
 
@@ -144,8 +265,10 @@
   - eventTextIeR2GramBrgr1Server.win32.json
   - eventTextIeR2GramCstr1Server.win32.json
   - eventTextIeR2GramTowr1Server.win32.json
+  - eventTextIeR2ZedrDungfServer.win32.json
 
- The Story So Far
+<details><summary>The Story So Far</summary>
+
   - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_001
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_001
     - STT_PT_Talk:PT_TALK_TXT_25_10_x_x
@@ -167,17 +290,19 @@
   - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_008
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_008
     - STT_PT_Talk:PT_TALK_TXT_25_50_X_X
+    - STT_PT_Talk:PT_TALK_TXT_25_53_X_X (Mishua joins the party!)
+    - STT_PT_Talk:PT_TALK_TXT_25_57_X_X (Zedra Cave Entered)
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_00
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
     - STT_PT_Talk:PT_TALK_TXT_
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_00
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
     - STT_PT_Talk:PT_TALK_TXT_
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_00
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
     - STT_PT_Talk:PT_TALK_TXT_
-
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_xQ_xxx_x_*
+  - STT_PT_InOut:STT_PT_INOUT_GUEST_MISHUA
+</details>
 
  ## Land of Overlapping Fates
  Cutscenes
@@ -550,3 +675,5 @@
 > Special Event Placeholders
 >
 > `<%sEV_NUIGURUMI>` = TBD
+>
+> `<color_yellow>...<color_white>` = Highlight text...Default Font Color
