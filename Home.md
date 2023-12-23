@@ -292,12 +292,12 @@
     - STT_PT_Talk:PT_TALK_TXT_25_50_X_X
     - STT_PT_Talk:PT_TALK_TXT_25_53_X_X (Mishua joins the party!)
     - STT_PT_Talk:PT_TALK_TXT_25_57_X_X (Zedra Cave Entered)
-  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
-    - STT_PT_Talk:PT_TALK_TXT_
+  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_011
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_011
+    - STT_PT_Talk:PT_TALK_TXT_25_60_X_X
+  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_012
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_012
+    - STT_PT_Talk:PT_TALK_TXT_25_70_X_X
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
     - STT_PT_Talk:PT_TALK_TXT_
