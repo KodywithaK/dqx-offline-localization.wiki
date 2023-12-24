@@ -266,6 +266,9 @@
   - eventTextIeR2GramCstr1Server.win32.json
   - eventTextIeR2GramTowr1Server.win32.json
   - eventTextIeR2ZedrDungfServer.win32.json
+eventTextIeR2GranTowfServer.win32.json
+eventTextIeR2GranTowlfServer.win32.json
+
 
 <details><summary>The Story So Far</summary>
 
@@ -298,9 +301,10 @@
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_012
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_012
     - STT_PT_Talk:PT_TALK_TXT_25_70_X_X
-  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:PT_TALK_TXT_25_73_X_X (Seabreeze Cave)
+  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_015
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_015
+    - STT_PT_Talk:PT_TALK_TXT_25_75_X_X
   - STT_PT_InOut:STT_PT_INOUT_GUEST_MISHUA
 </details>
 
@@ -652,8 +656,11 @@
 >    - 71: Super Useful Item
 >  ## <se_nots .*>
 >    - Joutyu_SE 57: Door unlocks
+>    - joutyu tag_AQ_019_1_Special_lunch: TBD
 >    - joutyu tag_KQ_139_1_000_kagi_tsukuru: Hammer on anvil
 >    - joutyu tag_nots_map_r2020_8: Iron Safe opens
+>    - joutyu tag_map_common_kagi_akeru: Door unlocks
+
 
  ## STT_GameOption
   - \<emoji FaceButton_\>
