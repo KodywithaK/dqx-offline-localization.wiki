@@ -4,12 +4,54 @@
 
 ## Prologues
 
-## Story of Rangao Village (Prologue - Ogre)
+ ## Story of Ethene Village [Prologue] {Main Story}
+ Cutscenes
+  - eventTextCsA11Client.win32.json
+
+ Dialog
+  - eventTextIeR1EtenTownServer.win32.json
+  - eventTextIeR1KiyoDungServer.win32.json
+  - eventTextIeRpHikaRaceServer.win32.json
+
+<details><summary>The Story So Far</summary>
+
+  - `(01/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_001
+    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_001
+  - `(02/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_002
+    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_002
+  - `(03/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_003
+    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_003
+  - `(04/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_004
+    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_004
+  - `(05/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_005
+    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_005
+  - `(06/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_007
+    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_007
+  - `(07/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_008
+    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_008
+  - `(08/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_012
+    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_012
+  - `(09/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_013
+    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_013
+  - `(10/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_014
+    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_014
+
+</details>
+
+
+## Story of Langao Village [Prologue - Ogre] {Main Story}
  Cutscenes
   - eventTextCsO11Client.win32.json
 
  Dialog
   - eventTextIeO1RangTownServer.win32.json
+
+<details><summary>The Story So Far</summary>
+
+  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_002
+    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_OGR1_002
+
+</details>
 
 ---
 ## Key Emblems
@@ -266,8 +308,8 @@
   - eventTextIeR2GramCstr1Server.win32.json
   - eventTextIeR2GramTowr1Server.win32.json
   - eventTextIeR2ZedrDungfServer.win32.json
-eventTextIeR2GranTowfServer.win32.json
-eventTextIeR2GranTowlfServer.win32.json
+  - eventTextIeR2GranTowfServer.win32.json
+  - eventTextIeR2GranTowlfServer.win32.json
 
 
 <details><summary>The Story So Far</summary>
