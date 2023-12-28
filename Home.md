@@ -297,7 +297,7 @@
  Cutscenes
   - eventTextCsN52Client.win32.json
   - eventTextCsC22Client.win32.json (Gate of Trials)
-  - eventTextCsN62Client.win32.json 
+  - eventTextCsN62Client.win32.json (World of Mishua's Memories)
   - eventTextCsN72Client.win32.json
 
  Dialog
@@ -305,12 +305,11 @@
   - eventTextIeR2GranBrigfServer.win32.json
   - eventTextIeR2GranCastfServer.win32.json
   - eventTextIeR2GramBrgr1Server.win32.json
-  - eventTextIeR2GramCstr1Server.win32.json
-  - eventTextIeR2GramTowr1Server.win32.json
   - eventTextIeR2ZedrDungfServer.win32.json
   - eventTextIeR2GranTowfServer.win32.json
   - eventTextIeR2GranTowlfServer.win32.json
-
+  - eventTextIeR2GramTowr1Server.win32.json (World of Mishua's memories)
+  - eventTextIeR2GramCstr1Server.win32.json (World of Mishua's memories)
 
 <details><summary>The Story So Far</summary>
 
@@ -347,6 +346,27 @@
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_015
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_015
     - STT_PT_Talk:PT_TALK_TXT_25_75_X_X
+  - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_016
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_016
+    - STT_PT_Talk:PT_TALK_TXT_PT_TALK_TXT_25_77_X_X
+  - `(12/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_017
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_017
+  - `(13/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_018
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_018
+  - `(14/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_019
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_019
+  - `(15/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_020
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_020
+
+  - `(16/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(17/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(18/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
+    - STT_PT_Talk:PT_TALK_TXT_
   - STT_PT_InOut:STT_PT_INOUT_GUEST_MISHUA
 </details>
 
