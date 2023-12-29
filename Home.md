@@ -298,7 +298,7 @@
   - eventTextCsN52Client.win32.json
   - eventTextCsC22Client.win32.json (Gate of Trials)
   - eventTextCsN62Client.win32.json (World of Mishua's Memories)
-  - eventTextCsN72Client.win32.json
+  - eventTextCsN72Client.win32.json (Anlucia Restored)
 
  Dialog
   - eventTextIeR2GranTownfServer.win32.json
@@ -357,14 +357,46 @@
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_019
   - `(15/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_020
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_020
+  - `(16/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_021
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_021
+  - `(17/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_022
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_022
+  - `(18/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_023
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_023
+  - `(19/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_024
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_024
+  - `(20/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_025
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_025
+  - `(21/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_026
+    - STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_027 (Statue of Despair Defeated)
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_0267
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_027 (Statue of Despair Defeated)
+  - `(22/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_028
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_028
+    - STT_PT_Talk:PT_TALK_TXT_25_80_X_X
 
-  - `(16/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+  - `(23/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
     - STT_PT_Talk:PT_TALK_TXT_
-  - `(17/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+  - `(24/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
     - STT_PT_Talk:PT_TALK_TXT_
-  - `(18/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+  - `(25/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(26/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(27/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(28/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(29/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(30/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
     - STT_PT_Talk:PT_TALK_TXT_
   - STT_PT_InOut:STT_PT_INOUT_GUEST_MISHUA
