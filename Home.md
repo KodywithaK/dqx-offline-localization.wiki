@@ -310,6 +310,7 @@
   - eventTextIeR2GranTowlfServer.win32.json
   - eventTextIeR2GramTowr1Server.win32.json (World of Mishua's memories)
   - eventTextIeR2GramCstr1Server.win32.json (World of Mishua's memories)
+  - eventTextIeR6EtenTownfServer.win32.json
 
 <details><summary>The Story So Far</summary>
 
@@ -374,13 +375,13 @@
   - `(22/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_028
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_028
     - STT_PT_Talk:PT_TALK_TXT_25_80_X_X
+  - `(23/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_029
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_029
+    - STT_PT_Talk:PT_TALK_TXT_25_90_X_X
+  - `(24/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_030
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_030
+    - STT_PT_Talk:PT_TALK_TXT_25_91_1_1
 
-  - `(23/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(24/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
-    - STT_PT_Talk:PT_TALK_TXT_
   - `(25/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
     - STT_PT_Talk:PT_TALK_TXT_
@@ -694,6 +695,14 @@
   - STT_PT_Talk:PT_TALK_TXT_27_30_436_30_*
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_009_1_*
 
+ ## (TBD) Woven Wish
+ Cutscenes
+  - TBD
+
+ Dialog
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_108_1
+  - eventTextSysQuestsServer.win32:78525
+
 </details>
 
  ## Level Cap Increases
@@ -748,12 +757,16 @@
 >    - 57: Level Up
 >    - 60: Got Key Item
 >    - 71: Super Useful Item
+>    - 2401: has joined the party!
+>
 >  ## <se_nots .*>
 >    - Joutyu_SE 57: Door unlocks
 >    - joutyu tag_AQ_019_1_Special_lunch: TBD
 >    - joutyu tag_KQ_139_1_000_kagi_tsukuru: Hammer on anvil
 >    - joutyu tag_nots_map_r2020_8: Iron Safe opens
 >    - joutyu tag_map_common_kagi_akeru: Door unlocks
+>    - system medalget:
+>    - System Item: obtained quest item!
 
 
  ## STT_GameOption
