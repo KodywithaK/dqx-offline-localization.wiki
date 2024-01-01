@@ -53,6 +53,20 @@
 
 </details>
 
+## Story of Leen Village [Prologue - Weddie] {Main Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeW1LeenTownServer.win32.json
+
+<details><summary>The Story So Far</summary>
+
+  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_
+
+</details>
+
 ---
 ## Key Emblems
 
@@ -574,6 +588,17 @@
   - eventTextIeP3MegiCastServer.win32.json
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_020_1_*
 
+
+
+ ## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeW1LeenTownServer.win32.json
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_004_1_XXX
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_1
+
 ## (213) Titus' Compass {Main Story}
  Cutscenes
   - TBD
@@ -767,7 +792,10 @@
 >    - joutyu tag_map_common_kagi_akeru: Door unlocks
 >    - system medalget:
 >    - System Item: obtained quest item!
-
+> 
+> ## misc.
+>    - <pipipi_mid>: "the next morning" flute
+>
 
  ## STT_GameOption
   - \<emoji FaceButton_\>
@@ -789,5 +817,6 @@
 > Special Event Placeholders
 >
 > `<%sEV_NUIGURUMI>` = TBD
+> `<%sW_STAGE>` = Weddie Ferry Destination
 >
 > `<color_yellow>...<color_white>` = Highlight text...Default Font Color
