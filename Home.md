@@ -592,12 +592,22 @@
 
  ## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
  Cutscenes
-  - TBD
+  - eventTextCsAq10041Client.win32.json
 
  Dialog
   - eventTextIeW1LeenTownServer.win32.json
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_004_1_XXX
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_1
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_AQ_004_1_10
+
+ ## (085) Forbidden Lullaby [Girl Detective Rubecca] {Sub Story}
+ Cutscenes
+  - eventTextCsAq10042Client.win32.json
+
+ Dialog
+  - eventTextIeW1LeenTownServer.win32.json
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_004_2_XXX
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_2
 
 ## (213) Titus' Compass {Main Story}
  Cutscenes
