@@ -638,6 +638,24 @@
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001_3
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_JQ_001_3_XXX
 
+ ## (137) Strength's End [Warriors' Gate] {Job Quests}
+ Cutscenes
+  - eventTextCsJq10014Client.win32.json
+
+ Dialog
+  - eventTextIeO2GlenTownServer.win32.json
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001_4
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_JQ_001_4_XXX
+
+## (138) True Enemy [Warriors' Gate] {Job Quests}
+ Cutscenes
+  - eventTextCsJq10015Client.win32.json
+
+ Dialog
+  - eventTextIeO2GlenTownServer.win32.json
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001_5
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_JQ_001_5_XXX
+
 ## (213) Titus' Compass {Main Story}
  Cutscenes
   - TBD
