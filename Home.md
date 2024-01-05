@@ -561,6 +561,7 @@
   - `(0/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_
     - STT_PT_Talk:PT_TALK_TXT_
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_
 
  ## (001) Love & Trust Depository
@@ -588,16 +589,14 @@
   - eventTextIeP3MegiCastServer.win32.json
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_020_1_*
 
-
-
  ## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
  Cutscenes
   - eventTextCsAq10041Client.win32.json
 
  Dialog
   - eventTextIeW1LeenTownServer.win32.json
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_004_1_XXX
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_1
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_004_1_XXX
   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_AQ_004_1_10
 
  ## (085) Forbidden Lullaby [Girl Detective Rubecca] {Sub Story}
@@ -606,8 +605,38 @@
 
  Dialog
   - eventTextIeW1LeenTownServer.win32.json
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_004_2_XXX
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_2
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_004_2_XXX
+
+ ## (134) An Old Ascetic's Trial [Warriors' Gate] {Job Quests}
+ Cutscenes
+  - eventTextCsJq10011Client.win32.json
+
+ Dialog
+  - eventTextIeO2GlenTownServer.win32.json
+  - eventTextIeO2BecoDungServer.win32.json
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001_1
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_JQ_001_1_XXX
+
+ ## (135) The Road To Carnage [Warriors' Gate] {Job Quests}
+ Cutscenes
+  - eventTextCsJq10012Client.win32.json
+
+ Dialog
+  - eventTextIeO2GlenTownServer.win32.json
+  - eventTextIeO2ViorGateServer.win32.json
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001_2
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_JQ_001_2_XXX
+
+ ## (136) Dark Boundaries [Warriors' Gate] {Job Quests}
+ Cutscenes
+  - eventTextCsJq10013Client.win32.json
+
+ Dialog
+  - eventTextIeO2GlenTownServer.win32.json
+  - eventTextIeO1NagaDungServer.win32.json
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001_3
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_JQ_001_3_XXX
 
 ## (213) Titus' Compass {Main Story}
  Cutscenes
