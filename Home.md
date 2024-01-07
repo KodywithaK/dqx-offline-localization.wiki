@@ -324,7 +324,10 @@
   - eventTextIeR2GranTowlfServer.win32.json
   - eventTextIeR2GramTowr1Server.win32.json (World of Mishua's memories)
   - eventTextIeR2GramCstr1Server.win32.json (World of Mishua's memories)
-  - eventTextIeR6EtenTownfServer.win32.json
+  - eventTextIeR6EtenTownfServer.win32.json (Teleportal Destination)
+  - eventTextIeR6HaguFldfServer.win32.json
+  - eventTextIeR6HaguFldrServer.win32.json
+  - eventTextIeR6JadoDungfServer.win32.json (Creation Cave)
 
 <details><summary>The Story So Far</summary>
 
@@ -394,19 +397,19 @@
     - STT_PT_Talk:PT_TALK_TXT_25_90_X_X
   - `(24/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_030
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_030
-    - STT_PT_Talk:PT_TALK_TXT_25_91_1_1
+    - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
+  - `(25/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_034
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_034
+    - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
+  - `(26/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_035
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_035
+    - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
+  - `(27/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_036
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_036
+    - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
 
-  - `(25/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(26/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(27/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(28/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
+  - `(28/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_037
+    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_037
     - STT_PT_Talk:PT_TALK_TXT_
   - `(29/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
     - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
