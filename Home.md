@@ -587,6 +587,13 @@
   - TBD
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_FQ_009_1_*
 
+ ## (016) Pit-A-Pat Steam Incident {Useful}
+
+ Dialog
+  - eventTextIeE2AzurTownServer.win32.json:48794
+  - eventTextSysQuestsServer.win32.json:48432
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_024_1_XXX
+
  ## (030) Keymaster's Box [Keymasters' Challenges] {Super Useful}
  Dialog
   - eventTextIeP3MegiCastServer.win32.json
@@ -852,6 +859,8 @@
 >    - joutyu tag_map_common_kagi_akeru: Door unlocks
 >    - system medalget:
 >    - System Item: obtained quest item!
+>    - joutyu kapoon: Glasses fog up, Quest 016
+>    - joutyu mizuganagareru: Unclogged the hot water outlet, Quest 016
 > 
 > ## misc.
 >    - <pipipi_mid>: "the next morning" flute
