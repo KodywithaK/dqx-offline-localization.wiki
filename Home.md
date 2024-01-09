@@ -618,6 +618,58 @@
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_2
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_004_2_XXX
 
+ ## (089) Snowy Mountain Search [Champion of Rangao Village] {Sub Story}
+ Cutscenes
+  - eventTextCsAq10101Client.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_1
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_010_1_XXX
+
+ ## (090) Village Sanctum [Champion of Rangao Village] {Sub Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_2
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_010_2_XXX
+
+ ## (091) Village King's Decision [Champion of Rangao Village] {Sub Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_3
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_010_3_XXX
+
+ ## (092) Battle's Curse [Champion of Rangao Village] {Sub Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_4
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_010_4_XXX
+
+ ## (093) Reaper's Judgment [Champion of Rangao Village] {Sub Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_5
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_010_5_XXX
+
  ## (134) An Old Ascetic's Trial [Warriors' Gate] {Job Quests}
  Cutscenes
   - eventTextCsJq10011Client.win32.json
