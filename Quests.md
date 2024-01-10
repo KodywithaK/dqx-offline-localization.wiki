@@ -257,7 +257,7 @@
 |255|
 |256|
 |257|
-|258|
+|258|ユリア妃の願い|Queen Julia's Wish|T. Gran Zedora Castle|Queen Julia|Cleared 241|<sub>1) In T. Gran Zedora Kingdom, go to the armor shop and talk to Renken.<br>2) Obtain 10 Golden Moonlight Threads by defeating Hellbound Hair-Raisers.<br>3) Give Renken the Golden Moonlight Thread.<br>4) Report to Queen Julia.<br>5) Go to the Royal Tomb in T. Reviewle Highway North.<br>6) Report to Queen Julia.</sub>|(5) Faerie Fluff,<br>Brave Gift White {Anlucia's Outfit}
 |259|
 |260|
 |261|
@@ -270,7 +270,7 @@
 |268|
 |269|
 |270|
-|271|
+|271|弟への贈り物|Gift For A Little Brother|F. Melsandy Village|Mishua|Cleared 270|<sub>1) In F. Wald Headwaters, obtain 10 Soft Clays by defeating Mud Mannequins.<br>2) Give Mishua the Soft Clay.<br>3) Talk to Raska.<br>4) In T. Gran Zedora Castle (3F), enter the Western Tower Bedroom and obtain a photo of Anlucia.<br>5) Give Raska the photo of Anlucia.<br>6) Report to Mishua.</sub>|Dragon Charm,<br>Mishua's Clothes Set {Anlucia's Outfit}
 |272|
 |273|
 |274|
