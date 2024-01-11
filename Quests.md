@@ -83,16 +83,16 @@
 |081|
 |082|
 |083|
-|084|それが気がかり|That's Worrying|Leen Village - Chief's House|Rubecca|Sage Hollow tells you collect all the key emblems|<sub>1) Listen to what Chief Setorii has to say in his house.<br>2) Defeat 2 Ancient Lickspittle in the Forgotten Cave of Leenam Fields to obtain the old village census.<br>3) Give the old village census to Rubecca.</sub>|(2) Urbea Silver Coin|
+|084|それが気がかり|That's Worrying|Leen Village - Chief's House|Rubecca|Sage Hollow tells you collect all the key emblems.|<sub>1) Listen to what Chief Setorii has to say in his house.<br>2) Defeat 2 Ancient Lickspittle in the Forgotten Cave of Leenam Fields to obtain the old village census.<br>3) Give the old village census to Rubecca.</sub>|<sub>(2) Urbea Silver Coin</sub>|
 |085|
 |086|
 |087|
 |088|
-|089|
-|090|
-|091|
-|092|
-|093|
+|089|雪山の捜索|Snowy Mountain Search|Rangao Village|Gyuran|Sage Hollow tells you collect all the key emblems.|<sub>1) Go to Ragi Snowfield and give Village King Cliffgain the Nook Grass.<br>2) Return to Village King's chamber.</sub>|<sub>(2) Urbea Coin</sub>|
+|090|村の聖地|Village Sanctum|Rangao Village|Village King Cliffgain|Clear 089|<sub>1) Go to the salt lake in Ezesol Canyon and obtain the Eze Salt from a pot.<br>2) Give Village King Cliffgain the Eze Salt. <br>3) Go to the Village Arena.</sub>|<sub>(5) Ogreed Horn,<br>(3) Royal Ruby</sub>|
+|091|村王の決意|Village King's Decision|Rangao Village|Gyuran|Clear 090|<sub>1) In Rangao Village, listen to what Gyuran has to say.<br>2) In Rangao Village, talk to Kossha.<br>3) Go to the Large Cave in Daz Cavern.<br>4) Report to Gyuran.</sub>|<sub>(5) Ogreed Horn,<br>(5) Red Eye</sub>|
+|092|戦いの呪縛|Battle's Curse|Rangao Village|Gyuran|Clear 091|<sub>1) In Rangao Village, go to Cougar's house.<br>2) In Glen Territory East, go to the Beast's Nest.<br>3) Report to Gyuran.</sub>|<sub>(2) Gold Nugget</sub>|
+|093|死神の審判|Reaper's Judgment|Rangao Village|Gyuran|Clear 092|<sub>1) Give Gyuran the Superior Medicine & Softwort.<br>2) Defeat Revenge Ogre Gagai.<br>3) Report to Gyuran.</sub>|<sub>Red Orb,<br>Battledress Set {Maiyu's Outfit}</sub>|
 |094|
 |095|
 |096|
@@ -221,7 +221,7 @@
 |219|
 |220|
 |221|
-|222|ぬい合わせた願い|Woven Wish|F. Gran Zedora Castle|Noor|Reached T. Gran Zedora Kingdom|<sub>In non-human form, speak with Noor while wearing a full set of your tribe's traditional clothing.<br>(Purchasable in hometown)</sub>|Mini Medal,<br>(5) Faerie Fluff|
+|222|ぬい合わせた願い|Woven Wish|F. Gran Zedora Castle|Noor|Reached T. Gran Zedora Kingdom|<sub>In non-human form, speak with Noor while wearing a full set of your tribe's traditional clothing.<br>(Purchasable in hometown)</sub>|<sub></sub>Mini Medal,<br>(5) Faerie Fluff|
 |223|
 |224|
 |225|
@@ -257,7 +257,7 @@
 |255|
 |256|
 |257|
-|258|ユリア妃の願い|Queen Julia's Wish|T. Gran Zedora Castle|Queen Julia|Cleared 241|<sub>1) In T. Gran Zedora Kingdom, go to the armor shop and talk to Renken.<br>2) Obtain 10 Golden Moonlight Threads by defeating Hellbound Hair-Raisers.<br>3) Give Renken the Golden Moonlight Thread.<br>4) Report to Queen Julia.<br>5) Go to the Royal Tomb in T. Reviewle Highway North.<br>6) Report to Queen Julia.</sub>|(5) Faerie Fluff,<br>Brave Gift White {Anlucia's Outfit}
+|258|ユリア妃の願い|Queen Julia's Wish|T. Gran Zedora Castle|Queen Julia|Cleared 241|<sub>1) In T. Gran Zedora Kingdom, go to the armor shop and talk to Renken.<br>2) Obtain 10 Golden Moonlight Threads by defeating Hellbound Hair-Raisers.<br>3) Give Renken the Golden Moonlight Thread.<br>4) Report to Queen Julia.<br>5) Go to the Royal Tomb in T. Reviewle Highway North.<br>6) Report to Queen Julia.</sub>|<sub></sub>(5) Faerie Fluff,<br>Brave Gift White {Anlucia's Outfit}
 |259|
 |260|
 |261|
@@ -270,7 +270,7 @@
 |268|
 |269|
 |270|
-|271|弟への贈り物|Gift For A Little Brother|F. Melsandy Village|Mishua|Cleared 270|<sub>1) In F. Wald Headwaters, obtain 10 Soft Clays by defeating Mud Mannequins.<br>2) Give Mishua the Soft Clay.<br>3) Talk to Raska.<br>4) In T. Gran Zedora Castle (3F), enter the Western Tower Bedroom and obtain a photo of Anlucia.<br>5) Give Raska the photo of Anlucia.<br>6) Report to Mishua.</sub>|Dragon Charm,<br>Mishua's Clothes Set {Anlucia's Outfit}
+|271|弟への贈り物|Gift For A Little Brother|F. Melsandy Village|Mishua|Cleared 270|<sub>1) In F. Wald Headwaters, obtain 10 Soft Clays by defeating Mud Mannequins.<br>2) Give Mishua the Soft Clay.<br>3) Talk to Raska.<br>4) In T. Gran Zedora Castle (3F), enter the Western Tower Bedroom and obtain a photo of Anlucia.<br>5) Give Raska the photo of Anlucia.<br>6) Report to Mishua.</sub>|<sub>Dragon Charm,<br>Mishua's Clothes Set {Anlucia's Outfit}</sub>|
 |272|
 |273|
 |274|
