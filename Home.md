@@ -622,16 +622,20 @@
  Cutscenes
   - eventTextCsAq10101Client.win32.json
 
+ Dialog
+  - eventTextIeO1RangTownServer.win32.json
+
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_1
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_010_1_XXX
 
  ## (090) Village Sanctum [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - TBD
+  - eventTextCsAq10102Client.win32.json
 
  Dialog
-  - TBD
+  - eventTextIeO1RangTownServer.win32.json
+  - eventTextIeD2EzslFldServer.win32.json (Salt Miner's Hut)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_2
@@ -639,7 +643,7 @@
 
  ## (091) Village King's Decision [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - TBD
+  - eventTextCsAq10103Client.win32.json
 
  Dialog
   - TBD
@@ -650,7 +654,7 @@
 
  ## (092) Battle's Curse [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - TBD
+  - eventTextCsAq10104Client.win32.json
 
  Dialog
   - TBD
@@ -661,7 +665,7 @@
 
  ## (093) Reaper's Judgment [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - TBD
+  - eventTextCsAq10105Client.win32.json
 
  Dialog
   - TBD
