@@ -90,7 +90,7 @@
 |088|
 |089|雪山の捜索|Snowy Mountain Search|Rangao Village|Gyuran|Sage Hollow tells you collect all the key emblems.|<sub>1) Go to Ragi Snowfield and give Village King Cliffgain the Nook Grass.<br>2) Return to Village King's chamber.</sub>|<sub>(2) Urbea Coin</sub>|
 |090|村の聖地|Village Sanctum|Rangao Village|Village King Cliffgain|Clear 089|<sub>1) Go to the salt lake in Ezesol Canyon and obtain the Eze Salt from a pot.<br>2) Give Village King Cliffgain the Eze Salt. <br>3) Go to the Village Arena.</sub>|<sub>(5) Ogreed Horn,<br>(3) Royal Ruby</sub>|
-|091|村王の決意|Village King's Decision|Rangao Village|Gyuran|Clear 090|<sub>1) In Rangao Village, listen to what Gyuran has to say.<br>2) In Rangao Village, talk to Kossha.<br>3) Go to the Large Cave in Daz Cavern.<br>4) Report to Gyuran.</sub>|<sub>(5) Ogreed Horn,<br>(5) Red Eye</sub>|
+|091|村王の決意|Village King's Decision|Rangao Village|Gyuran|Clear 090|<sub>1) In Rangao Village, listen to what Gyuran has to say.<br>2) In Rangao Village, talk to Jeral, then Kossha.<br>3) Go to the Large Cave in Daz Cavern.<br>4) Report to Gyuran.</sub>|<sub>(5) Ogreed Horn,<br>(5) Red Eye</sub>|
 |092|戦いの呪縛|Battle's Curse|Rangao Village|Gyuran|Clear 091|<sub>1) In Rangao Village, go to Cougar's house.<br>2) In Glen Territory East, go to the Beast's Nest.<br>3) Report to Gyuran.</sub>|<sub>(2) Gold Nugget</sub>|
 |093|死神の審判|Reaper's Judgment|Rangao Village|Gyuran|Clear 092|<sub>1) Give Gyuran the Superior Medicine & Softwort.<br>2) Defeat Revenge Ogre Gagai.<br>3) Report to Gyuran.</sub>|<sub>Red Orb,<br>Battledress Set {Maiyu's Outfit}</sub>|
 |094|
