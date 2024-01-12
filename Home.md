@@ -646,7 +646,8 @@
   - eventTextCsAq10103Client.win32.json
 
  Dialog
-  - TBD
+  - eventTextIeO1RangTownServer.win32.json
+  - eventTextIeO1DazuBossServer.win32.json (Daz Cavern - Large Cave)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_3
