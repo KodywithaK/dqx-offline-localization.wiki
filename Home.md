@@ -39,7 +39,7 @@
 </details>
 
 
-## Story of Langao Village [Prologue - Ogre] {Main Story}
+## Story of Rangao Village [Prologue - Ogre] {Main Story}
  Cutscenes
   - eventTextCsO11Client.win32.json
 
@@ -48,22 +48,27 @@
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_002
-    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_OGR1_002
+  - `(01/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_002
+  - `(02/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_003
+  - `(03/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_006
+  - `(04/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_007
+  - `(05/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_008
+  - `(06/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_010
+  - `(07/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_011
 
 </details>
 
 ## Story of Leen Village [Prologue - Weddie] {Main Story}
  Cutscenes
-  - TBD
+  - eventTextCsW11Client.win32.json
 
  Dialog
   - eventTextIeW1LeenTownServer.win32.json
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_
+  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED1_002
+  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED1_
 
 </details>
 
@@ -89,7 +94,14 @@
   - eventTextCsO21Client.win32.json
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32.json 
+  - eventTextIeO2GlenTownServer.win32.json
+
+<details><summary>The Story So Far</summary>
+
+  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_101
+  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_003
+
+</details>
 
 ## Story of Orphea (Key Emblem - White)
  Cutscenes
