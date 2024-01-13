@@ -658,7 +658,7 @@
   - eventTextCsAq10104Client.win32.json
 
  Dialog
-  - TBD
+  - eventTextIeO1RangTownServer.win32.json
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_4
@@ -669,7 +669,7 @@
   - eventTextCsAq10105Client.win32.json
 
  Dialog
-  - TBD
+  - eventTextIeO1RangTownServer.win32.json
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_5
