@@ -556,6 +556,16 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_020
 
+ ## (050) Wandering Monster [Spirit Swordsman's Sorrow] {Sub Story}
+ Cutscenes
+  - eventTextCsAq10111Client.win32.json
+
+ Dialog
+  - eventTextIeO2GlenCastServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_1
+
 ## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
  Cutscenes
   - eventTextCsAq10041Client.win32.json
@@ -583,7 +593,7 @@
   - eventTextIeO1RangTownServer.win32.json
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_1
 
  ## (090) Village Sanctum [Champion of Rangao Village] {Sub Story}
  Cutscenes
@@ -594,7 +604,7 @@
   - eventTextIeD2EzslFldServer.win32.json (Salt Miner's Hut)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_2
 
  ## (091) Village King's Decision [Champion of Rangao Village] {Sub Story}
  Cutscenes
@@ -605,7 +615,7 @@
   - eventTextIeO1DazuBossServer.win32.json (Daz Cavern - Large Cave)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_3
 
  ## (092) Battle's Curse [Champion of Rangao Village] {Sub Story}
  Cutscenes
@@ -615,7 +625,7 @@
   - eventTextIeO1RangTownServer.win32.json
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_4
 
  ## (093) Reaper's Judgment [Champion of Rangao Village] {Sub Story}
  Cutscenes
@@ -625,7 +635,7 @@
   - eventTextIeO1RangTownServer.win32.json
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_5
 
  ## (134) An Old Ascetic's Trial [Warriors' Gate] {Job Quests}
  Cutscenes
