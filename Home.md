@@ -1,6 +1,4 @@
-<details>
-
-<summary>Main Story</summary>
+<details><summary>Main Story</summary>
 
 ## Prologues
 
@@ -187,38 +185,28 @@
 <details><summary>The Story So Far</summary>
 
   - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_001
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_001
     - STT_PT_Talk:PT_TALK_TXT_
   - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_002
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_002
     - STT_PT_Talk:PT_TALK_TXT_
   - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_003
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_003
     - STT_PT_Talk:PT_TALK_TXT_
   - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_005
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_005
     - STT_PT_Talk:PT_TALK_TXT_
   - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_006
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_006
     - STT_PT_Talk:PT_TALK_TXT_
   - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_008
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_008
     - STT_PT_Talk:PT_TALK_TXT_
   - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_009
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_009
     - STT_PT_Talk:PT_TALK_TXT_
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_010
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_010
     - STT_PT_Talk:PT_TALK_TXT_
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_011
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_011
     - STT_PT_Talk:PT_TALK_TXT_
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_014
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_014
     - STT_PT_Talk:PT_TALK_TXT_
   - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_015
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS2_015
     - STT_PT_Talk:PT_TALK_TXT_
+
 </details>
 
  ## Story of F. Celed [3 Butterflies - Amber]
@@ -232,47 +220,34 @@
 <details><summary>The Story So Far</summary>
 
   - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_001
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_001
     - STT_PT_Talk:PT_TALK_TXT_
   - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_002
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_002
     - STT_PT_Talk:PT_TALK_TXT_
   - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_003
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_003
     - STT_PT_Talk:PT_TALK_TXT_
   - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_004
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_004
     - STT_PT_Talk:PT_TALK_TXT_
   - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_005
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_005
     - STT_PT_Talk:PT_TALK_TXT_
   - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_006
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_006
     - STT_PT_Talk:PT_TALK_TXT_
   - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_007
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_007
     - STT_PT_Talk:PT_TALK_TXT_
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_008
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_008
     - STT_PT_Talk:PT_TALK_TXT_
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_009
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_009
     - STT_PT_Talk:PT_TALK_TXT_
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_011
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_011
     - STT_PT_Talk:PT_TALK_TXT_
   - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_013
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_013
     - STT_PT_Talk:PT_TALK_TXT_
   - `(12/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_014
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_014
     - STT_PT_Talk:PT_TALK_TXT_
   - `(13/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_016
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_016
     - STT_PT_Talk:PT_TALK_TXT_
   - `(14/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_018
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS3_018
     - STT_PT_Talk:PT_TALK_TXT_
+
 </details>
 
  ## Story of F. Arahaghiro [3 Butterflies - Green]
@@ -285,38 +260,28 @@
 <details><summary>The Story So Far</summary>
 
   - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_001
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_001
     - STT_PT_Talk:PT_TALK_TXT_
   - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_002
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_002
     - STT_PT_Talk:PT_TALK_TXT_
   - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_004
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_004
     - STT_PT_Talk:PT_TALK_TXT_
   - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_006
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_006
     - STT_PT_Talk:PT_TALK_TXT_
   - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_007
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_007
     - STT_PT_Talk:PT_TALK_TXT_
   - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_010
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_010
     - STT_PT_Talk:PT_TALK_TXT_
   - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_011
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_011
     - STT_PT_Talk:PT_TALK_TXT_
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_012
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_012
     - STT_PT_Talk:PT_TALK_TXT_
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_013
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_013
     - STT_PT_Talk:PT_TALK_TXT_
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_015
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_015
     - STT_PT_Talk:PT_TALK_TXT_
   - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_016
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS4_016
     - STT_PT_Talk:PT_TALK_TXT_
+
 </details>
 
  ## (???) Story of F. Gran Zedora [3 Butterflies - Anlucia's Memories] {Main Story}
@@ -344,92 +309,62 @@
 <details><summary>The Story So Far</summary>
 
   - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_001
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_001
     - STT_PT_Talk:PT_TALK_TXT_25_10_x_x
   - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_002
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_002
     - STT_PT_Talk:PT_TALK_TXT_25_15_x_x
       - STT_PT_Talk:PT_TALK_TXT_25_11_3_x (Fuura)
   - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_004
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_004
     - STT_PT_Talk:PT_TALK_TXT_25_20_x_x
   - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_005
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_005
     - STT_PT_Talk:PT_TALK_TXT_25_30_x_x
   - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_006
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_006
   - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_007
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_007
     - STT_PT_Talk:PT_TALK_TXT_25_40_X_X
   - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_008
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_008
     - STT_PT_Talk:PT_TALK_TXT_25_50_X_X
     - STT_PT_Talk:PT_TALK_TXT_25_53_X_X (Mishua joins the party!)
     - STT_PT_Talk:PT_TALK_TXT_25_57_X_X (Zedra Cave Entered)
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_011
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_011
     - STT_PT_Talk:PT_TALK_TXT_25_60_X_X
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_012
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_012
     - STT_PT_Talk:PT_TALK_TXT_25_70_X_X
     - STT_PT_Talk:PT_TALK_TXT_25_73_X_X (Seabreeze Cave)
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_015
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_015
     - STT_PT_Talk:PT_TALK_TXT_25_75_X_X
   - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_016
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_016
     - STT_PT_Talk:PT_TALK_TXT_PT_TALK_TXT_25_77_X_X
   - `(12/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_017
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_017
   - `(13/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_018
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_018
   - `(14/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_019
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_019
   - `(15/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_020
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_020
   - `(16/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_021
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_021
   - `(17/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_022
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_022
   - `(18/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_023
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_023
   - `(19/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_024
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_024
   - `(20/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_025
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_025
   - `(21/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_026
     - STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_027 (Statue of Despair Defeated)
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_0267
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_027 (Statue of Despair Defeated)
   - `(22/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_028
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_028
     - STT_PT_Talk:PT_TALK_TXT_25_80_X_X
   - `(23/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_029
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_029
     - STT_PT_Talk:PT_TALK_TXT_25_90_X_X
   - `(24/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_030
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_030
     - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
   - `(25/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_034
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_034
     - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
   - `(26/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_035
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_035
     - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
   - `(27/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_036
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_036
     - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
 
   - `(28/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_037
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_037
     - STT_PT_Talk:PT_TALK_TXT_
   - `(29/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
     - STT_PT_Talk:PT_TALK_TXT_
   - `(30/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_NIS5_
     - STT_PT_Talk:PT_TALK_TXT_
   - STT_PT_InOut:STT_PT_INOUT_GUEST_MISHUA
+
 </details>
 
  ## Land of Overlapping Fates
@@ -493,7 +428,12 @@
  Dialog
   - eventTextIeR2GranCastrServer.win32.json
   - eventTextIeR2GranTownrServer.win32.json
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_008_1_*
+
+<details><summary>The Story So Far</summary>
+
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_008
+
+</details>
 
  ## Creeping Dark Footsteps (259)
  Cutscenes
@@ -545,25 +485,20 @@
 
 </details>
 
-<details>
+<details><summary>Sub Story</summary>
 
-<summary>Sub Story</summary>
-
- ## Hero & Witch Finale (242-244; Story of T. Melsandy Village Epilogue)
+## Hero & Witch Finale (242-244; Story of T. Melsandy Village Epilogue)
  Cutscenes
-  - eventTextCsAq20161Client.win32.json
-  - eventTextCsAq20162Client.win32.json
-  - eventTextCsAq20163Client.win32.json
-
+ - eventTextCsAq20161Client.win32.json
+ - eventTextCsAq20162Client.win32.json
+ - eventTextCsAq20163Client.win32.json
  Dialog
-  - eventTextIeR3MelsTownfServer.win32.json
-  - eventTextIeR3MelsTownrServer.win32.json
+ - eventTextIeR3MelsTownfServer.win32.json
+ - eventTextIeR3MelsTownrServer.win32.json
 
 </details>
 
-<details>
-
-<summary>Quests</summary>
+<details><summary>Quests</summary>
 
  ## (XXX) Template
  Cutscenes
@@ -574,61 +509,71 @@
 
  The Story So Far
   - `(0/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_
-    - STT_PT_Talk:PT_TALK_TXT_
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_
+   - STT_PT_Talk:PT_TALK_TXT_
+   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_
 
- ## (001) Love & Trust Depository
+ ## (001) Love & Trust Depository {Super Useful}
  Dialog
   - TBD
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_001_1_*
 
- ## (002) Welcome to the Adventurers' Tavern!
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_001
+
+ ## (002) Welcome to the Adventurers' Tavern! {Super Useful}
  Dialog
   - TBD
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_007_1_*
 
- ## (003) Travel Concierge
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_007
+
+## (003) Travel Concierge {Super Useful}
  Dialog
   - TBD
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_005_1_*
 
- ## (005) Herbal Warrior & Rich Soil
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_005
+
+ ## (005) Herbal Warrior & Rich Soil {Sub Story}
  Dialog
   - TBD
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_FQ_009_1_*
 
- ## (016) Pit-A-Pat Steam Incident {Useful}
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_009
+
+## (016) Pit-A-Pat Steam Incident {Useful}
 
  Dialog
   - eventTextIeE2AzurTownServer.win32.json:48794
   - eventTextSysQuestsServer.win32.json:48432
+
+ The Story So Far
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_024_1_XXX
 
- ## (030) Keymaster's Box [Keymasters' Challenges] {Super Useful}
+## (030) Keymaster's Box [Keymasters' Challenges] {Super Useful}
  Dialog
   - eventTextIeP3MegiCastServer.win32.json
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_020_1_*
 
- ## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_020
+
+## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
  Cutscenes
   - eventTextCsAq10041Client.win32.json
 
  Dialog
   - eventTextIeW1LeenTownServer.win32.json
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_1
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_004_1_XXX
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004
   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_AQ_004_1_10
 
- ## (085) Forbidden Lullaby [Girl Detective Rubecca] {Sub Story}
+## (085) Forbidden Lullaby [Girl Detective Rubecca] {Sub Story}
  Cutscenes
   - eventTextCsAq10042Client.win32.json
 
  Dialog
   - eventTextIeW1LeenTownServer.win32.json
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_2
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_004_2_XXX
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004
 
  ## (089) Snowy Mountain Search [Champion of Rangao Village] {Sub Story}
  Cutscenes
@@ -638,8 +583,7 @@
   - eventTextIeO1RangTownServer.win32.json
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_1
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_010_1_XXX
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010
 
  ## (090) Village Sanctum [Champion of Rangao Village] {Sub Story}
  Cutscenes
@@ -650,8 +594,7 @@
   - eventTextIeD2EzslFldServer.win32.json (Salt Miner's Hut)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_2
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_010_2_XXX
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010
 
  ## (091) Village King's Decision [Champion of Rangao Village] {Sub Story}
  Cutscenes
@@ -662,8 +605,7 @@
   - eventTextIeO1DazuBossServer.win32.json (Daz Cavern - Large Cave)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_3
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_010_3_XXX
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010
 
  ## (092) Battle's Curse [Champion of Rangao Village] {Sub Story}
  Cutscenes
@@ -673,8 +615,7 @@
   - eventTextIeO1RangTownServer.win32.json
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_4
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_010_4_XXX
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010
 
  ## (093) Reaper's Judgment [Champion of Rangao Village] {Sub Story}
  Cutscenes
@@ -684,8 +625,7 @@
   - eventTextIeO1RangTownServer.win32.json
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_5
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_AQ_010_5_XXX
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010
 
  ## (134) An Old Ascetic's Trial [Warriors' Gate] {Job Quests}
  Cutscenes
@@ -694,37 +634,41 @@
  Dialog
   - eventTextIeO2GlenTownServer.win32.json
   - eventTextIeO2BecoDungServer.win32.json
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001_1
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_JQ_001_1_XXX
 
- ## (135) The Road To Carnage [Warriors' Gate] {Job Quests}
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
+
+## (135) The Road To Carnage [Warriors' Gate] {Job Quests}
  Cutscenes
   - eventTextCsJq10012Client.win32.json
 
  Dialog
   - eventTextIeO2GlenTownServer.win32.json
   - eventTextIeO2ViorGateServer.win32.json
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001_2
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_JQ_001_2_XXX
 
- ## (136) Dark Boundaries [Warriors' Gate] {Job Quests}
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
+
+## (136) Dark Boundaries [Warriors' Gate] {Job Quests}
  Cutscenes
   - eventTextCsJq10013Client.win32.json
 
  Dialog
   - eventTextIeO2GlenTownServer.win32.json
   - eventTextIeO1NagaDungServer.win32.json
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001_3
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_JQ_001_3_XXX
 
- ## (137) Strength's End [Warriors' Gate] {Job Quests}
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
+
+## (137) Strength's End [Warriors' Gate] {Job Quests}
  Cutscenes
   - eventTextCsJq10014Client.win32.json
 
  Dialog
   - eventTextIeO2GlenTownServer.win32.json
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001_4
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_JQ_001_4_XXX
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
 
 ## (138) True Enemy [Warriors' Gate] {Job Quests}
  Cutscenes
@@ -732,8 +676,9 @@
 
  Dialog
   - eventTextIeO2GlenTownServer.win32.json
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001_5
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_JQ_001_5_XXX
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
 
 ## (213) Titus' Compass {Main Story}
  Cutscenes
@@ -744,51 +689,69 @@
 
  The Story So Far
   - STT_CareerStoryVer2:SYSTXT_CAREER_STORY_xxxx_xxx
-  - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_xxxx_xxx
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_xQ_xxx_x_*
 
- ## (226) Fairy-Tale Town [Tale Of A Hero & A Girl] {Main Story}
+## (222) Woven Wish
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextSysQuestsServer.win32:78525
+
+ The Story So Far
+- STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_108
+
+## (226) Fairy-Tale Town [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
   - eventTextCsMq2001hClient.win32.json
 
  Dialog
   - eventTextIeR3MelsTownrServer.win32.json
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_001_1_*
 
- ## (227) Chasing Rabbits [Tale Of A Hero & A Girl] {Main Story}
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001
+
+## (227) Chasing Rabbits [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
   - eventTextCsMq20011Client.win32.json
 
  Dialog
   - eventTextIeR3MelsTownrServer.win32.json
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_001_2_*
 
- ## (228) Sinful Hero [Tale Of A Hero & A Girl] {Main Story}
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001
+
+## (228) Sinful Hero [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
   - eventTextCsMq20012Client.win32.json
 
  Dialog
   - eventTextIeR3MelsTownrServer.win32.json
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_001_3_*
 
- ## (229) Witches & Chickens [Tale Of A Hero & A Girl] {Main Story}
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001
+
+## (229) Witches & Chickens [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
   - eventTextCsMq20013Client.win32.json
 
  Dialog
   - eventTextIeR3MelsTownrServer.win32.json
   - eventTextIeR3RonuFldrServer.win32.json
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_001_4_*
 
- ## (230) Little Hero Zankrone [Tale Of A Hero & A Girl] {Main Story}
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001
+
+## (230) Little Hero Zankrone [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
   - eventTextCsMq20014Client.win32.json
 
  Dialog
   - eventTextIeR3MelsTownrServer.win32.json
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_001_5_*
 
- ## (242-244) Hero & Witch Finale [Story of T. Melsandy Village Epilogue]
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001
+
+## (242-244) Hero & Witch Finale [Story of T. Melsandy Village Epilogue]
  Cutscenes
   - eventTextCsAq20161Client.win32.json
   - eventTextCsAq20162Client.win32.json
@@ -804,37 +767,41 @@
 
  Dialog
   - TBD
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_xQ_xxx_x_*
 
  The Story So Far
   - `(0/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_LoadingArasujiVer2:SYSTXT_LOADING_ARASUJI_
+    - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_xQ_xxx
     - STT_PT_Talk:PT_TALK_TXT_
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_
 
- ## (256) Forbidden Box [Keymasters' Challenges] {Super Useful}
+## (256) Forbidden Box [Keymasters' Challenges] {Super Useful}
  Dialog
   - eventTextIeP3MegiCastServer.win32.json
   - eventTextIeR5ArahTownrServer.win32.json
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_020_2_*
 
- ## (257) Wish For Legendary Armor {Super Useful}
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_020
+
+## (257) Wish For Legendary Armor {Super Useful}
  Dialog
   - eventTextIeR2GranTownrServer.win32.json
   - eventTextIeR5ArahTownrServer.win32.json
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_139_1_*
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_139
   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_139_1_20
 
- ## (258) Queen Julia's Wish {Main Story}
+## (258) Queen Julia's Wish {Main Story}
  Cutscenes
   - eventTextCsMq20081Client.win32.json
 
  Dialog
   - eventTextIeR2GranCastrServer.win32.json
   - eventTextIeR2GranTownrServer.win32.json
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_008_1_*
 
- ## (259) Creeping Dark Footsteps {Main Story}
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_008
+
+## (259) Creeping Dark Footsteps {Main Story}
  Cutscenes
   - eventTextCsMq20061Client.win32.json
 
@@ -843,9 +810,11 @@
   - eventTextIeR3WaldFldfServer.win32.json
   - eventTextIeR3RonuFldfServer.win32.json
   - eventTextIeR5DefeFldfServer.win32.json
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_006_1_*
 
- ## (260) Where's Toma? {Main Story}
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_006
+
+## (260) Where's Toma? {Main Story}
  Cutscenes
   - eventTextCsMq20091Client.win32.json
 
@@ -854,16 +823,11 @@
   - eventTextIeR5ArahTownrServer.win32.json
   - eventTextIeR5DefeFldrServer.win32.json
   - STT_PT_Talk:PT_TALK_TXT_27_30_436_30_*
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_009_1_*
 
- ## (TBD) Woven Wish
- Cutscenes
-  - TBD
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_009
 
- Dialog
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_108_1
-  - eventTextSysQuestsServer.win32:78525
-
+ The Story So Far
 </details>
 
  ## Level Cap Increases
@@ -878,9 +842,7 @@
   - eventTextIeE1TuskFldServer.win32.json
   - eventTextIeP3LmonIdo1Server.win32.json
 
-<details>
-
-<summary>Vocations</summary>
+<details><summary>Vocations</summary>
 
  ## Warrior (134-138; Warrior's Gate)
  Cutscenes
