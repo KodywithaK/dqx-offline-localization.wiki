@@ -49,10 +49,10 @@
 |047|
 |048|
 |049|
-|050|さまよえる怪物|Wandering Monster|Glen Castle - Throne Room|Minister Chigri|Obtained the Black Key Emblem|<sub>1) Talk to Borazaru in Lionsgate.<br>2) Report to Minister Chigri.</sub>|<sub>(4) Red Eye</sub>|
-|051|明かされる過去|The Past Revealed|Glen Castle - Servant's Chamber|Danderu|Cleared 050|<sub>1) <br>2) <br>3) Give Danderu the Glen History Vol. 47.</sub>|<sub>(5) Ogreed Horn,<br>(4) Royal Ruby</sub>|
-|052|目覚める剣士|Awakened Swordsman|Glen Castle - Throne Room|Minister Chigri|Cleared 051|<sub>1) <br>2) <br>3) Report to Minister Chigri.</sub>|<sub>(3) Urbea Silver Coin</sub>|
-|053|立ちはだかる守護者|The Standing Guardian|Glen Castle - Throne Room|Minister Chigri|Cleared 052|<sub>1) <br>2) Report to Minister Chigri.</sub>|<sub>Gold Bar</sub>|
+|050|さまよえる怪物|Wandering Monster|Glen Castle - Throne Room|Minister Chigri|Obtained the Black Key Emblem|<sub>1) Talk to Borazaar in Lionsgate.<br>2) Report to Minister Chigri.</sub>|<sub>(4) Red Eye</sub>|
+|051|明かされる過去|The Past Revealed|Glen Castle - Servant's Chamber|Danderu|Cleared 050|<sub>1) Speak with Minister Chigri, then Danderu.<br>2) In Landonfoot, investigate the Forgotten Library to obtain the book 'Glen History, Vol. 47'.<br>3) Give Danderu the book 'Glen History, Vol. 47'.</sub>|<sub>(5) Ogreed Horn,<br>(4) Royal Ruby</sub>|
+|052|目覚める剣士|Awakened Swordsman|Glen Castle - Throne Room|Minister Chigri|Cleared 051|<sub>1) In Calsadora Volcano, Dwachakka, obtain the Requiem Candle by defeating Killer Torches.<br>2) Go to Swordsman Mound in Becon Valley, and light the Requiem Candle.<br>3) Report to Minister Chigri.</sub>|<sub>(3) Urbea Silver Coin</sub>|
+|053|立ちはだかる守護者|The Standing Guardian|Glen Castle - Throne Room|Minister Chigri|Cleared 052|<sub>1) In Landon Mountains, defeat Water Dragon Gilgish.<br>2) Report to Minister Chigri.</sub>|<sub>Gold Bar</sub>|
 |054|語り継がれる真実|Passed-Down Proof|Glen Castle - Throne Room|Minister Chigri|Cleared 053|<sub>1) Go to Swordsman Mound in Becon Valley and defeat Spirit Swordsman Ouren to obtain Realm's Chalice.<br>2) Give Minister Chigri Realm's Chalice.</sub>|<sub>Red Orb</sub>|
 |055|
 |056|
