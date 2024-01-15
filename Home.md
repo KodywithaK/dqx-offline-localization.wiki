@@ -566,6 +566,28 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_1
 
+ ## (051) The Past Revealed [Spirit Swordsman's Sorrow] {Sub Story}
+ Cutscenes
+  - eventTextCsAq10112Client.win32.json
+
+ Dialog
+  - eventTextIeO2GlenCastServer.win32.json
+  - eventTextSysBookshelfsServer.win32.json (Forgotten Library)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_2
+
+ ## (052) Awakened Swordsman [Spirit Swordsman's Sorrow] {Sub Story}
+ Cutscenes
+  - eventTextCsAq10113Client.win32.json
+
+ Dialog
+  - eventTextIeO2GlenCastServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_3
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_AQ_011_3_10
+
 ## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
  Cutscenes
   - eventTextCsAq10041Client.win32.json
