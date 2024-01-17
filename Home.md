@@ -588,6 +588,26 @@
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_3
   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_AQ_011_3_10
 
+ ## (053) The Standing Guardian [Spirit Swordsman's Sorrow] {Sub Story}
+ Cutscenes
+  - eventTextCsAq10114Client.win32.json
+
+ Dialog
+  - eventTextIeO2GlenCastServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_4
+
+ ## (054) Passed-Down Proof [Spirit Swordsman's Sorrow] {Sub Story}
+ Cutscenes
+  - eventTextCsAq10115Client.win32.json
+
+ Dialog
+  - eventTextIeO2GlenCastServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_5
+
 ## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
  Cutscenes
   - eventTextCsAq10041Client.win32.json
