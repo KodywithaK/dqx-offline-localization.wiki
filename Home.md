@@ -540,6 +540,13 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_009
 
+ ## (010) Actress In A Rugged Town
+ Dialog
+  - eventTextIeO2GlenTownServer.win32.json
+
+ The Story So Far
+   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_033_1
+
 ## (016) Pit-A-Pat Steam Incident {Useful}
 
  Dialog
