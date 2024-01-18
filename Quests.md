@@ -9,7 +9,7 @@
 |007|
 |008|
 |009|
-|010|
+|010|無骨な町のアクトレス|Actress In A Rugged Town|Glen Castletown|Shurina|<sub>N/A</sub>|<sub>1) Perform the emote 'Ethene's Greeting' in front of Shurina.<br>(Learned through story progression)</sub>|<sub>Bonus Orb</sub>|
 |011|
 |012|
 |013|
@@ -221,7 +221,7 @@
 |219|
 |220|
 |221|
-|222|ぬい合わせた願い|Woven Wish|F. Gran Zedora Castle|Noor|Reached T. Gran Zedora Kingdom|<sub>In non-human form, speak with Noor while wearing a full set of your tribe's traditional clothing.<br>(Purchasable in hometown)</sub>|<sub></sub>Mini Medal,<br>(5) Faerie Fluff|
+|222|ぬい合わせた願い|Woven Wish|F. Gran Zedora Castle|Noor|Reached T. Gran Zedora Kingdom|<sub>1) In non-human form, speak with Noor while wearing a full set of your tribe's traditional clothing.<br>(Purchasable in hometown)</sub>|<sub></sub>Mini Medal,<br>(5) Faerie Fluff|
 |223|
 |224|
 |225|
