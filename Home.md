@@ -540,12 +540,28 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_009
 
+ ## (006) Washed-Up Love Letter {Sub Story}
+ Dialog
+  - eventTextIeW2JureTownServer.win32.json
+  - eventTextIeW2MuzeFldnServer.win32.json (Kyurarana Coast)
+
+ The Story So Far
+   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_010_1
+   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_FQ_010_1_10
+
  ## (010) Actress In A Rugged Town
  Dialog
   - eventTextIeO2GlenTownServer.win32.json
 
  The Story So Far
    - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_033_1
+
+ ## (011) Spellbound By Equipment Sets {Sub Story}
+ Dialog
+  - eventTextIeW2JureTownServer.win32.json
+
+ The Story So Far
+   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_034_1
 
 ## (016) Pit-A-Pat Steam Incident {Useful}
 
