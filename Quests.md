@@ -19,7 +19,7 @@
 |017|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |018|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |019|||||<sub></sub>|<sub></sub>|<sub></sub>|
-|020|||||<sub></sub>|<sub></sub>|<sub></sub>|
+|020|そうびぶくろ超整理術|Super Sorting Technique|Medal Owner's Mansion, Luckland|Sasarana|<sub>N/A</sub>|<sub>1) In Royal City Kamiharmui North, listen to Matoi's story.<br>2) In Megistris City, speak with Pappol.<br>3) In the Gilzad Region, obtain the Special Storage Key by defeating Wild Chappies.<br>4) In Dolworm Kingdom, Give bank-teller Memeri the Special Storage Key, and receive the Scarlet Vial.<br>5) Give Pappol the Scarlet Vial.<br>6) In Verinard Castletown's church, speak with Kyasou.<br>7) At the eastern tip of Booner Rainforest examine the stone monument to obtain the Vaccine Pouch.<br>8) Give Pappol the Vaccine Pouch.<br>9) Report to Sasarana.</sub>|<sub>Equipment bag capacity increases to 200.</sub>|
 |021|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |022|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |023|||||<sub></sub>|<sub></sub>|<sub></sub>|
@@ -76,8 +76,8 @@
 |074|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |075|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |076|||||<sub></sub>|<sub></sub>|<sub></sub>|
-|077|||||<sub></sub>|<sub></sub>|<sub></sub>|
-|078|||||<sub></sub>|<sub></sub>|<sub></sub>|
+|077|超整理術の奥義|Super Secret Sorting Technique|Medal Owner's Mansion, Luckland|Sasarana|<sub>Cleared 20</sub>|<sub>1) <br>2) <br>3) <br>4) Report to Sasarana.</sub>|<sub>Equipment bag capacity increases to 300.</sub>|
+|078|失われた摂理|Lost Laws|Medal Owner's Mansion, Luckland|Sasarana|<sub>Cleared 77</sub>|<sub>1) <br>2) <br>3) <br>4) Report to Rubooch.</sub>|<sub>Equipment bag capacity increases to 400.</sub>|
 |079|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |080|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |081|||||<sub></sub>|<sub></sub>|<sub></sub>|
@@ -132,7 +132,7 @@
 |130|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |131|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |132|||||<sub></sub>|<sub></sub>|<sub></sub>|
-|133|||||<sub></sub>|<sub></sub>|<sub></sub>|
+|133|思い出の整理術|Organizing Memories Technique|Medal Owner's Mansion, Luckland|Sasarana|<sub>Cleared 78</sub>|<sub>1) <br>2) <br>3) <br>4) <br>5) <br>6) <br>7) Give Sasarana the Celestial Law Document.</sub>|<sub>Equipment bag capacity increases to 500.</sub>|
 |134|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |135|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |136|||||<sub></sub>|<sub></sub>|<sub></sub>|
