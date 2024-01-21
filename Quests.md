@@ -84,7 +84,7 @@
 |082|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |083|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |084|それが気がかり|That's Worrying|Leen Village - Chief's House|Rubecca|<sub>Sage Hollow tells you collect all the key emblems.</sub>|<sub>1) Listen to what Chief Setorii has to say in his house.<br>2) Defeat 2 Ancient Lickspittle in the Forgotten Cave of Leenam Fields to obtain the old village census.<br>3) Give the old village census to Rubecca.</sub>|<sub>(2) Urbea Silver Coin</sub>|
-|085|||||<sub></sub>|<sub></sub>|<sub></sub>|
+|085|禁断の子守唄|Forbidden Lullaby|Leen Village - Chief's House|Rubecca|<sub>Cleared 084</sub>|<sub>1) In Leen Village, speak with Barbasa.<br>2) In Julet, listen to what Mozul has to say.<br>3) In Julet's church, examine the wardrobes to find the Poet's Notebook.</sub>|<sub>(5) Wenal Shell<br>(3) Savvy Sapphire</sub>|
 |086|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |087|||||<sub></sub>|<sub></sub>|<sub></sub>|
 |088|||||<sub></sub>|<sub></sub>|<sub></sub>|
