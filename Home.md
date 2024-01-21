@@ -639,7 +639,7 @@
   - eventTextIeW1LeenTownServer.win32.json
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_1
   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_AQ_004_1_10
 
 ## (085) Forbidden Lullaby [Girl Detective Rubecca] {Sub Story}
@@ -648,7 +648,10 @@
 
  Dialog
   - eventTextIeW1LeenTownServer.win32.json
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004
+  - eventTextIeW2JureTownServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_2
 
  ## (089) Snowy Mountain Search [Champion of Rangao Village] {Sub Story}
  Cutscenes
