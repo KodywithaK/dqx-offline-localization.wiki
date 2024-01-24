@@ -653,6 +653,28 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_2
 
+## (086) A Girl Who Invokes Death [Girl Detective Rubecca] {Sub Story}
+ Cutscenes
+  - eventTextCsAq10043Client.win32.json
+
+ Dialog
+  - eventTextIeW1LeenTownServer.win32.json
+  - eventTextIeW2JureTownServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_3
+
+## (087) The End's Voice [Girl Detective Rubecca] {Sub Story}
+ Cutscenes
+  - eventTextCsAq10044Client.win32.json
+
+ Dialog
+  - eventTextIeW1LeenTownServer.win32.json
+  - eventTextIeW2JureTownServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_4
+
  ## (089) Snowy Mountain Search [Champion of Rangao Village] {Sub Story}
  Cutscenes
   - eventTextCsAq10101Client.win32.json
