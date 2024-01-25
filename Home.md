@@ -514,10 +514,11 @@
 
  ## (001) Love & Trust Depository {Super Useful}
  Dialog
-  - TBD
+  - eventTextSysQuestsServer.win32.json:43979
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_001
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_001_1
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_001_1_10_2
 
  ## (002) Welcome to the Adventurers' Tavern! {Super Useful}
  Dialog
@@ -528,10 +529,11 @@
 
 ## (003) Travel Concierge {Super Useful}
  Dialog
-  - TBD
+  - eventTextSysQuestsServer.win32.json:48565
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_005
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_005_1
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_005_1_10
 
  ## (005) Herbal Warrior & Rich Soil {Sub Story}
  Dialog
