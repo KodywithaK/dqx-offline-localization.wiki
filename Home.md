@@ -659,7 +659,6 @@
 
  Dialog
   - eventTextIeW1LeenTownServer.win32.json
-  - eventTextIeW2JureTownServer.win32.json
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_3
@@ -670,10 +669,11 @@
 
  Dialog
   - eventTextIeW1LeenTownServer.win32.json
-  - eventTextIeW2JureTownServer.win32.json
+  - eventTextIeW1LaidFldServer.win32.json (Prayer Inn)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_4
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_AQ_004_4_30
 
  ## (089) Snowy Mountain Search [Champion of Rangao Village] {Sub Story}
  Cutscenes
