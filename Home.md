@@ -677,6 +677,16 @@
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_4
   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_AQ_004_4_30
 
+## (088) Rubecca & Fiya [Girl Detective Rubecca] {Sub Story}
+ Cutscenes
+  - eventTextCsAq10045Client.win32.json
+
+ Dialog
+  - eventTextIeW1LeenTownServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_5
+
  ## (089) Snowy Mountain Search [Champion of Rangao Village] {Sub Story}
  Cutscenes
   - eventTextCsAq10101Client.win32.json
