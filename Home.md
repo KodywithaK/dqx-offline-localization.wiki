@@ -739,6 +739,16 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_5
 
+ ## (104) To Purchase A Plushie {Sub Story}
+ Cutscenes
+  - eventTextCsFq10011Client.win32.json
+
+ Dialog
+  - eventTextIeO3GartCastServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_001_1
+
  ## (134) An Old Ascetic's Trial [Warriors' Gate] {Job Quests}
  Cutscenes
   - eventTextCsJq10011Client.win32.json
