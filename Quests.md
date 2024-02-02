@@ -1,10 +1,10 @@
 |#|QuestNameJP|QuestNameEN|Location|Client|Requirement|Details|Reward|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-|:-|
-|001|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|002|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|003|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|004|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|005|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|001|<sub>愛と信頼のゴールド銀行</sub>|<sub>Love & Trust Bank</sub>|<sub>Any Bank</sub>|<sub>Any Bank Clerk</sub>|<sub>Complete prologue</sub>|<sub>1) Obtain the Glittering Ink by defeating Bubble Slimes.<br>2) Give the Bank Clerk the Glittering Ink.</sub>|<sub>Gold Banks become available for use</sub>|
+|002|<sub>冒険者の酒場へようこそ！</sub>|<sub>Welcome to the Adventurers' Tavern</sub>|<sub>Any Adventurers' Tavern</sub>|<sub>Any Tavern Matchmaker</sub>|<sub>Complete prologue</sub>|<sub>1) Obtain the Birdsong Nectar from Luckland's Material Shop.<br>2) Give the Tavern Matchmaker the Birdsong Nectar.</sub>|<sub>Adventurers' Tavern become available for use<br>(1) Urubea Gold Coin</sub>|
+|003|<sub>旅のお供にコンシェルジュ</sub>|<sub>Travel Concierge</sub>|<sub>Any Travel Concierge</sub>|<sub>Any Travel Concierge Receptionist</sub>|<sub>Complete prologue</sub>|<sub>1) Obtain Astolnium by defeating She-Slimes.<br>2) Give the Travel Concierge Receptionist the Astolnium.</sub>|<sub>Travel Concierge become available for use<br>(1) Urubea Gold Coin</sub>|
+|004|<sub>想いを花に込めて</sub>|<sub>Put Your Feelings Into Flowers</sub>|<sub>Windy City Azlan</sub>|<sub>Maetake</sub>|<sub>N/A</sub>|<sub>1) In Azlan Region obtain the Wind Lily.<br>2) Show Maetake the Wind Lily.<br>3) Give Fushiko the Wind Lily.<br>4) Report to Maetake.</sub>|<sub>(5) Magic Water</sub>|
+|005|<sub>薬草戦士と豊かな土</sub>|<sub>Herbal Warrior & Rich Soil</sub>|<sub>Glen Castletown</sub>|<sub>Ban</sub>|<sub>N/A</sub>|<sub>1) In Glen Region East, obtain Muddy Hand Mud by defeating Muddy Hands.<br>2) Give Ban the Muddy Hand Mud.</sub>|<sub>(5) Special Medicine</sub>|
 |006|<sub>流れ着いた愛の詩</sub>|<sub>Washed-Up Love Letter</sub>|<sub>Julet</sub>|<sub>Marieve</sub>|<sub>N/A</sub>|<sub>1) On King Ladis Island, obtain the Happiness Plume by defeating Pogoin' Penguins.<br>2) Give Marieve the Happiness Plume, and get Marieve's Letter in return. <br>3) In Kyurarana Coast, give Mouron Marieve's Letter.<br>4) Report to Marieve.</sub>|<sub>(4) Pink Pearl</sub>|
 |007|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |008|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
