@@ -745,9 +745,60 @@
 
  Dialog
   - eventTextIeO3GartCastServer.win32.json
+  - eventTextIeP2OlfeFldeServer.win32.json (Orphea Region East - Pipi's Inn)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_001_1
+
+ ## (106) King's Hunting [Gazbaran's Fang] {Sub Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeO3GartCastServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_1
+
+ ## (107) Move Out! Rescue Party [Gazbaran's Fang] {Sub Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeO3GartCastServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_2
+
+ ## (108) Who's The Traitor!? [Gazbaran's Fang] {Sub Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeO3GartCastServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_3
+
+ ## (109) Sword's Successor [Gazbaran's Fang] {Sub Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeO3GartCastServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_4
+
+ ## (110) Princess, Fang, And Plushie [Gazbaran's Fang] {Sub Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeO3GartCastServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_5
 
  ## (134) An Old Ascetic's Trial [Warriors' Gate] {Job Quests}
  Cutscenes
