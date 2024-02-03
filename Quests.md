@@ -105,11 +105,11 @@
 |103|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |104|<sub>ぬいぐるみを買いに</sub>|<sub>To Purchase A Plushie</sub>|<sub>Gartlant Castle (4F)<br>Royal Chamber</sub>|<sub>Princess Zelarim</sub>|<sub>Obtained the Red Key Emblem</sub>|<sub>1) In Gartlant Castletown's plushie shop, listen to what Zackes has to say.<br>2) In Orphea Region East at Pipi's Inn, purchase a plushie from Pirukuno.<br>3) In Gartlant Castletown's plushie shop, give Captain Spindle the plushie and get the Choco-God Plushie from Zackes.<br>4) Give Princess Zelarim the Choco-God Plushie.</sub>|<sub>(3) Royal Ruby</sub>|
 |105|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|106|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|107|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|108|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|109|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|110|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|106|<sub>王様のハンティング</sub>|<sub>King's Hunting</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 104</sub>|<sub>1) At Zama Beacon, speak with Janga.<br>2) Obtain the Earth Dragon Horn by defeating Drag Racers.<br>3) Report to Janga.</sub>|<sub>(1) Urubea Gold Coin</sub>|
+|107|<sub>進め！　レスキュー隊</sub>|<sub>Move Out! Rescue Party</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 106</sub>|<sub>1) In Glen Territory West, visit Gregor's Cavern, and give the collapsed soldier an Antidote Herb & Moonwort Bulb.<br>2 Return to Gartlant Castle's Throne Room.</sub>|<sub>(2) Ogreed Horn,<br>(1) Urubea Gold Coin</sub>|
+|108|<sub>裏切り者はだれだ！？</sub>|<sub>Who's The Traitor!?</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 107</sub>|<sub>1) In Hunter's Den at Hunter's Rest Area, defeat Demonic Spindle.<br>2 Return to Gartlant Castle's Throne Room.</sub>|<sub>(10) Red Eye</sub>|
+|109|<sub>剣の継承者</sub>|<sub>Sword's Successor</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 108</sub>|<sub>1) In Pirate's Underground Hideout's Secret Room, defeat 3 Demonic Soldiers.<br>2 Return to Gartlant's Castle's Throne Room.</sub>|<sub>(3) Urubea Gold Coin</sub>|
+|110|<sub>王女と牙とぬいぐるみ</sub>|<sub>Princess, Fang, And Plushie</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 109</sub>|<sub>1) In the Royal Chamber, speak with Princess Zelarim, then receive the King Grossner's request.<br>2) In the Captain's Room (2F), speak with Captain Spindle.<br>3) In Budley Rock Zone at Budlial Tomb, defeat Demonic Zexen.<br>4) Return to Gartlant Castle's Throne Room.</sub>|<sub>(1) Red Orb,<br>(1) Seed of Strength</sub>|
 |111|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |112|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |113|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
