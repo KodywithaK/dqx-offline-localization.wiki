@@ -752,17 +752,19 @@
 
  ## (106) King's Hunting [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - TBD
+  - eventTextCsAq10121Client.win32.json
 
  Dialog
   - eventTextIeO3GartCastServer.win32.json
+  - eventTextIeO2ZamaFldServer.win32.json (Zama Pass)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_1
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_AQ_012_1_20
 
  ## (107) Move Out! Rescue Party [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - TBD
+  - eventTextCsAq10122Client.win32.json
 
  Dialog
   - eventTextIeO3GartCastServer.win32.json
@@ -772,7 +774,7 @@
 
  ## (108) Who's The Traitor!? [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - TBD
+  - eventTextCsAq10123Client.win32.json
 
  Dialog
   - eventTextIeO3GartCastServer.win32.json
@@ -782,7 +784,7 @@
 
  ## (109) Sword's Successor [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - TBD
+  - eventTextCsAq10124Client.win32.json
 
  Dialog
   - eventTextIeO3GartCastServer.win32.json
@@ -792,7 +794,7 @@
 
  ## (110) Princess, Fang, And Plushie [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - TBD
+  - eventTextCsAq10125Client.win32.json
 
  Dialog
   - eventTextIeO3GartCastServer.win32.json
