@@ -581,6 +581,18 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_020
 
+ ## (046) Oath Of The Red Sun {Useful}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_043_1
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_043_1_10
+  - STT_Quest_PerticularReward:TEXT_QUESTPARTICULARREWARD_KQ_043_1
+
  ## (050) Wandering Monster [Spirit Swordsman's Sorrow] {Sub Story}
  Cutscenes
   - eventTextCsAq10111Client.win32.json
