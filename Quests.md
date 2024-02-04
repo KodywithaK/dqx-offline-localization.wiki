@@ -33,22 +33,22 @@
 |031|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |032|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |033|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|034|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|035|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|036|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|037|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|038|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|039|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|040|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|041|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|042|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|043|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|044|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|045|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|046|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|047|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|048|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|049|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|034|<sub>ヘアカラー始めます♪</sub>|<sub>Start Hair Coloring ♪</sub>|<sub>Any Beauty Salon</sub>|<sub>Any Hair Stylist</sub>|<sub>N/A</sub>|<sub>1) Obtain the Magical Essence by defeating Aloehahas.<br>2) Give the hair stylist the Magical Essence.</sub>|<sub>Ability to change your appearance at the Beauty Salon</sub>|
+|035|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
+|036|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
+|037|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
+|038|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
+|039|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
+|040|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
+|041|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
+|042|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
+|043|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
+|044|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
+|045|<sub>霧の中の呼び声</sub>|<sub>A Call In The Mist</sub>|<sub>Inamino Highway<br>Mountain Pass</sub>|<sub>Higan</sub>|<sub>Cleared 034</sub>|<sub>1) In Inamino Highway, obtain the Night Fog Ring by defeating Beckonrings.<br>2) Give Higan the Night Fog Ring.</sub>|<sub>New Hair Color "Mist-Gray" Added<br>(1) Urubea Silver Coin</sub>|
+|046|<sub>紅き落日の誓い</sub>|<sub>Oath Of The Red Setting Sun</sub>|<sub>Gert Strait<br>Inn</sub>|<sub>Barba</sub>|<sub>Cleared 034</sub>|<sub>1) In Gert Strait, obtain the Flag of the Setting Sun by defeating Peekabogres.<br>2) Give Barba the Flag of the Setting Sun.</sub>|<sub>New Hair Color "Sunset" Added<br>(1) Urubea Silver Coin</sub>|
+|047|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
+|048|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
+|049|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
 |050|<sub>さまよえる怪物</sub>|<sub>Wandering Monster</sub>|<sub>Glen Castle<br>Throne Room</sub>|<sub>Minister Chigri</sub>|<sub>Obtained the Black Key Emblem</sub>|<sub>1) Talk to Borazaar in Lionsgate.<br>2) Report to Minister Chigri.</sub>|<sub>(4) Red Eye</sub>|
 |051|<sub>明かされる過去</sub>|<sub>The Past Revealed</sub>|<sub>Glen Castle<br>Servant's Chamber</sub>|<sub>Danderu</sub>|<sub>Cleared 050</sub>|<sub>1) Speak with Minister Chigri, then Danderu.<br>2) In Landonfoot, investigate the Forgotten Library to obtain the book 'Glen History, Vol. 47'.<br>3) Give Danderu the book 'Glen History, Vol. 47'.</sub>|<sub>(5) Ogreed Horn,<br>(4) Royal Ruby</sub>|
 |052|<sub>目覚める剣士</sub>|<sub>Awakened Swordsman</sub>|<sub>Glen Castle<br>Throne Room</sub>|<sub>Minister Chigri</sub>|<sub>Cleared 051</sub>|<sub>1) In Calsadora Volcano, Dwachakka, obtain the Requiem Candle by defeating Killer Torches.<br>2) Go to Swordsman Mound in Becon Valley, and light the Requiem Candle.<br>3) Report to Minister Chigri.</sub>|<sub>(3) Urbea Silver Coin</sub>|
