@@ -1,38 +1,38 @@
 |#|QuestNameJP|QuestNameEN|Location|Client|Requirement|Details|Reward|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-|:-|
-|001|<sub>愛と信頼のゴールド銀行</sub>|<sub>Love & Trust Bank</sub>|<sub>Any Bank</sub>|<sub>Any Bank Clerk</sub>|<sub>Complete prologue</sub>|<sub>1) Obtain the Glittering Ink by defeating Bubble Slimes.<br>2) Give the Bank Clerk the Glittering Ink.</sub>|<sub>Gold Banks become available for use</sub>|
-|002|<sub>冒険者の酒場へようこそ！</sub>|<sub>Welcome to the Adventurers' Tavern</sub>|<sub>Any Adventurers' Tavern</sub>|<sub>Any Tavern Matchmaker</sub>|<sub>Complete prologue</sub>|<sub>1) Obtain the Birdsong Nectar from Luckland's Material Shop.<br>2) Give the Tavern Matchmaker the Birdsong Nectar.</sub>|<sub>Adventurers' Tavern become available for use<br>(1) Urubea Gold Coin</sub>|
-|003|<sub>旅のお供にコンシェルジュ</sub>|<sub>Travel Concierge</sub>|<sub>Any Travel Concierge</sub>|<sub>Any Travel Concierge Receptionist</sub>|<sub>Complete prologue</sub>|<sub>1) Obtain Astolnium by defeating She-Slimes.<br>2) Give the Travel Concierge Receptionist the Astolnium.</sub>|<sub>Travel Concierge become available for use<br>(1) Urubea Gold Coin</sub>|
+|001|<sub>愛と信頼のゴールド銀行</sub>|<sub>Love & Trust Bank</sub>|<sub>Any Bank</sub>|<sub>Any Bank Clerk</sub>|<sub>Complete prologue</sub>|<sub>1) Obtain the Glittering Ink by defeating Bubble Slimes.<br>2) Give the Bank Clerk the Glittering Ink.</sub>|<sub>Gold Banks now available for use</sub>|
+|002|<sub>冒険者の酒場へようこそ！</sub>|<sub>Welcome to the Adventurers' Tavern</sub>|<sub>Any Adventurers' Tavern</sub>|<sub>Any Tavern Matchmaker</sub>|<sub>Complete prologue</sub>|<sub>1) Obtain the Birdsong Nectar from Luckland's Material Shop.<br>2) Give the Tavern Matchmaker the Birdsong Nectar.</sub>|<sub>Adventurers' Tavern now available for use<br>(1) Urubea Gold Coin</sub>|
+|003|<sub>旅のお供にコンシェルジュ</sub>|<sub>Travel Concierge</sub>|<sub>Any Travel Concierge</sub>|<sub>Any Travel Concierge Receptionist</sub>|<sub>Complete prologue</sub>|<sub>1) Obtain Astolnium by defeating She-Slimes.<br>2) Give the Travel Concierge Receptionist the Astolnium.</sub>|<sub>Travel Concierge now available for use<br>(1) Urubea Gold Coin</sub>|
 |004|<sub>想いを花に込めて</sub>|<sub>Put Your Feelings Into Flowers</sub>|<sub>Windy City Azlan</sub>|<sub>Maetake</sub>|<sub>N/A</sub>|<sub>1) In Azlan Region obtain the Wind Lily.<br>2) Show Maetake the Wind Lily.<br>3) Give Fushiko the Wind Lily.<br>4) Report to Maetake.</sub>|<sub>(5) Magic Water</sub>|
 |005|<sub>薬草戦士と豊かな土</sub>|<sub>Herbal Warrior & Rich Soil</sub>|<sub>Glen Castletown</sub>|<sub>Ban</sub>|<sub>N/A</sub>|<sub>1) In Glen Region East, obtain Muddy Hand Mud by defeating Muddy Hands.<br>2) Give Ban the Muddy Hand Mud.</sub>|<sub>(5) Special Medicine</sub>|
 |006|<sub>流れ着いた愛の詩</sub>|<sub>Washed-Up Love Letter</sub>|<sub>Julet</sub>|<sub>Marieve</sub>|<sub>N/A</sub>|<sub>1) On King Ladis Island, obtain the Happiness Plume by defeating Pogoin' Penguins.<br>2) Give Marieve the Happiness Plume, and get Marieve's Letter in return. <br>3) In Kyurarana Coast, give Mouron Marieve's Letter.<br>4) Report to Marieve.</sub>|<sub>(4) Pink Pearl</sub>|
-|007|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|008|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|009|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|010|<sub>無骨な町のアクトレス</sub>|<sub>Actress In A Rugged Town</sub>|<sub>Glen Castletown</sub>|<sub>Shurina</sub>|<sub>N/A</sub>|<sub>1) Perform the emote 'Ethene's Greeting' in front of Shurina.<br>(Learned through story progression)</sub>|<sub>Bonus Orb</sub>|
-|011|<sub>セット装備に酔いしれろ</sub>|<sub>Spellbound By Equipment Sets</sub>|<sub>Julet</sub>|<sub>Reterio</sub>|<sub>N/A</sub>|<sub>1) Speak with Reterio while wearing the Fencing Hat, Fencing Cloak, and Fencing Boots.</sub>|<sub>Bonus Orb</sub>|
-|012|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|013|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|014|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|015|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|016|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|017|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|018|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|019|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|007|<sub></sub>|<sub></sub>|<sub>Mount Gatara</sub>|<sub>Tsuugo</sub>|<sub>N/A</sub>|<sub>1) .<br>2) Report to Tsuugo.</sub>|<sub>(4) Technicolor Dreamcloth</sub>|
+|008|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub>1) .<br>2) Give _ the _.</sub>|<sub>(4) Magic Water</sub>|
+|009|<sub></sub>|<sub></sub>|<sub>Windy City Azlan</sub>|<sub>Maitake</sub>|<sub>N/A</sub>|<sub>1) , speak with Maitake.</sub>|<sub>Bonus Ball</sub>|
+|010|<sub>無骨な町のアクトレス</sub>|<sub>Actress In A Rugged Town</sub>|<sub>Glen Castletown</sub>|<sub>Shurina</sub>|<sub>N/A</sub>|<sub>1) Perform the emote 'Ethene's Greeting' in front of Shurina.<br>(Learned through story progression)</sub>|<sub>Bonus Ball</sub>|
+|011|<sub>セット装備に酔いしれろ</sub>|<sub>Spellbound By Equipment Sets</sub>|<sub>Julet</sub>|<sub>Reterio</sub>|<sub>N/A</sub>|<sub>1) Speak with Reterio while wearing the Fencing Hat, Fencing Cloak, and Fencing Boots.</sub>|<sub>Bonus Ball</sub>|
+|012|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub>Bonus Ball</sub>|
+|013|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub>Bonus Ball</sub>|
+|014|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|015|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|016|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|017|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|018|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|019|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
 |020|<sub>そうびぶくろ超整理術</sub>|<sub>Super Sorting Technique</sub>|<sub>Medal Owner's Mansion, Luckland</sub>|<sub>Sasarana</sub>|<sub>N/A</sub>|<sub>1) In Royal City Kamiharmui North, listen to Matoi's story.<br>2) In Megistris City, speak with Pappol.<br>3) In the Gilzad Region, obtain the Special Storage Key by defeating Wild Chappies.<br>4) In Dolworm Kingdom, Give bank-teller Memeri the Special Storage Key, and receive the Scarlet Vial.<br>5) Give Pappol the Scarlet Vial.<br>6) In Verinard Castletown's church, speak with Kyasou.<br>7) At the eastern tip of Booner Rainforest examine the stone monument to obtain the Vaccine Pouch.<br>8) Give Pappol the Vaccine Pouch.<br>9) Report to Sasarana.</sub>|<sub>Equipment bag capacity increases to 200.</sub>|
-|021|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|022|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|023|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|024|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|025|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|026|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|027|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|028|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|029|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|030|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|031|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|032|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|033|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|021|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|022|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 21<br>Fishing LVL≥18</sub>|<sub></sub>|<sub></sub>|
+|023|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 22<br>Fishing LVL≥23</sub>|<sub></sub>|<sub></sub>|
+|024|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 23<br>Fishing LVL≥28</sub>|<sub></sub>|<sub></sub>|
+|025|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|026|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|027|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|028|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|029|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|030|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|031|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|032|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|033|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
 |034|<sub>ヘアカラー始めます♪</sub>|<sub>Start Hair Coloring ♪</sub>|<sub>Any Beauty Salon</sub>|<sub>Any Hair Stylist</sub>|<sub>N/A</sub>|<sub>1) Obtain the Magical Essence by defeating Aloehahas.<br>2) Give the hair stylist the Magical Essence.</sub>|<sub>Ability to change your appearance at the Beauty Salon</sub>|
 |035|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
 |036|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
@@ -50,20 +50,20 @@
 |048|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
 |049|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034</sub>|<sub></sub>|<sub>New Hair Color "" Added<br>(1) Urubea Silver Coin</sub>|
 |050|<sub>さまよえる怪物</sub>|<sub>Wandering Monster</sub>|<sub>Glen Castle<br>Throne Room</sub>|<sub>Minister Chigri</sub>|<sub>Obtained the Black Key Emblem</sub>|<sub>1) Talk to Borazaar in Lionsgate.<br>2) Report to Minister Chigri.</sub>|<sub>(4) Red Eye</sub>|
-|051|<sub>明かされる過去</sub>|<sub>The Past Revealed</sub>|<sub>Glen Castle<br>Servant's Chamber</sub>|<sub>Danderu</sub>|<sub>Cleared 050</sub>|<sub>1) Speak with Minister Chigri, then Danderu.<br>2) In Landonfoot, investigate the Forgotten Library to obtain the book 'Glen History, Vol. 47'.<br>3) Give Danderu the book 'Glen History, Vol. 47'.</sub>|<sub>(5) Ogreed Horn,<br>(4) Royal Ruby</sub>|
+|051|<sub>明かされる過去</sub>|<sub>The Past Revealed</sub>|<sub>Glen Castle<br>Servant's Chamber</sub>|<sub>Danderu</sub>|<sub>Cleared 050</sub>|<sub>1) Speak with Minister Chigri, then Danderu.<br>2) In Landonfoot, investigate the Forgotten Library to obtain the book 'Glen History, Vol. 47'.<br>3) Give Danderu the book 'Glen History, Vol. 47'.</sub>|<sub>(5) Ogreed Horn<br>(4) Royal Ruby</sub>|
 |052|<sub>目覚める剣士</sub>|<sub>Awakened Swordsman</sub>|<sub>Glen Castle<br>Throne Room</sub>|<sub>Minister Chigri</sub>|<sub>Cleared 051</sub>|<sub>1) In Calsadora Volcano, Dwachakka, obtain the Requiem Candle by defeating Killer Torches.<br>2) Go to Swordsman Mound in Becon Valley, and light the Requiem Candle.<br>3) Report to Minister Chigri.</sub>|<sub>(3) Urbea Silver Coin</sub>|
 |053|<sub>立ちはだかる守護者</sub>|<sub>The Standing Guardian</sub>|<sub>Glen Castle<br>Throne Room</sub>|<sub>Minister Chigri</sub>|<sub>Cleared 052</sub>|<sub>1) At Cloudtop Lake in Landon Mountains, defeat Water Dragon Gilgish.<br>2) Report to Minister Chigri.</sub>|<sub>Gold Bar</sub>|
 |054|<sub>語り継がれる真実</sub>|<sub>Passed-Down Proof</sub>|<sub>Glen Castle<br>Throne Room</sub>|<sub>Minister Chigri</sub>|<sub>Cleared 053</sub>|<sub>1) Go to Swordsman Mound in Becon Valley and defeat Spirit Swordsman Ouren to obtain Realm's Chalice.<br>2) Give Minister Chigri Realm's Chalice.</sub>|<sub>Red Orb</sub>|
-|055|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|056|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|057|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|058|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|059|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|060|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|061|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|062|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|063|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|064|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|055|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Obtained the Yellow Key Emblem</sub>|<sub></sub>|<sub></sub>|
+|056|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 55</sub>|<sub></sub>|<sub></sub>|
+|057|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 56</sub>|<sub></sub>|<sub></sub>|
+|058|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 57</sub>|<sub></sub>|<sub></sub>|
+|059|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 58</sub>|<sub></sub>|<sub></sub>|
+|060|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Obtained the Blue Key Emblem</sub>|<sub></sub>|<sub></sub>|
+|061|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 60</sub>|<sub></sub>|<sub></sub>|
+|062|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 61</sub>|<sub></sub>|<sub></sub>|
+|063|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 62</sub>|<sub></sub>|<sub></sub>|
+|064|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 63</sub>|<sub></sub>|<sub></sub>|
 |065|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |066|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |067|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
@@ -89,10 +89,10 @@
 |087|<sub>終わりの声</sub>|<sub>The End's Voice</sub>|<sub>Leen Village<br>Chief's House</sub>|<sub>Rubecca</sub>|<sub>Cleared 086</sub>|<sub>1) At Leen Village Orphanage, listen to Balcha about the origin of the orphanage's name.<br>2) At Prayer Inn in Leenam Fields, speak with Priest Lileigh.<br>3) In Juleria Underground Mine, obtain the Priest's Keyring by defeating Undentured Servants.<br>4) Give Rubecce the Priest's Keyring.</sub>|<sub>(2) Gold Nugget</sub>|
 |088|<sub>ルベカとフィーヤ</sub>|<sub>Rubecca And Fiya</sub>|<sub>Leen Village<br>Chief's House</sub>|<sub>Rubecca</sub>|<sub>Cleared 087</sub>|<sub>1) Go to Dolroy Falls South in Booner Rainforest.<br>2) In Booner Rock Cave, defeat the Naluviathan.<br>3) At Memorial Beach, approach the cenotaph.</sub>|<sub>Blue Orb</sub>|
 |089|<sub>雪山の捜索</sub>|<sub>Snowy Mountain Search</sub>|<sub>Rangao Village</sub>|<sub>Gyuran</sub>|<sub>Sage Hollow tells you collect all the key emblems.</sub>|<sub>1) Go to Ragi Snowfield and give Village King Cliffgain the Nook Grass.<br>2) Return to Village King's chamber.</sub>|<sub>(2) Urbea Coin</sub>|
-|090|<sub>村の聖地</sub>|<sub>Village Sanctum</sub>|<sub>Rangao Village</sub>|<sub>Village King Cliffgain</sub>|<sub>Cleared 089</sub>|<sub>1) Go to the salt lake in Ezesol Canyon and obtain the Eze Salt from a pot.<br>2) Give Village King Cliffgain the Eze Salt. <br>3) Go to the Village Arena.</sub>|<sub>(5) Ogreed Horn,<br>(3) Royal Ruby</sub>|
-|091|<sub>村王の決意</sub>|<sub>Village King's Decision</sub>|<sub>Rangao Village</sub>|<sub>Gyuran</sub>|<sub>Cleared 090</sub>|<sub>1) In Rangao Village, listen to what Gyuran has to say.<br>2) In Rangao Village, talk to Jeral, then Kossha.<br>3) Go to the Large Cave in Daz Cavern.<br>4) Report to Gyuran.</sub>|<sub>(5) Ogreed Horn,<br>(5) Red Eye</sub>|
+|090|<sub>村の聖地</sub>|<sub>Village Sanctum</sub>|<sub>Rangao Village</sub>|<sub>Village King Cliffgain</sub>|<sub>Cleared 089</sub>|<sub>1) Go to the salt lake in Ezesol Canyon and obtain the Eze Salt from a pot.<br>2) Give Village King Cliffgain the Eze Salt. <br>3) Go to the Village Arena.</sub>|<sub>(5) Ogreed Horn<br>(3) Royal Ruby</sub>|
+|091|<sub>村王の決意</sub>|<sub>Village King's Decision</sub>|<sub>Rangao Village</sub>|<sub>Gyuran</sub>|<sub>Cleared 090</sub>|<sub>1) In Rangao Village, listen to what Gyuran has to say.<br>2) In Rangao Village, talk to Jeral, then Kossha.<br>3) Go to the Large Cave in Daz Cavern.<br>4) Report to Gyuran.</sub>|<sub>(5) Ogreed Horn<br>(5) Red Eye</sub>|
 |092|<sub>戦いの呪縛</sub>|<sub>Battle's Curse</sub>|<sub>Rangao Village</sub>|<sub>Gyuran</sub>|<sub>Cleared 091</sub>|<sub>1) In Rangao Village, go to Cougar's house.<br>2) In Glen Territory East, go to the Beast's Nest.<br>3) Report to Gyuran.</sub>|<sub>(2) Gold Nugget</sub>|
-|093|<sub>死神の審判</sub>|<sub>Reaper's Judgment</sub>|<sub>Rangao Village</sub>|<sub>Gyuran</sub>|<sub>Cleared 092</sub>|<sub>1) Give Gyuran the Superior Medicine & Softwort.<br>2) Defeat Revenge Ogre Gagai.<br>3) Report to Gyuran.</sub>|<sub>Red Orb,<br>Battledress Set {Maiyu's Outfit}</sub>|
+|093|<sub>死神の審判</sub>|<sub>Reaper's Judgment</sub>|<sub>Rangao Village</sub>|<sub>Gyuran</sub>|<sub>Cleared 092</sub>|<sub>1) Give Gyuran the Superior Medicine & Softwort.<br>2) Defeat Revenge Ogre Gagai.<br>3) Report to Gyuran.</sub>|<sub>(1) Red Orb<br>Battledress Set {Maiyu's Outfit}</sub>|
 |094|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |095|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |096|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
@@ -106,15 +106,15 @@
 |104|<sub>ぬいぐるみを買いに</sub>|<sub>To Purchase A Plushie</sub>|<sub>Gartlant Castle (4F)<br>Royal Chamber</sub>|<sub>Princess Zelarim</sub>|<sub>Obtained the Red Key Emblem</sub>|<sub>1) In Gartlant Castletown's plushie shop, listen to what Zackes has to say.<br>2) In Orphea Region East at Pipi's Inn, purchase a plushie from Pirukuno.<br>3) In Gartlant Castletown's plushie shop, give Captain Spindle the plushie and get the Choco-God Plushie from Zackes.<br>4) Give Princess Zelarim the Choco-God Plushie.</sub>|<sub>(3) Royal Ruby</sub>|
 |105|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |106|<sub>王様のハンティング</sub>|<sub>King's Hunting</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 104</sub>|<sub>1) At Zama Beacon, speak with Janga.<br>2) Obtain the Earth Dragon Horn by defeating Drag Racers.<br>3) Report to Janga.</sub>|<sub>(1) Urubea Gold Coin</sub>|
-|107|<sub>進め！　レスキュー隊</sub>|<sub>Move Out! Rescue Party</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 106</sub>|<sub>1) In Glen Territory West, visit Gregor's Cavern, and give the collapsed soldiers an Antidote Herb & Moonwort Bulb.<br>2 Return to Gartlant Castle's Throne Room.</sub>|<sub>(2) Ogreed Horn,<br>(1) Urubea Gold Coin</sub>|
-|108|<sub>裏切り者はだれだ！？</sub>|<sub>Who's The Traitor!?</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 107</sub>|<sub>1) In Hunter's Den at Hunter's Rest Area, defeat Demonic Spindle.<br>2 Return to Gartlant Castle's Throne Room.</sub>|<sub>(10) Red Eye</sub>|
-|109|<sub>剣の継承者</sub>|<sub>Sword's Successor</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 108</sub>|<sub>1) In the Pirate's Underground Hideout's Secret Room, defeat 3 Demonic Soldiers.<br>2 Return to Gartlant's Castle's Throne Room.</sub>|<sub>(3) Urubea Gold Coin</sub>|
-|110|<sub>王女と牙とぬいぐるみ</sub>|<sub>Princess, Fang, And Plushie</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 109</sub>|<sub>1) In the Royal Chamber (4F), speak with Princess Zelarim, then receive the King Grossner's request.<br>2) In the Captain's Room (2F), speak with Captain Spindle.<br>3) In Budley Rock Zone at Budlial Tomb, defeat Demonic Zexen.<br>4) Return to Gartlant Castle's Throne Room.</sub>|<sub>(1) Red Orb,<br>(1) Seed of Strength</sub>|
-|111|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|112|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|113|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|114|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|115|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|107|<sub>進め！　レスキュー隊</sub>|<sub>Move Out! Rescue Party</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 106</sub>|<sub>1) In Glen Territory West, visit Gregor's Cavern, and give the collapsed soldiers an Antidote Herb & Moonwort Bulb.<br>2) Return to Gartlant Castle's Throne Room.</sub>|<sub>(2) Ogreed Horn<br>(1) Urubea Gold Coin</sub>|
+|108|<sub>裏切り者はだれだ！？</sub>|<sub>Who's The Traitor!?</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 107</sub>|<sub>1) In Hunter's Den at Hunter's Rest Area, defeat Demonic Spindle.<br>2) Return to Gartlant Castle's Throne Room.</sub>|<sub>(10) Red Eye</sub>|
+|109|<sub>剣の継承者</sub>|<sub>Sword's Successor</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 108</sub>|<sub>1) In the Pirate's Underground Hideout's Secret Room, defeat 3 Demonic Soldiers.<br>2) Return to Gartlant's Castle's Throne Room.</sub>|<sub>(3) Urubea Gold Coin</sub>|
+|110|<sub>王女と牙とぬいぐるみ</sub>|<sub>Princess, Fang, And Plushie</sub>|<sub>Gartlant Castle (3F)<br>Throne Room</sub>|<sub>King Grossner</sub>|<sub>Cleared 109</sub>|<sub>1) In the Royal Chamber (4F), speak with Princess Zelarim, then receive the King Grossner's request.<br>2) In the Captain's Room (2F), speak with Captain Spindle.<br>3) In Budley Rock Zone at Budlial Tomb, defeat Demonic Zexen.<br>4) Return to Gartlant Castle's Throne Room.</sub>|<sub>(1) Red Orb<br>(1) Seed of Strength</sub>|
+|111|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>(1) Urubea Gold Coin</sub>|
+|112|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>(2) Eltona Daffodil<br>(1) Urubea Gold Coin</sub>|
+|113|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>(10) Green Eye</sub>|
+|114|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>(3) Urubea Gold Coin</sub>|
+|115|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>(1) Green Orb<br>(1) Seed of Magic</sub>|
 |116|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |117|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |118|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
@@ -221,7 +221,7 @@
 |219|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |220|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |221|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|222|<sub>ぬい合わせた願い</sub>|<sub>Woven Wish</sub>|<sub>F. Gran Zedora Castle</sub>|<sub>Noor</sub>|<sub>Reached T. Gran Zedora Kingdom</sub>|<sub>1) In non-human form, speak with Noor while wearing a full set of your tribe's traditional clothing.<br>(Purchasable in hometown)</sub>|<sub>Mini Medal,<br>(5) Faerie Fluff</sub>|
+|222|<sub>ぬい合わせた願い</sub>|<sub>Woven Wish</sub>|<sub>F. Gran Zedora Castle</sub>|<sub>Noor</sub>|<sub>Reached T. Gran Zedora Kingdom</sub>|<sub>1) In non-human form, speak with Noor while wearing a full set of your tribe's traditional clothing.<br>(Purchasable in hometown)</sub>|<sub>(1) Mini Medal<br>(5) Faerie Fluff</sub>|
 |223|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |224|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |225|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
@@ -257,7 +257,7 @@
 |255|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |256|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |257|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|258|<sub>ユリア妃の願い</sub>|<sub>Queen Julia's Wish</sub>|<sub>T. Gran Zedora Castle</sub>|<sub>Queen Julia</sub>|<sub>Cleared 241</sub>|<sub>1) In T. Gran Zedora Kingdom, go to the armor shop and talk to Renken.<br>2) Obtain 10 Golden Moonlight Threads by defeating Hellbound Hair-Raisers.<br>3) Give Renken the Golden Moonlight Thread.<br>4) Report to Queen Julia.<br>5) Go to the Royal Tomb in T. Reviewle Highway North.<br>6) Report to Queen Julia.</sub>|<sub>(5) Faerie Fluff,<br>Brave Gift White {Anlucia's Outfit}</sub>|
+|258|<sub>ユリア妃の願い</sub>|<sub>Queen Julia's Wish</sub>|<sub>T. Gran Zedora Castle</sub>|<sub>Queen Julia</sub>|<sub>Cleared 241</sub>|<sub>1) In T. Gran Zedora Kingdom, go to the armor shop and talk to Renken.<br>2) Obtain 10 Golden Moonlight Threads by defeating Hellbound Hair-Raisers.<br>3) Give Renken the Golden Moonlight Thread.<br>4) Report to Queen Julia.<br>5) Go to the Royal Tomb in T. Reviewle Highway North.<br>6) Report to Queen Julia.</sub>|<sub>(5) Faerie Fluff<br>Brave Gift White {Anlucia's Outfit}</sub>|
 |259|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |260|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |261|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
@@ -270,7 +270,7 @@
 |268|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |269|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |270|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|271|<sub>弟への贈り物</sub>|<sub>Gift For A Little Brother</sub>|<sub>F. Melsandy Village</sub>|<sub>Mishua</sub>|<sub>Cleared 270</sub>|<sub>1) In F. Wald Headwaters, obtain 10 Soft Clays by defeating Mud Mannequins.<br>2) Give Mishua the Soft Clay.<br>3) Talk to Raska.<br>4) In T. Gran Zedora Castle (3F), enter the Western Tower Bedroom and obtain a photo of Anlucia.<br>5) Give Raska the photo of Anlucia.<br>6) Report to Mishua.</sub>|<sub>Dragon Charm,<br>Mishua's Clothes Set {Anlucia's Outfit}</sub>|
+|271|<sub>弟への贈り物</sub>|<sub>Gift For A Little Brother</sub>|<sub>F. Melsandy Village</sub>|<sub>Mishua</sub>|<sub>Cleared 270</sub>|<sub>1) In F. Wald Headwaters, obtain 10 Soft Clays by defeating Mud Mannequins.<br>2) Give Mishua the Soft Clay.<br>3) Talk to Raska.<br>4) In T. Gran Zedora Castle (3F), enter the Western Tower Bedroom and obtain a photo of Anlucia.<br>5) Give Raska the photo of Anlucia.<br>6) Report to Mishua.</sub>|<sub>(1) Dragon Charm<br>Mishua's Clothes Set {Anlucia's Outfit}</sub>|
 |272|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |273|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |274|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
