@@ -794,12 +794,13 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_3
 
- ## (109) Sword's Successor [Gazbaran's Fang] {Sub Story}
+ ## (109) The Sword's Successor [Gazbaran's Fang] {Sub Story}
  Cutscenes
   - eventTextCsAq10124Client.win32.json
 
  Dialog
   - eventTextIeO3GartCastServer.win32.json
+  - eventTextIeO3KigaFldServer.win32.json (Gilzad Region - Pirate's Hideout - Entrance)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_4
