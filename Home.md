@@ -644,6 +644,7 @@
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_5
+  - STT_Syougou:NAME_SYOUGOU_QUEST_STORY_11
 
 ## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
  Cutscenes
@@ -814,6 +815,7 @@
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_5
+  - STT_Syougou:NAME_SYOUGOU_QUEST_STORY_12
 
  ## (134) An Old Ascetic's Trial [Warriors' Gate] {Job Quests}
  Cutscenes
