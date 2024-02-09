@@ -260,30 +260,30 @@
 |258|<sub>ユリア妃の願い</sub>|<sub>Queen Julia's Wish</sub>|<sub>T. Gran Zedora Castle</sub>|<sub>Queen Julia</sub>|<sub>Cleared 241</sub>|<sub>1) In T. Gran Zedora Kingdom, go to the armor shop and talk to Renken.<br>2) Obtain 10 Golden Moonlight Threads by defeating Hellbound Hair-Raisers.<br>3) Give Renken the Golden Moonlight Thread.<br>4) Report to Queen Julia.<br>5) Go to the Royal Tomb in T. Reviewle Highway North.<br>6) Report to Queen Julia.</sub>|<sub>(5) Faerie Fluff<br>Brave Gift White {Anlucia's Outfit}</sub>|
 |259|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |260|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|261|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|262|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|263|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|264|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|265|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|266|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|267|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|268|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|269|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|270|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|261|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 260</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .</sub>|<sub>(2) Red Orb</sub>|
+|262|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 260</sub>|<sub>1) .<br>2) .</sub>|<sub>(3) Green Orb</sub>|
+|263|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 260</sub>|<sub>1) .<br>2) .<br>3) </sub>|<sub>(5) Faerie Fluff</sub>|
+|264|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 260</sub>|<sub>1) .<br>2) .</sub>|<sub>(2) Yellow Orb</sub>|
+|265|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 260</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .</sub>|<sub>(2) Blue Orb</sub>|
+|266|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 260</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .</sub>|<sub>(2) Purple Orb</sub>|
+|267|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 266</sub>|<sub>1) .<br>2) .</sub>|<sub></sub>|
+|268|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 267</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .</sub>|<sub></sub>|
+|269|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 252, 268</sub>|<sub>1) .<br>2) .</sub>|<sub></sub>|
+|270|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 261, 263, 264, 265, 268</sub>|<sub>1) .<br>2) .<br>3) .</sub>|<sub></sub>|
 |271|<sub>弟への贈り物</sub>|<sub>Gift For A Little Brother</sub>|<sub>F. Melsandy Village</sub>|<sub>Mishua</sub>|<sub>Cleared 270</sub>|<sub>1) In F. Wald Headwaters, obtain 10 Soft Clays by defeating Mud Mannequins.<br>2) Give Mishua the Soft Clay.<br>3) Talk to Raska.<br>4) In T. Gran Zedora Castle (3F), enter the Western Tower Bedroom and obtain a photo of Anlucia.<br>5) Give Raska the photo of Anlucia.<br>6) Report to Mishua.</sub>|<sub>(1) Dragon Charm<br>Mishua's Clothes Set {Anlucia's Outfit}</sub>|
-|272|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|273|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|274|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|275|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|276|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|277|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|278|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|272|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 270</sub>|<sub></sub>|<sub></sub>|
+|273|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 272</sub>|<sub></sub>|<sub></sub>|
+|274|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 272</sub>|<sub></sub>|<sub></sub>|
+|275|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 272</sub>|<sub></sub>|<sub></sub>|
+|276|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 274</sub>|<sub></sub>|<sub></sub>|
+|277|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 275</sub>|<sub></sub>|<sub></sub>|
+|278|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 273</sub>|<sub></sub>|<sub></sub>|
 |279|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|280|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|281|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|282|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|283|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|284|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|285|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|286|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|287|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|280|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>In T. Ethene Village Underground, meet with Galapagod.</sub>|<sub>1) .<br>2) .</sub>|<sub>(2) Green Orb</sub>|
+|281|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 280</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .</sub>|<sub></sub>|
+|282|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 281</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .</sub>|<sub></sub>|
+|283|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 219, 282</sub>|<sub>1) .<br>2) .<br>3) .</sub>|<sub></sub>|
+|284|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 283</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .</sub>|<sub></sub>|
+|285|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 284</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .</sub>|<sub></sub>|
+|286|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 212</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .<br>7) .</sub>|<sub></sub>|
+|287|<sub>当選！夢のルーラストーン</sub>|<sub>Winner! Dream Zoomstone</sub>|<sub>T. Gran Zedora Kingdom</sub>|<sub>Lynx</sub>|<sub>Version 2 Post-Game</sub>|<sub>1) In Celedot Mountain Pass at night, obtain the Lunar Zoombloom.<br>2) Give Lynx the Lunar Zoombloom.<br>3) Defeat the Big Bang Boulder that appears upon usage.</sub>|<sub>Zoom Booster</sub>|
