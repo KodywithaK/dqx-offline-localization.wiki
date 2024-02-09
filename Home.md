@@ -870,6 +870,18 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
 
+ ## (212) Goddess Will & Liberation [Level Cap Increase] {Super Useful}
+ Cutscenes
+  - eventTextCsKq10223Client.win32.json (Tsusukul Field)
+  - eventTextCsKq10224Client.win32.json (Orphea)
+
+ Dialog
+  - eventTextIeE1TuskFldServer.win32.json (Tsusukul Field)
+  - eventTextIeP2OlfeTownServer.win32.json (Orphea)
+
+ The Story So Far
+   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_HQ_001_1
+
 ## (213) Titus' Compass {Main Story}
  Cutscenes
   - TBD
@@ -1017,7 +1029,16 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_009
 
+ ## (286) Like A Guiding Light [Level Cap Increase] {Super Useful}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeW3BonrFldServer.win32.json
+
  The Story So Far
+   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_HQ_001_2
+
 </details>
 
  ## Level Cap Increases
