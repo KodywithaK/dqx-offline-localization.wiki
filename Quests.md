@@ -215,51 +215,51 @@
 |213|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |214|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |215|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|216|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|217|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|218|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|219|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|220|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|221|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|216|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Reached T. Gran Zedora Kingdom</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .</sub>|<sub>(5) Lottery Ticket</sub>|
+|217|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Reached T. Gran Zedora Kingdom</sub>|<sub>1) .<br>2) .</sub>|<sub>(3) Yggdrasil Leaf</sub>|
+|218|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Reached T. Gran Zedora Kingdom</sub>|<sub>1) .<br>2) .<br>3) .</sub>|<sub>(5) Darkonium</sub>|
+|219|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Reached T. Gran Zedora Kingdom</sub>|<sub>1) .<br>2) .<br>3) .</sub>|<sub>(1) Mini Medal<br>(5) Darkonium</sub>|
+|220|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Reached T. Gran Zedora Kingdom</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .</sub>|<sub>(1) Wood Carved Rosary<br>(5) Spellbound Bough</sub>|
+|221|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Reached T. Gran Zedora Kingdom</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .</sub>|<sub>(5) Darkonium</sub>|
 |222|<sub>ぬい合わせた願い</sub>|<sub>Woven Wish</sub>|<sub>F. Gran Zedora Castle</sub>|<sub>Noor</sub>|<sub>Reached T. Gran Zedora Kingdom</sub>|<sub>1) In non-human form, speak with Noor while wearing a full set of your tribe's traditional clothing.<br>(Purchasable in hometown)</sub>|<sub>(1) Mini Medal<br>(5) Faerie Fluff</sub>|
-|223|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|224|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|225|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|226|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|227|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|228|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|229|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|230|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|231|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|232|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|233|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|234|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|235|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|236|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|237|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|238|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|239|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|240|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|241|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|242|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|243|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|244|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|245|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|246|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|247|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|248|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|249|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|250|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|251|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|252|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|253|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|254|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|255|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|256|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|257|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|223|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 034,<br>Reached T. Gran Zedora Kingdom</sub>|<sub></sub>|<sub></sub>|
+|224|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 223</sub>|<sub></sub>|<sub></sub>|
+|225|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 224</sub>|<sub></sub>|<sub></sub>|
+|226|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Reached T. Melsandy Village</sub>|<sub></sub>|<sub></sub>|
+|227|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 226</sub>|<sub></sub>|<sub></sub>|
+|228|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 227</sub>|<sub></sub>|<sub></sub>|
+|229|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 228</sub>|<sub></sub>|<sub></sub>|
+|230|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 229</sub>|<sub></sub>|<sub></sub>|
+|231|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Reached T. Celed</sub>|<sub></sub>|<sub></sub>|
+|232|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 231</sub>|<sub></sub>|<sub></sub>|
+|233|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 232</sub>|<sub></sub>|<sub></sub>|
+|234|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 233</sub>|<sub></sub>|<sub></sub>|
+|235|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 234</sub>|<sub></sub>|<sub></sub>|
+|236|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Reached T. Arahaghiro Kingdom</sub>|<sub></sub>|<sub></sub>|
+|237|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 236</sub>|<sub></sub>|<sub></sub>|
+|238|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 237</sub>|<sub></sub>|<sub></sub>|
+|239|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 238</sub>|<sub></sub>|<sub></sub>|
+|240|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 239</sub>|<sub></sub>|<sub></sub>|
+|241|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 230, 235, 240</sub>|<sub></sub>|<sub></sub>|
+|242|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 230</sub>|<sub></sub>|<sub></sub>|
+|243|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 242</sub>|<sub></sub>|<sub></sub>|
+|244|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 243</sub>|<sub></sub>|<sub></sub>|
+|245|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 220, 235</sub>|<sub></sub>|<sub></sub>|
+|246|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 245</sub>|<sub></sub>|<sub></sub>|
+|247|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 246</sub>|<sub></sub>|<sub></sub>|
+|248|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 240</sub>|<sub></sub>|<sub></sub>|
+|249|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 248</sub>|<sub></sub>|<sub></sub>|
+|250|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 249</sub>|<sub></sub>|<sub></sub>|
+|251|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 241</sub>|<sub></sub>|<sub></sub>|
+|252|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Job LVL≥50,<br>Reached T. Alltrades Abbey</sub>|<sub></sub>|<sub></sub>|
+|253|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Job LVL≥60,<br>Cleared 252</sub>|<sub></sub>|<sub></sub>|
+|254|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Job LVL≥70,<br>Cleared 253</sub>|<sub></sub>|<sub></sub>|
+|255|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Job LVL≥80,<br>Cleared 254</sub>|<sub></sub>|<sub></sub>|
+|256|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 030,<br>Reached T. Arahaghiro Kingdom</sub>|<sub></sub>|<sub></sub>|
+|257|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 256,<br>Reached T. Gran Zedora Kingdom</sub>|<sub></sub>|<sub></sub>|
 |258|<sub>ユリア妃の願い</sub>|<sub>Queen Julia's Wish</sub>|<sub>T. Gran Zedora Castle</sub>|<sub>Queen Julia</sub>|<sub>Cleared 241</sub>|<sub>1) In T. Gran Zedora Kingdom, go to the armor shop and talk to Renken.<br>2) Obtain 10 Golden Moonlight Threads by defeating Hellbound Hair-Raisers.<br>3) Give Renken the Golden Moonlight Thread.<br>4) Report to Queen Julia.<br>5) Go to the Royal Tomb in T. Reviewle Highway North.<br>6) Report to Queen Julia.</sub>|<sub>(5) Faerie Fluff<br>Brave Gift White {Anlucia's Outfit}</sub>|
-|259|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|260|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|259|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 258</sub>|<sub></sub>|<sub></sub>|
+|260|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 259</sub>|<sub></sub>|<sub></sub>|
 |261|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 260</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .</sub>|<sub>(2) Red Orb</sub>|
 |262|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 260</sub>|<sub>1) .<br>2) .</sub>|<sub>(3) Green Orb</sub>|
 |263|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 260</sub>|<sub>1) .<br>2) .<br>3) </sub>|<sub>(5) Faerie Fluff</sub>|
