@@ -284,12 +284,13 @@
 
 </details>
 
- ## (???) Story of F. Gran Zedora [3 Butterflies - Anlucia's Memories] {Main Story}
+ ## (01-29) Story of F. Gran Zedora [3 Butterflies - Anlucia's Memories] {Main Story}
  Cutscenes
   - eventTextCsN52Client.win32.json
   - eventTextCsC22Client.win32.json (Gate of Trials)
   - eventTextCsN62Client.win32.json (World of Mishua's Memories)
   - eventTextCsN72Client.win32.json (Anlucia Restored)
+  - eventTextCsS12Client.win32.json (Used Brave Stone to return to T. Lendersia)
 
  Dialog
   - eventTextIeR2GranTownfServer.win32.json
@@ -308,71 +309,75 @@
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_001
+  - STT_PT_InOut:STT_PT_INOUT_GUEST_MISHUA
+  - `(01/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_001
     - STT_PT_Talk:PT_TALK_TXT_25_10_x_x
-  - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_002
+  - `(02/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_002
     - STT_PT_Talk:PT_TALK_TXT_25_15_x_x
       - STT_PT_Talk:PT_TALK_TXT_25_11_3_x (Fuura)
-  - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_004
+  - `(03/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_004
     - STT_PT_Talk:PT_TALK_TXT_25_20_x_x
-  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_005
+  - `(04/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_005
     - STT_PT_Talk:PT_TALK_TXT_25_30_x_x
-  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_006
-  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_007
+  - `(05/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_006
+  - `(06/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_007
     - STT_PT_Talk:PT_TALK_TXT_25_40_X_X
-  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_008
+  - `(07/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_008
     - STT_PT_Talk:PT_TALK_TXT_25_50_X_X
     - STT_PT_Talk:PT_TALK_TXT_25_53_X_X (Mishua joins the party!)
     - STT_PT_Talk:PT_TALK_TXT_25_57_X_X (Zedra Cave Entered)
-  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_011
+  - `(08/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_011
     - STT_PT_Talk:PT_TALK_TXT_25_60_X_X
-  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_012
+  - `(09/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_012
     - STT_PT_Talk:PT_TALK_TXT_25_70_X_X
     - STT_PT_Talk:PT_TALK_TXT_25_73_X_X (Seabreeze Cave)
-  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_015
+  - `(10/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_015
     - STT_PT_Talk:PT_TALK_TXT_25_75_X_X
-  - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_016
+  - `(11/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_016
     - STT_PT_Talk:PT_TALK_TXT_PT_TALK_TXT_25_77_X_X
-  - `(12/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_017
-  - `(13/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_018
-  - `(14/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_019
-  - `(15/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_020
-  - `(16/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_021
-  - `(17/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_022
-  - `(18/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_023
-  - `(19/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_024
-  - `(20/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_025
-  - `(21/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_026
+  - `(12/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_017
+  - `(13/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_018
+  - `(14/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_019
+  - `(15/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_020
+  - `(16/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_021
+  - `(17/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_022
+  - `(18/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_023
+  - `(19/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_024
+  - `(20/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_025
+  - `(21/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_026
     - STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_027 (Statue of Despair Defeated)
-  - `(22/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_028
+  - `(22/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_028
     - STT_PT_Talk:PT_TALK_TXT_25_80_X_X
-  - `(23/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_029
+  - `(23/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_029
     - STT_PT_Talk:PT_TALK_TXT_25_90_X_X
-  - `(24/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_030
+  - `(24/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_030
     - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
-  - `(25/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_034
+  - `(25/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_034
     - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
-  - `(26/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_035
+  - `(26/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_035
     - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
-  - `(27/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_036
+  - `(27/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_036
     - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
-
-  - `(28/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_037
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(29/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(30/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_
-    - STT_PT_Talk:PT_TALK_TXT_
-  - STT_PT_InOut:STT_PT_INOUT_GUEST_MISHUA
+  - `(28/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_037
+    - STT_PT_Talk:PT_TALK_TXT_25_130_X_X
+    - STT_Syougou:NAME_SYOUGOU_SCENARIO_2_04
+  - `(29/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_39
 
 </details>
 
- ## Land of Overlapping Fates
+ ## (01-) Story of the Land of Overlapping Fates [Pendulum of Fate] {Main Story}
  Cutscenes
-  - eventTextCsS12Client.win32.json
+  - eventTextCsS12Client.win32.json (T. Gran Zedora Castle)
 
  Dialog
   - eventTextIeR2GranCastrServer.win32.json
+
+<details><summary>The Story So Far</summary>
+
+  - `(01/)` SYSTXT_CAREER_STORY_SIN1_001
+    - STT_PT_Talk:PT_TALK_TXT_27_10_x_x
+
+</details>
 
 ## Story of T. Melsandy Village (226-230; Tale of a Hero & a Girl)
  Cutscenes
