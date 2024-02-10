@@ -290,7 +290,6 @@
   - eventTextCsC22Client.win32.json (Gate of Trials)
   - eventTextCsN62Client.win32.json (World of Mishua's Memories)
   - eventTextCsN72Client.win32.json (Anlucia Restored)
-  - eventTextCsS12Client.win32.json (Used Brave Stone to return to T. Lendersia)
 
  Dialog
   - eventTextIeR2GranTownfServer.win32.json
@@ -370,27 +369,40 @@
   - eventTextCsS12Client.win32.json (T. Gran Zedora Castle)
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32.json
+  - eventTextIeR2GranCastrServer.win32.json (T. Gran Zedora Castle)
+  - eventTextIeR2GranTownrServer.win32.json (T. Gran Zedora Castletown)
 
 <details><summary>The Story So Far</summary>
 
   - `(01/)` SYSTXT_CAREER_STORY_SIN1_001
     - STT_PT_Talk:PT_TALK_TXT_27_10_x_x
+  - `(02/)` SYSTXT_CAREER_STORY_SIN1_002
+    - STT_PT_Talk:PT_TALK_TXT_27_20
+      - STT_PT_Talk:PT_TALK_TXT_27_20_melsr
+      - STT_PT_Talk:PT_TALK_TXT_27_20_serer
+
+  - `(03/)` SYSTXT_CAREER_STORY_SIN1_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(04/)` SYSTXT_CAREER_STORY_SIN1_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(05/)` SYSTXT_CAREER_STORY_SIN1_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(06/)` SYSTXT_CAREER_STORY_SIN1_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(07/)` SYSTXT_CAREER_STORY_SIN1_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(08/)` SYSTXT_CAREER_STORY_SIN1_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(09/)` SYSTXT_CAREER_STORY_SIN1_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(10/)` SYSTXT_CAREER_STORY_SIN1_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(11/)` SYSTXT_CAREER_STORY_SIN1_
+    - STT_PT_Talk:PT_TALK_TXT_
+  - `(12/)` SYSTXT_CAREER_STORY_SIN1_
+    - STT_PT_Talk:PT_TALK_TXT_
 
 </details>
-
-## Story of T. Melsandy Village (226-230; Tale of a Hero & a Girl)
- Cutscenes
-  - eventTextCsMq2001hClient.win32.json
-  - eventTextCsMq20011Client.win32.json
-  - eventTextCsMq20012Client.win32.json
-  - eventTextCsMq20013Client.win32.json
-  - eventTextCsMq20014Client.win32.json
-
- Dialog
-  - eventTextIeR3MelsTownfServer.win32.json
-  - eventTextIeR3MelsTownrServer.win32.json
-  - eventTextIeR3RonuFldrServer.win32.json
 
  ## Story of T. Celed (231-235; Life & Death Overlap)
  Cutscenes
@@ -915,7 +927,7 @@
   - eventTextIeR3MelsTownrServer.win32.json
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_1
 
 ## (227) Chasing Rabbits [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
@@ -925,7 +937,7 @@
   - eventTextIeR3MelsTownrServer.win32.json
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_2
 
 ## (228) Sinful Hero [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
@@ -935,7 +947,7 @@
   - eventTextIeR3MelsTownrServer.win32.json
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_3
 
 ## (229) Witches & Chickens [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
@@ -946,7 +958,7 @@
   - eventTextIeR3RonuFldrServer.win32.json
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_4
 
 ## (230) Little Hero Zankrone [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
@@ -956,7 +968,28 @@
   - eventTextIeR3MelsTownrServer.win32.json
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_5
+
+## (231) Words Buried In The Rubble [Life & Death Overlap] {Main Story}
+ Cutscenes
+  - eventTextCsS32Client.win32.json
+
+ Dialog
+  - eventTextIeR4CeleTownrServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_1
+
+## (236) Mysterious Black Lump [Dawn of Arahaghiro] {Main Story}
+ Cutscenes
+  - eventTextCsMq20031Client.win32.json
+
+ Dialog
+  - eventTextIeR5ArahTownrServer.win32.json
+  - eventTextIeR5NasmEvtrServer.win32.json
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_003_1
 
 ## (242-244) Hero & Witch Finale [Story of T. Melsandy Village Epilogue]
  Cutscenes
