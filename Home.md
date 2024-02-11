@@ -990,6 +990,7 @@
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_003_1
+  - STT_PT_Talk:PT_TALK_TXT_27_20_402_x_x_x
 
 ## (242-244) Hero & Witch Finale [Story of T. Melsandy Village Epilogue]
  Cutscenes
