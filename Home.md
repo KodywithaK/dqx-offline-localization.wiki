@@ -909,6 +909,16 @@
  The Story So Far
   - STT_CareerStoryVer2:SYSTXT_CAREER_STORY_xxxx_xxx
 
+## (216) Denny's Hat {Sub Story}
+ Dialog
+  - eventTextIeR3MelsTownfServer.win32
+  - eventTextIeR3RonuFldfServer.win32 (F. Rhone Forest Belt)
+  - eventTextSysQuestsServer.win32:71980
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_101
+  - STT_DaijinamonoItem:NAME_ID_ITEM_DAIJINAMONO_HINAIRIBOUSI
+
 ## (222) Woven Wish
  Cutscenes
   - TBD
@@ -917,7 +927,7 @@
   - eventTextSysQuestsServer.win32:78525
 
  The Story So Far
-- STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_108
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_108
 
 ## (226) Fairy-Tale Town [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
@@ -1135,6 +1145,8 @@
 >  ## <se_nots .*>
 >    - Joutyu_SE 57: Door unlocks
 >    - joutyu tag_AQ_019_1_Special_lunch: TBD
+>    - joutyu tag_ev_FQ_101_1_chick: baby birds chirping, Quest 216
+>    - joutyu tag_ev_FQ_101_1_wing: bird flapping wings, Quest 216
 >    - joutyu tag_KQ_139_1_000_kagi_tsukuru: Hammer on anvil
 >    - joutyu tag_nots_map_r2020_8: Iron Safe opens
 >    - joutyu tag_map_common_kagi_akeru: Door unlocks
