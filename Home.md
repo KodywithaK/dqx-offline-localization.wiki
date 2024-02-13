@@ -919,11 +919,9 @@
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_101
   - STT_DaijinamonoItem:NAME_ID_ITEM_DAIJINAMONO_HINAIRIBOUSI
 
-## (222) Woven Wish
- Cutscenes
-  - TBD
-
+## (222) Woven Wish {Sub Story}
  Dialog
+  - eventTextIeR2GranBrigfServer.win32
   - eventTextSysQuestsServer.win32:78525
 
  The Story So Far
@@ -1178,7 +1176,7 @@
 > [!NOTE]
 > Special Event Placeholders
 >
-> `<%sEV_NUIGURUMI>` = TBD
+> `<%sEV_NUIGURUMI>` = The name of Noor's doll, Quest 222
 > `<%sW_STAGE>` = Weddie Ferry Destination
 >
 > `<color_yellow>...<color_white>` = Highlight text...Default Font Color
