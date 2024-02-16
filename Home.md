@@ -927,15 +927,19 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_108
 
-## (226) Fairy-Tale Town [Tale Of A Hero & A Girl] {Main Story}
+## (226) At Fairy-Tale Town [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
-  - eventTextCsMq2001hClient.win32.json
+  - eventTextCsMq2001hClient.win32
+  - eventTextCsMq2001hClient.win32
 
  Dialog
   - eventTextIeR3MelsTownrServer.win32.json
+  - eventTextIeR3SuisFldrServer.win32 (Melan Waterwheel)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_1
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Mid_MQ_001_1_10
+  - STT_PT_Talk:PT_TALK_TXT_27_20_392_20_x_x
 
 ## (227) Chasing Rabbits [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
