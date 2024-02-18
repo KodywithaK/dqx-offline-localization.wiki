@@ -4,12 +4,12 @@
 
  ## Story of Ethene Village [Prologue] {Main Story}
  Cutscenes
-  - eventTextCsA11Client.win32.json
+  - eventTextCsA11Client.win32
 
  Dialog
-  - eventTextIeR1EtenTownServer.win32.json
-  - eventTextIeR1KiyoDungServer.win32.json
-  - eventTextIeRpHikaRaceServer.win32.json
+  - eventTextIeR1EtenTownServer.win32
+  - eventTextIeR1KiyoDungServer.win32
+  - eventTextIeRpHikaRaceServer.win32
 
 <details><summary>The Story So Far</summary>
 
@@ -39,10 +39,10 @@
 
 ## Story of Rangao Village [Prologue - Ogre] {Main Story}
  Cutscenes
-  - eventTextCsO11Client.win32.json
+  - eventTextCsO11Client.win32
 
  Dialog
-  - eventTextIeO1RangTownServer.win32.json
+  - eventTextIeO1RangTownServer.win32
 
 <details><summary>The Story So Far</summary>
 
@@ -58,10 +58,10 @@
 
 ## Story of Leen Village [Prologue - Weddie] {Main Story}
  Cutscenes
-  - eventTextCsW11Client.win32.json
+  - eventTextCsW11Client.win32
 
  Dialog
-  - eventTextIeW1LeenTownServer.win32.json
+  - eventTextIeW1LeenTownServer.win32
 
 <details><summary>The Story So Far</summary>
 
@@ -75,24 +75,24 @@
 
 ## Story of Gatara (Key Emblem - Yellow)
  Cutscenes
-  - eventTextCsD21Client.win32.json
+  - eventTextCsD21Client.win32
 
  Dialog
   - TBD
 
 ## Story of Azlan (Key Emblem - Green)
  Cutscenes
-  - eventTextCsE21Client.win32.json
+  - eventTextCsE21Client.win32
 
  Dialog
   - TBD
 
 ## Story of Glen Castle (Key Emblem - Black)
  Cutscenes
-  - eventTextCsO21Client.win32.json
+  - eventTextCsO21Client.win32
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32.json
+  - eventTextIeO2GlenTownServer.win32
 
 <details><summary>The Story So Far</summary>
 
@@ -103,49 +103,49 @@
 
 ## Story of Orphea (Key Emblem - White)
  Cutscenes
-  - eventTextCsP21Client.win32.json
+  - eventTextCsP21Client.win32
 
  Dialog
   - TBD
 
 ## Story of Julet (Key Emblem - Blue)
  Cutscenes
-  - eventTextCsW21Client.win32.json
+  - eventTextCsW21Client.win32
 
  Dialog
   - TBD
 
 ## Story of Dolworm (Key Emblem - Gold)
  Cutscenes
-  - eventTextCsD31Client.win32.json
+  - eventTextCsD31Client.win32
 
  Dialog
   - TBD
 
 ## Story of Kamiharumui (Key Emblem - Sakura)
  Cutscenes
-  - eventTextCsE31Client.win32.json
+  - eventTextCsE31Client.win32
 
  Dialog
   - TBD
 
 ## Story of Gartlant (Key Emblem - Red)
  Cutscenes
-  - eventTextCsO31Client.win32.json
+  - eventTextCsO31Client.win32
 
  Dialog
   - TBD
 
 ## Story of Megistris (Key Emblem - Purple)
  Cutscenes
-  - eventTextCsP31Client.win32.json
+  - eventTextCsP31Client.win32
 
  Dialog
   - TBD
 
  ## Story of Verinard (Key Emblem - Silver)
  Cutscenes
-  - eventTextCsW31Client.win32.json
+  - eventTextCsW31Client.win32
 
  Dialog
   - TBD
@@ -153,34 +153,34 @@
 ---
 ## Story of Ship Shapers
  Cutscenes
-  - eventTextCsZ21Client.win32.json
-  - eventTextCsZ31Client.win32.json
-  - eventTextCsZ41Client.win32.json
+  - eventTextCsZ21Client.win32
+  - eventTextCsZ31Client.win32
+  - eventTextCsZ41Client.win32
 
  Dialog
   - TBD
 
  ## Story of Grand Titus
  Cutscenes
-  - eventTextCsY22Client.json
-  - eventTextCsY32Client.json
+  - eventTextCsY22Client
+  - eventTextCsY32Client
 
  Dialog
   - TBD
 
  ## Story of 3 Butterflies
  Cutscenes
-  - eventTextCsN12Client.win32.json
+  - eventTextCsN12Client.win32
 
  Dialog
   - eventTextIeR2SanmGatefServer.win32
 
  ## Story of F. Melsandy [3 Butterflies - Silver]
  Cutscenes
-  - eventTextCsN22Client.win32.json
+  - eventTextCsN22Client.win32
 
  Dialog
-  - eventTextIeR3MelsTownfServer.win32.json
+  - eventTextIeR3MelsTownfServer.win32
 
 <details><summary>The Story So Far</summary>
 
@@ -211,11 +211,11 @@
 
  ## Story of F. Celed [3 Butterflies - Amber]
  Cutscenes
-  - eventTextCsN32Client.win32.json
+  - eventTextCsN32Client.win32
 
  Dialog
-  - eventTextIeR4CeleTownfServer.win32.json
-  - eventTextIeR4CeleCrchfServer.win32.json
+  - eventTextIeR4CeleTownfServer.win32
+  - eventTextIeR4CeleCrchfServer.win32
 
 <details><summary>The Story So Far</summary>
 
@@ -252,7 +252,7 @@
 
  ## Story of F. Arahaghiro [3 Butterflies - Green]
  Cutscenes
-  - eventTextCsN42Client.win32.json
+  - eventTextCsN42Client.win32
 
  Dialog
   - TBD
@@ -286,25 +286,25 @@
 
  ## (01-29) Story of F. Gran Zedora [3 Butterflies - Anlucia's Memories] {Main Story}
  Cutscenes
-  - eventTextCsN52Client.win32.json
-  - eventTextCsC22Client.win32.json (Gate of Trials)
-  - eventTextCsN62Client.win32.json (World of Mishua's Memories)
-  - eventTextCsN72Client.win32.json (Anlucia Restored)
+  - eventTextCsN52Client.win32
+  - eventTextCsC22Client.win32 (Gate of Trials)
+  - eventTextCsN62Client.win32 (World of Mishua's Memories)
+  - eventTextCsN72Client.win32 (Anlucia Restored)
 
  Dialog
-  - eventTextIeR2GranTownfServer.win32.json
-  - eventTextIeR2GranBrigfServer.win32.json
-  - eventTextIeR2GranCastfServer.win32.json
-  - eventTextIeR2GramBrgr1Server.win32.json
-  - eventTextIeR2ZedrDungfServer.win32.json
-  - eventTextIeR2GranTowfServer.win32.json
-  - eventTextIeR2GranTowlfServer.win32.json
-  - eventTextIeR2GramTowr1Server.win32.json (World of Mishua's memories)
-  - eventTextIeR2GramCstr1Server.win32.json (World of Mishua's memories)
-  - eventTextIeR6EtenTownfServer.win32.json (Teleportal Destination)
-  - eventTextIeR6HaguFldfServer.win32.json
-  - eventTextIeR6HaguFldrServer.win32.json
-  - eventTextIeR6JadoDungfServer.win32.json (Creation Cave)
+  - eventTextIeR2GranTownfServer.win32
+  - eventTextIeR2GranBrigfServer.win32
+  - eventTextIeR2GranCastfServer.win32
+  - eventTextIeR2GramBrgr1Server.win32
+  - eventTextIeR2ZedrDungfServer.win32
+  - eventTextIeR2GranTowfServer.win32
+  - eventTextIeR2GranTowlfServer.win32
+  - eventTextIeR2GramTowr1Server.win32 (World of Mishua's memories)
+  - eventTextIeR2GramCstr1Server.win32 (World of Mishua's memories)
+  - eventTextIeR6EtenTownfServer.win32 (Teleportal Destination)
+  - eventTextIeR6HaguFldfServer.win32
+  - eventTextIeR6HaguFldrServer.win32
+  - eventTextIeR6JadoDungfServer.win32 (Creation Cave)
 
 <details><summary>The Story So Far</summary>
 
@@ -366,11 +366,11 @@
 
  ## (01-) Story of the Land of Overlapping Fates [Pendulum of Fate] {Main Story}
  Cutscenes
-  - eventTextCsS12Client.win32.json (T. Gran Zedora Castle)
+  - eventTextCsS12Client.win32 (T. Gran Zedora Castle)
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32.json (T. Gran Zedora Castle)
-  - eventTextIeR2GranTownrServer.win32.json (T. Gran Zedora Castletown)
+  - eventTextIeR2GranCastrServer.win32 (T. Gran Zedora Castle)
+  - eventTextIeR2GranTownrServer.win32 (T. Gran Zedora Castletown)
 
 <details><summary>The Story So Far</summary>
 
@@ -406,45 +406,45 @@
 
  ## Story of T. Celed (231-235; Life & Death Overlap)
  Cutscenes
-  - eventTextCsS32Client.win32.json
-  - eventTextCsMq20021Client.win32.json
-  - eventTextCsMq2002hClient.win32.json
-  - eventTextCsMq20022Client.win32.json
-  - eventTextCsMq20023Client.win32.json
-  - eventTextCsMq20024Client.win32.json
-  - eventTextCsMq20025Client.win32.json
+  - eventTextCsS32Client.win32
+  - eventTextCsMq20021Client.win32
+  - eventTextCsMq2002hClient.win32
+  - eventTextCsMq20022Client.win32
+  - eventTextCsMq20023Client.win32
+  - eventTextCsMq20024Client.win32
+  - eventTextCsMq20025Client.win32
 
  Dialog
-  - eventTextIeR4CeleTownfServer.win32.json
-  - eventTextIeR4CeleTownrServer.win32.json
+  - eventTextIeR4CeleTownfServer.win32
+  - eventTextIeR4CeleTownrServer.win32
 
  ## Story of T. Arahaghiro (236-240; Dawn of Arahaghiro)
  Cutscenes
-  - eventTextCsMq20031Client.win32.json
-  - eventTextCsMq20032Client.win32.json
-  - eventTextCsMq20033Client.win32.json
-  - eventTextCsMq20034Client.win32.json
-  - eventTextCsMq20035Client.win32.json
+  - eventTextCsMq20031Client.win32
+  - eventTextCsMq20032Client.win32
+  - eventTextCsMq20033Client.win32
+  - eventTextCsMq20034Client.win32
+  - eventTextCsMq20035Client.win32
 
  Dialog
-  - eventTextIeR5NasmEvtrServer.win32.json
-  - eventTextIeR5ArahTownrServer.win32.json
-  - eventTextIeR5ArahTownfServer.win32.json
+  - eventTextIeR5NasmEvtrServer.win32
+  - eventTextIeR5ArahTownrServer.win32
+  - eventTextIeR5ArahTownfServer.win32
 
  ## Assignment From Lushenda (241)
  Cutscenes
-  - eventTextCsMq200511To*Client.win32.json
+  - eventTextCsMq200511To*Client.win32
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32.json
+  - eventTextIeR2GranCastrServer.win32
 
  ## Queen Julia's Wish (258)
  Cutscenes
-  - eventTextCsMq20081Client.win32.json
+  - eventTextCsMq20081Client.win32
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32.json
-  - eventTextIeR2GranTownrServer.win32.json
+  - eventTextIeR2GranCastrServer.win32
+  - eventTextIeR2GranTownrServer.win32
 
 <details><summary>The Story So Far</summary>
 
@@ -454,22 +454,22 @@
 
  ## Creeping Dark Footsteps (259)
  Cutscenes
-  - eventTextCsMq20061Client.win32.json
+  - eventTextCsMq20061Client.win32
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32.json
-  - eventTextIeR3WaldFldfServer.win32.json
-  - eventTextIeR3RonuFldfServer.win32.json
-  - eventTextIeR5DefeFldfServer.win32.json
+  - eventTextIeR2GranCastrServer.win32
+  - eventTextIeR3WaldFldfServer.win32
+  - eventTextIeR3RonuFldfServer.win32
+  - eventTextIeR5DefeFldfServer.win32
 
  ## Where's Toma? (260)
  Cutscenes
-  - eventTextCsMq20091Client.win32.json
+  - eventTextCsMq20091Client.win32
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32.json
-  - eventTextIeR5ArahTownrServer.win32.json
-  - eventTextIeR5DefeFldrServer.win32.json
+  - eventTextIeR2GranCastrServer.win32
+  - eventTextIeR5ArahTownrServer.win32
+  - eventTextIeR5DefeFldrServer.win32
   - STT_PT_Talk:PT_TALK_TXT_27_30_436_30_*
 
  ## Secret Hot Spring Flower (261)
@@ -506,12 +506,12 @@
 
 ## Hero & Witch Finale (242-244; Story of T. Melsandy Village Epilogue)
  Cutscenes
- - eventTextCsAq20161Client.win32.json
- - eventTextCsAq20162Client.win32.json
- - eventTextCsAq20163Client.win32.json
+ - eventTextCsAq20161Client.win32
+ - eventTextCsAq20162Client.win32
+ - eventTextCsAq20163Client.win32
  Dialog
- - eventTextIeR3MelsTownfServer.win32.json
- - eventTextIeR3MelsTownrServer.win32.json
+ - eventTextIeR3MelsTownfServer.win32
+ - eventTextIeR3MelsTownrServer.win32
 
 </details>
 
@@ -531,7 +531,7 @@
 
  ## (001) Love & Trust Depository {Super Useful}
  Dialog
-  - eventTextSysQuestsServer.win32.json:43979
+  - eventTextSysQuestsServer.win32:43979
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_001_1
@@ -546,7 +546,7 @@
 
 ## (003) Travel Concierge {Super Useful}
  Dialog
-  - eventTextSysQuestsServer.win32.json:48565
+  - eventTextSysQuestsServer.win32:48565
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_005_1
@@ -561,8 +561,8 @@
 
  ## (006) Washed-Up Love Letter {Sub Story}
  Dialog
-  - eventTextIeW2JureTownServer.win32.json
-  - eventTextIeW2MuzeFldnServer.win32.json (Kyurarana Coast)
+  - eventTextIeW2JureTownServer.win32
+  - eventTextIeW2MuzeFldnServer.win32 (Kyurarana Coast)
 
  The Story So Far
    - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_010_1
@@ -570,14 +570,14 @@
 
  ## (010) Actress In A Rugged Town
  Dialog
-  - eventTextIeO2GlenTownServer.win32.json
+  - eventTextIeO2GlenTownServer.win32
 
  The Story So Far
    - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_033_1
 
  ## (011) Spellbound By Equipment Sets {Sub Story}
  Dialog
-  - eventTextIeW2JureTownServer.win32.json
+  - eventTextIeW2JureTownServer.win32
 
  The Story So Far
    - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_034_1
@@ -585,15 +585,15 @@
 ## (016) Pit-A-Pat Steam Incident {Useful}
 
  Dialog
-  - eventTextIeE2AzurTownServer.win32.json:48794
-  - eventTextSysQuestsServer.win32.json:48432
+  - eventTextIeE2AzurTownServer.win32:48794
+  - eventTextSysQuestsServer.win32:48432
 
  The Story So Far
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_024_1_XXX
 
 ## (030) Keymaster's Box [Keymasters' Challenges] {Super Useful}
  Dialog
-  - eventTextIeP3MegiCastServer.win32.json
+  - eventTextIeP3MegiCastServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_020
@@ -612,31 +612,31 @@
 
  ## (050) Wandering Monster [Spirit Swordsman's Sorrow] {Sub Story}
  Cutscenes
-  - eventTextCsAq10111Client.win32.json
+  - eventTextCsAq10111Client.win32
 
  Dialog
-  - eventTextIeO2GlenCastServer.win32.json
+  - eventTextIeO2GlenCastServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_1
 
  ## (051) The Past Revealed [Spirit Swordsman's Sorrow] {Sub Story}
  Cutscenes
-  - eventTextCsAq10112Client.win32.json
+  - eventTextCsAq10112Client.win32
 
  Dialog
-  - eventTextIeO2GlenCastServer.win32.json
-  - eventTextSysBookshelfsServer.win32.json (Forgotten Library)
+  - eventTextIeO2GlenCastServer.win32
+  - eventTextSysBookshelfsServer.win32 (Forgotten Library)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_2
 
  ## (052) Awakened Swordsman [Spirit Swordsman's Sorrow] {Sub Story}
  Cutscenes
-  - eventTextCsAq10113Client.win32.json
+  - eventTextCsAq10113Client.win32
 
  Dialog
-  - eventTextIeO2GlenCastServer.win32.json
+  - eventTextIeO2GlenCastServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_3
@@ -644,20 +644,20 @@
 
  ## (053) The Standing Guardian [Spirit Swordsman's Sorrow] {Sub Story}
  Cutscenes
-  - eventTextCsAq10114Client.win32.json
+  - eventTextCsAq10114Client.win32
 
  Dialog
-  - eventTextIeO2GlenCastServer.win32.json
+  - eventTextIeO2GlenCastServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_4
 
  ## (054) Passed-Down Proof [Spirit Swordsman's Sorrow] {Sub Story}
  Cutscenes
-  - eventTextCsAq10115Client.win32.json
+  - eventTextCsAq10115Client.win32
 
  Dialog
-  - eventTextIeO2GlenCastServer.win32.json
+  - eventTextIeO2GlenCastServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_5
@@ -665,10 +665,10 @@
 
 ## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
  Cutscenes
-  - eventTextCsAq10041Client.win32.json
+  - eventTextCsAq10041Client.win32
 
  Dialog
-  - eventTextIeW1LeenTownServer.win32.json
+  - eventTextIeW1LeenTownServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_1
@@ -676,32 +676,32 @@
 
 ## (085) Forbidden Lullaby [Girl Detective Rubecca] {Sub Story}
  Cutscenes
-  - eventTextCsAq10042Client.win32.json
+  - eventTextCsAq10042Client.win32
 
  Dialog
-  - eventTextIeW1LeenTownServer.win32.json
-  - eventTextIeW2JureTownServer.win32.json
+  - eventTextIeW1LeenTownServer.win32
+  - eventTextIeW2JureTownServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_2
 
 ## (086) A Girl Who Invokes Death [Girl Detective Rubecca] {Sub Story}
  Cutscenes
-  - eventTextCsAq10043Client.win32.json
+  - eventTextCsAq10043Client.win32
 
  Dialog
-  - eventTextIeW1LeenTownServer.win32.json
+  - eventTextIeW1LeenTownServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_3
 
 ## (087) The End's Voice [Girl Detective Rubecca] {Sub Story}
  Cutscenes
-  - eventTextCsAq10044Client.win32.json
+  - eventTextCsAq10044Client.win32
 
  Dialog
-  - eventTextIeW1LeenTownServer.win32.json
-  - eventTextIeW1LaidFldServer.win32.json (Prayer Inn)
+  - eventTextIeW1LeenTownServer.win32
+  - eventTextIeW1LaidFldServer.win32 (Prayer Inn)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_4
@@ -709,84 +709,84 @@
 
 ## (088) Rubecca & Fiya [Girl Detective Rubecca] {Sub Story}
  Cutscenes
-  - eventTextCsAq10045Client.win32.json
+  - eventTextCsAq10045Client.win32
 
  Dialog
-  - eventTextIeW1LeenTownServer.win32.json
+  - eventTextIeW1LeenTownServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_5
 
  ## (089) Snowy Mountain Search [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - eventTextCsAq10101Client.win32.json
+  - eventTextCsAq10101Client.win32
 
  Dialog
-  - eventTextIeO1RangTownServer.win32.json
+  - eventTextIeO1RangTownServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_1
 
  ## (090) Village Sanctum [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - eventTextCsAq10102Client.win32.json
+  - eventTextCsAq10102Client.win32
 
  Dialog
-  - eventTextIeO1RangTownServer.win32.json
-  - eventTextIeD2EzslFldServer.win32.json (Salt Miner's Hut)
+  - eventTextIeO1RangTownServer.win32
+  - eventTextIeD2EzslFldServer.win32 (Salt Miner's Hut)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_2
 
  ## (091) Village King's Decision [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - eventTextCsAq10103Client.win32.json
+  - eventTextCsAq10103Client.win32
 
  Dialog
-  - eventTextIeO1RangTownServer.win32.json
-  - eventTextIeO1DazuBossServer.win32.json (Daz Cavern - Large Cave)
+  - eventTextIeO1RangTownServer.win32
+  - eventTextIeO1DazuBossServer.win32 (Daz Cavern - Large Cave)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_3
 
  ## (092) Battle's Curse [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - eventTextCsAq10104Client.win32.json
+  - eventTextCsAq10104Client.win32
 
  Dialog
-  - eventTextIeO1RangTownServer.win32.json
+  - eventTextIeO1RangTownServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_4
 
  ## (093) Reaper's Judgment [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - eventTextCsAq10105Client.win32.json
+  - eventTextCsAq10105Client.win32
 
  Dialog
-  - eventTextIeO1RangTownServer.win32.json
+  - eventTextIeO1RangTownServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_5
 
  ## (104) To Purchase A Plushie {Sub Story}
  Cutscenes
-  - eventTextCsFq10011Client.win32.json
+  - eventTextCsFq10011Client.win32
 
  Dialog
-  - eventTextIeO3GartCastServer.win32.json
-  - eventTextIeP2OlfeFldeServer.win32.json (Orphea Region East - Pipi's Inn)
+  - eventTextIeO3GartCastServer.win32
+  - eventTextIeP2OlfeFldeServer.win32 (Orphea Region East - Pipi's Inn)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_001_1
 
  ## (106) King's Hunting [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - eventTextCsAq10121Client.win32.json
+  - eventTextCsAq10121Client.win32
 
  Dialog
-  - eventTextIeO3GartCastServer.win32.json
-  - eventTextIeO2ZamaFldServer.win32.json (Zama Pass)
+  - eventTextIeO3GartCastServer.win32
+  - eventTextIeO2ZamaFldServer.win32 (Zama Pass)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_1
@@ -794,41 +794,41 @@
 
  ## (107) Move Out! Rescue Party [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - eventTextCsAq10122Client.win32.json
+  - eventTextCsAq10122Client.win32
 
  Dialog
-  - eventTextIeO3GartCastServer.win32.json
+  - eventTextIeO3GartCastServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_2
 
  ## (108) Who's The Traitor!? [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - eventTextCsAq10123Client.win32.json
+  - eventTextCsAq10123Client.win32
 
  Dialog
-  - eventTextIeO3GartCastServer.win32.json
+  - eventTextIeO3GartCastServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_3
 
  ## (109) The Sword's Successor [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - eventTextCsAq10124Client.win32.json
+  - eventTextCsAq10124Client.win32
 
  Dialog
-  - eventTextIeO3GartCastServer.win32.json
-  - eventTextIeO3KigaFldServer.win32.json (Gilzad Region - Pirate's Hideout - Entrance)
+  - eventTextIeO3GartCastServer.win32
+  - eventTextIeO3KigaFldServer.win32 (Gilzad Region - Pirate's Hideout - Entrance)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_4
 
  ## (110) Princess, Fang, And Plushie [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - eventTextCsAq10125Client.win32.json
+  - eventTextCsAq10125Client.win32
 
  Dialog
-  - eventTextIeO3GartCastServer.win32.json
+  - eventTextIeO3GartCastServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_5
@@ -836,65 +836,65 @@
 
  ## (134) An Old Ascetic's Trial [Warriors' Gate] {Job Quests}
  Cutscenes
-  - eventTextCsJq10011Client.win32.json
+  - eventTextCsJq10011Client.win32
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32.json
-  - eventTextIeO2BecoDungServer.win32.json
+  - eventTextIeO2GlenTownServer.win32
+  - eventTextIeO2BecoDungServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
 
 ## (135) The Road To Carnage [Warriors' Gate] {Job Quests}
  Cutscenes
-  - eventTextCsJq10012Client.win32.json
+  - eventTextCsJq10012Client.win32
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32.json
-  - eventTextIeO2ViorGateServer.win32.json
+  - eventTextIeO2GlenTownServer.win32
+  - eventTextIeO2ViorGateServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
 
 ## (136) Dark Boundaries [Warriors' Gate] {Job Quests}
  Cutscenes
-  - eventTextCsJq10013Client.win32.json
+  - eventTextCsJq10013Client.win32
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32.json
-  - eventTextIeO1NagaDungServer.win32.json
+  - eventTextIeO2GlenTownServer.win32
+  - eventTextIeO1NagaDungServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
 
 ## (137) Strength's End [Warriors' Gate] {Job Quests}
  Cutscenes
-  - eventTextCsJq10014Client.win32.json
+  - eventTextCsJq10014Client.win32
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32.json
+  - eventTextIeO2GlenTownServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
 
 ## (138) True Enemy [Warriors' Gate] {Job Quests}
  Cutscenes
-  - eventTextCsJq10015Client.win32.json
+  - eventTextCsJq10015Client.win32
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32.json
+  - eventTextIeO2GlenTownServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
 
  ## (212) Goddess Will & Liberation [Level Cap Increase] {Super Useful}
  Cutscenes
-  - eventTextCsKq10223Client.win32.json (Tsusukul Field)
-  - eventTextCsKq10224Client.win32.json (Orphea)
+  - eventTextCsKq10223Client.win32 (Tsusukul Field)
+  - eventTextCsKq10224Client.win32 (Orphea)
 
  Dialog
-  - eventTextIeE1TuskFldServer.win32.json (Tsusukul Field)
-  - eventTextIeP2OlfeTownServer.win32.json (Orphea)
+  - eventTextIeE1TuskFldServer.win32 (Tsusukul Field)
+  - eventTextIeP2OlfeTownServer.win32 (Orphea)
 
  The Story So Far
    - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_HQ_001_1
@@ -930,75 +930,79 @@
 ## (226) At Fairy-Tale Town [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
   - eventTextCsMq2001hClient.win32
-  - eventTextCsMq2001hClient.win32
+  - eventTextCsMq20011Client.win32
 
  Dialog
-  - eventTextIeR3MelsTownrServer.win32.json
+  - eventTextIeR3MelsTownrServer.win32
   - eventTextIeR3SuisFldrServer.win32 (Melan Waterwheel)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_1
   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Mid_MQ_001_1_10
-  - STT_PT_Talk:PT_TALK_TXT_27_20_392_20_x_x
+  - STT_PT_Talk:PT_TALK_TXT_27_20_392_x_x_x
 
 ## (227) Chasing Rabbits [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
-  - eventTextCsMq20011Client.win32.json
+  - eventTextCsMq20012Client.win32
+  - eventTextCsC22Client.win32 (Gate of Trials)
+  - eventTextIeR3GuruFldrServer.win32 (Rabbani Hole)
 
  Dialog
-  - eventTextIeR3MelsTownrServer.win32.json
+  - eventTextIeR3MelsTownrServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_2
+  - STT_PT_Talk:PT_TALK_TXT_27_20_393_x_x_x
 
 ## (228) Sinful Hero [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
-  - eventTextCsMq20012Client.win32.json
+  - eventTextCsMq20013Client.win32
 
  Dialog
-  - eventTextIeR3MelsTownrServer.win32.json
+  - eventTextIeR3MelsTownrServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_3
+  - STT_PT_Talk:PT_TALK_TXT_27_20_394_x_x_x
 
 ## (229) Witches & Chickens [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
-  - eventTextCsMq20013Client.win32.json
+  - eventTextCsMq20014Client.win32
 
  Dialog
-  - eventTextIeR3MelsTownrServer.win32.json
-  - eventTextIeR3RonuFldrServer.win32.json
+  - eventTextIeR3MelsTownrServer.win32
+  - eventTextIeR3RonuFldrServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_4
 
 ## (230) Little Hero Zankrone [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
-  - eventTextCsMq20014Client.win32.json
+  - eventTextCsMq20015Client.win32
 
  Dialog
-  - eventTextIeR3MelsTownrServer.win32.json
+  - eventTextIeR3MelsTownrServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_5
 
 ## (231) Words Buried In The Rubble [Life & Death Overlap] {Main Story}
  Cutscenes
-  - eventTextCsS32Client.win32.json
+  - eventTextCsS32Client.win32
 
  Dialog
-  - eventTextIeR4CeleTownrServer.win32.json
+  - eventTextIeR4CeleTownrServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_1
 
 ## (236) Mysterious Black Lump [Dawn of Arahaghiro] {Main Story}
  Cutscenes
-  - eventTextCsMq20031Client.win32.json
+  - eventTextCsMq20031Client.win32
 
  Dialog
-  - eventTextIeR5ArahTownrServer.win32.json
-  - eventTextIeR5NasmEvtrServer.win32.json
+  - eventTextIeR5ArahTownrServer.win32
+  - eventTextIeR5NasmEvtrServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_003_1
@@ -1006,13 +1010,13 @@
 
 ## (242-244) Hero & Witch Finale [Story of T. Melsandy Village Epilogue]
  Cutscenes
-  - eventTextCsAq20161Client.win32.json
-  - eventTextCsAq20162Client.win32.json
-  - eventTextCsAq20163Client.win32.json
+  - eventTextCsAq20161Client.win32
+  - eventTextCsAq20162Client.win32
+  - eventTextCsAq20163Client.win32
 
  Dialog
-  - eventTextIeR3MelsTownfServer.win32.json
-  - eventTextIeR3MelsTownrServer.win32.json
+  - eventTextIeR3MelsTownfServer.win32
+  - eventTextIeR3MelsTownrServer.win32
 
  ## (248) The Frozen People [Desert Thirst Quencher]
  Cutscenes
@@ -1028,16 +1032,16 @@
 
 ## (256) Forbidden Box [Keymasters' Challenges] {Super Useful}
  Dialog
-  - eventTextIeP3MegiCastServer.win32.json
-  - eventTextIeR5ArahTownrServer.win32.json
+  - eventTextIeP3MegiCastServer.win32
+  - eventTextIeR5ArahTownrServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_020
 
 ## (257) Wish For Legendary Armor {Super Useful}
  Dialog
-  - eventTextIeR2GranTownrServer.win32.json
-  - eventTextIeR5ArahTownrServer.win32.json
+  - eventTextIeR2GranTownrServer.win32
+  - eventTextIeR5ArahTownrServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_139
@@ -1045,36 +1049,36 @@
 
 ## (258) Queen Julia's Wish {Main Story}
  Cutscenes
-  - eventTextCsMq20081Client.win32.json
+  - eventTextCsMq20081Client.win32
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32.json
-  - eventTextIeR2GranTownrServer.win32.json
+  - eventTextIeR2GranCastrServer.win32
+  - eventTextIeR2GranTownrServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_008
 
 ## (259) Creeping Dark Footsteps {Main Story}
  Cutscenes
-  - eventTextCsMq20061Client.win32.json
+  - eventTextCsMq20061Client.win32
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32.json
-  - eventTextIeR3WaldFldfServer.win32.json
-  - eventTextIeR3RonuFldfServer.win32.json
-  - eventTextIeR5DefeFldfServer.win32.json
+  - eventTextIeR2GranCastrServer.win32
+  - eventTextIeR3WaldFldfServer.win32
+  - eventTextIeR3RonuFldfServer.win32
+  - eventTextIeR5DefeFldfServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_006
 
 ## (260) Where's Toma? {Main Story}
  Cutscenes
-  - eventTextCsMq20091Client.win32.json
+  - eventTextCsMq20091Client.win32
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32.json
-  - eventTextIeR5ArahTownrServer.win32.json
-  - eventTextIeR5DefeFldrServer.win32.json
+  - eventTextIeR2GranCastrServer.win32
+  - eventTextIeR5ArahTownrServer.win32
+  - eventTextIeR5DefeFldrServer.win32
   - STT_PT_Talk:PT_TALK_TXT_27_30_436_30_*
 
  The Story So Far
@@ -1085,7 +1089,7 @@
   - TBD
 
  Dialog
-  - eventTextIeW3BonrFldServer.win32.json
+  - eventTextIeW3BonrFldServer.win32
 
  The Story So Far
    - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_HQ_001_2
@@ -1094,29 +1098,29 @@
 
  ## Level Cap Increases
  Cutscenes
-  - eventTextCsKq10221Client.win32.json
-  - eventTextCsKq10222Client.win32.json
-  - eventTextCsKq10223Client.win32.json
-  - eventTextCsKq10224Client.win32.json
-  - eventTextCsKq10225Client.win32.json
+  - eventTextCsKq10221Client.win32
+  - eventTextCsKq10222Client.win32
+  - eventTextCsKq10223Client.win32
+  - eventTextCsKq10224Client.win32
+  - eventTextCsKq10225Client.win32
 
  Dialog
-  - eventTextIeE1TuskFldServer.win32.json
-  - eventTextIeP3LmonIdo1Server.win32.json
+  - eventTextIeE1TuskFldServer.win32
+  - eventTextIeP3LmonIdo1Server.win32
 
 <details><summary>Vocations</summary>
 
  ## Warrior (134-138; Warrior's Gate)
  Cutscenes
-  - eventTextCsJq10011Client.win32.json
-  - eventTextCsJq10012Client.win32.json
-  - eventTextCsJq10013Client.win32.json
-  - eventTextCsJq10014Client.win32.json
-  - eventTextCsJq10015Client.win32.json
+  - eventTextCsJq10011Client.win32
+  - eventTextCsJq10012Client.win32
+  - eventTextCsJq10013Client.win32
+  - eventTextCsJq10014Client.win32
+  - eventTextCsJq10015Client.win32
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32.json
-  - eventTextIeO2BecoDungServer.win32.json
+  - eventTextIeO2GlenTownServer.win32
+  - eventTextIeO2BecoDungServer.win32
 
  ## Martial Artist (149-; Mighty Martial Artist's Footsteps)
   Cutscenes
@@ -1125,37 +1129,37 @@
 
  ## Battle Master (164-169; Mask of the Battle Master)
   Cutscenes
-   - eventTextCsJq10071Client.win32.json
-   - eventTextCsJq10072Client.win32.json
-   - eventTextCsJq10073Client.win32.json
-   - eventTextCsJq10074Client.win32.json
-   - eventTextCsJq10075Client.win32.json
+   - eventTextCsJq10071Client.win32
+   - eventTextCsJq10072Client.win32
+   - eventTextCsJq10073Client.win32
+   - eventTextCsJq10074Client.win32
+   - eventTextCsJq10075Client.win32
 
   Dialog
-   - eventTextIeG1RackColoServer.win32.json
+   - eventTextIeG1RackColoServer.win32
 
 </details>
 
 > [!NOTE]  
 > Sound Effects
 >  ## <me ##>
->    - 57: Level Up
->    - 60: Got Key Item
->    - 71: Super Useful Item
+>    - 57: Leveled Up!
+>    - 60: Obtained Key Item!
+>    - 71: Obtained Super Useful Item!
 >    - 2401: has joined the party!
 >
 >  ## <se_nots .*>
 >    - Joutyu_SE 57: Door unlocks
+>    - joutyu kapoon: Glasses fog up, Quest 016
+>    - joutyu mizuganagareru: Unclogged the hot water outlet, Quest 016
 >    - joutyu tag_AQ_019_1_Special_lunch: TBD
 >    - joutyu tag_ev_FQ_101_1_chick: baby birds chirping, Quest 216
 >    - joutyu tag_ev_FQ_101_1_wing: bird flapping wings, Quest 216
 >    - joutyu tag_KQ_139_1_000_kagi_tsukuru: Hammer on anvil
 >    - joutyu tag_nots_map_r2020_8: Iron Safe opens
 >    - joutyu tag_map_common_kagi_akeru: Door unlocks
->    - system medalget:
+>    - system medalget: obtained mini medal!
 >    - System Item: obtained quest item!
->    - joutyu kapoon: Glasses fog up, Quest 016
->    - joutyu mizuganagareru: Unclogged the hot water outlet, Quest 016
 > 
 > ## misc.
 >    - <pipipi_mid>: "the next morning" flute
