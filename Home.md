@@ -87,19 +87,26 @@
  Dialog
   - TBD
 
-## Story of Glen (Key Emblem - Black)
+## Story of Glen [Key Emblem - Black] {Main Story}
  Cutscenes
   - eventTextCsO21Client.win32
 
  Dialog
   - eventTextIeO2GlenTownServer.win32 (Glen Castletown)
   - eventTextIeO2GlenCastServer.win32 (Glen Castle)
+  - eventTextIeO2ViorGateServer.win32 (Gert Strait - Bungee Jump)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_101
+  - `(00/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_101
     - STT_PT_Talk:PT_TALK_TXT_???
-  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_003
+  - `(01/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_003
+  - `(02/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_004
+  - `(03/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_005
+  - `(04/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_008
+  - `(05/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_011
+  - `(06/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_016
+  - `(07/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_017
 
 </details>
 
