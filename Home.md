@@ -87,16 +87,18 @@
  Dialog
   - TBD
 
-## Story of Glen Castle (Key Emblem - Black)
+## Story of Glen (Key Emblem - Black)
  Cutscenes
   - eventTextCsO21Client.win32
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32
+  - eventTextIeO2GlenTownServer.win32 (Glen Castletown)
+  - eventTextIeO2GlenCastServer.win32 (Glen Castle)
 
 <details><summary>The Story So Far</summary>
 
   - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_101
+    - STT_PT_Talk:PT_TALK_TXT_???
   - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_003
 
 </details>
