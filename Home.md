@@ -122,7 +122,35 @@
   - eventTextCsW21Client.win32
 
  Dialog
-  - TBD
+  - eventTextIeW2JureTownServer.win32 (Julet Town)
+  - eventTextIeW2TienDungServer.win32 (Sleeping Wisdom Ruins)
+  - eventTextIeW2NekoBossServer.win32 (Big Cat Nest)
+
+<details><summary>The Story So Far</summary>
+
+  - `(00/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_101
+    - STT_PT_Talk:PT_TALK_TXT_6_x_x_x
+  - `(01/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_003
+  - `(02/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_003
+  - `(03/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_004
+  - `(04/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_006
+  - `(05/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_008
+  - `(06/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_009
+  - `(07/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_010
+  - `(08/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_011
+  - `(09/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_012
+  - `(10/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_013
+  - `(11/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_014
+  - `(12/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_015
+  - `(13/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_016
+  - `(14/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_017
+  - `(15/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_020
+  - `(16/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_021
+  - `(17/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_022
+    - STT_PT_Talk:PT_TALK_TXT_6_100_x_x
+    - STT_PT_Talk:PT_TALK_TXT_6_101_x_x
+
+</details>
 
 ## Story of Dolworm (Key Emblem - Gold)
  Cutscenes
@@ -158,6 +186,27 @@
 
  Dialog
   - TBD
+
+## Story of Hollow's Encounter [Key Emblems] {Main Story}
+ Cutscenes
+  - eventTextCsZ11s01x0To*.win32
+
+ Dialog
+  - STT_SystemTrainNpc (Train Stations)
+
+<details><summary>The Story So Far</summary>
+
+  - `(00/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_001
+    - STT_PT_Talk:PT_TALK_TXT_???
+  - `(01/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(02/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(03/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(04/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(05/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(06/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(07/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+
+</details>
 
 ---
 ## Story of Ship Shapers
@@ -590,6 +639,17 @@
 
  The Story So Far
    - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_034_1
+
+ ## (014) Stubborn Craftsman's Son [Rumored Item Bag Workshop] {Super Useful}
+ Dialog
+  - eventTextIeW2JureIdo1Server.win32 (Julet - Well)
+
+ The Story So Far
+   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_002_1
+   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_002_1_10_1
+   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_002_1_10_2
+   - STT_Quest_ItemGet:SYSTEXT_GetItemText_BattleFin_KQ_002_1_10
+   - STT_Quest_PerticularReward:TEXT_QUESTPARTICULARREWARD_KQ_002_1
 
 ## (016) Pit-A-Pat Steam Incident {Useful}
 
