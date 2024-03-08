@@ -13,7 +13,7 @@
 |011|<sub>セット装備に酔いしれろ</sub>|<sub>Spellbound By Equipment Sets</sub>|<sub>Reterio</sub>|<sub>Julet</sub>|<sub>N/A</sub>|<sub>Bonus Ball</sub>|<details><sub>1) Speak with Reterio while wearing the Fencing Hat, Fencing Cloak, and Fencing Boots.</sub></details>|
 |012|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub>Bonus Ball</sub>|<sub></sub>|
 |013|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub>Bonus Ball</sub>|<sub></sub>|
-|014|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|014|<sub>ガンコ職人の息子</sub>|<sub>Stubborn Craftsman's Son</sub>|<sub>Tote</sub>|<sub>Julet Town<br>Well</sub>|<sub>N/A</sub>|<sub>Number of items you can carry increases to 100.</sub>|<details><sub>1) In Upper Jule Island, obtain the Giant Lizard Skin by defeating Mandrake Majors. In Muse Coast, obtain the Tanning Extract by defeating Clawcerers.<br>2) Give Tote the Giant Lizard Skin and Tanning Extract.<br>3) Speak with Tote.</sub></details>|
 |015|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
 |016|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
 |017|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
