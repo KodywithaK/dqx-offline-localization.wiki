@@ -73,19 +73,75 @@
 ---
 ## Key Emblems
 
-## Story of Gatara (Key Emblem - Yellow)
+## Story of Gatara [Key Emblem - Yellow] {Main Story}
  Cutscenes
   - eventTextCsD21Client.win32
 
  Dialog
   - TBD
 
-## Story of Azlan (Key Emblem - Green)
+<details><summary>The Story So Far</summary>
+
+  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_101
+    - STT_PT_Talk:PT_TALK_TXT_15_10_x_x
+  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_003
+    - STT_PT_Talk:
+  - `(03/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+    - STT_PT_Talk:
+  - `(04/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+    - STT_PT_Talk:
+  - `(05/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+    - STT_PT_Talk:
+  - `(06/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+    - STT_PT_Talk:
+  - `(07/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+    - STT_PT_Talk:
+  - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+    - STT_PT_Talk:
+  - `(09/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+    - STT_PT_Talk:
+  - `(10/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+    - STT_PT_Talk:
+    - STT_PT_Talk:
+
+</details>
+
+## Story of Azlan [Key Emblem - Green] {Main Story}
  Cutscenes
   - eventTextCsE21Client.win32
 
  Dialog
-  - TBD
+  - eventTextIeE2AzurTownServer.win32 (Windy City Azlan)
+  - eventTextIeE2KazeFldServer.win32 (Windweep Cape)
+  - eventTextIeE2InamFldServer.win32 (Inamino Highway - Mountain Pass)
+
+<details><summary>The Story So Far</summary>
+
+  - `(00/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_101
+    - STT_PT_Talk:PT_TALK_TXT_3_10_2_1
+  - `(01/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_101
+    - STT_PT_Talk:
+  - `(02/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_003
+    - STT_PT_Talk:
+  - `(03/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_004
+    - STT_PT_Talk:
+  - `(04/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_005
+    - STT_PT_Talk:
+  - `(05/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_007
+    - STT_PT_Talk:
+  - `(06/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_009
+    - STT_PT_Talk:
+  - `(07/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_011
+    - STT_PT_Talk:PT_TALK_TXT_3_40_x_x
+  - `(08/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_015
+    - STT_PT_Talk:PT_TALK_TXT_3_45_x_x
+  - `(09/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_016
+    - STT_PT_Talk:PT_TALK_TXT_3_50_x_x
+  - `(10/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_017
+    - STT_PT_Talk:PT_TALK_TXT_3_60_x_x
+    - STT_PT_Talk:PT_TALK_TXT_3_100_x_x
+
+</details>
 
 ## Story of Glen [Key Emblem - Black] {Main Story}
  Cutscenes
@@ -190,6 +246,7 @@
 ## Story of Hollow's Encounter [Key Emblems] {Main Story}
  Cutscenes
   - eventTextCsZ11s01x0To*.win32
+  - eventTextCsZ11s02x0To*.win32
 
  Dialog
   - STT_SystemTrainNpc (Train Stations)
