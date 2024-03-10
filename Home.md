@@ -717,6 +717,18 @@
  The Story So Far
   - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_024_1_XXX
 
+## (017) Ride On, Dolboard! {Super Useful}
+
+ Cutscenes
+  - eventTextCsKq10251Client.win32
+
+ Dialog
+  - eventTextIeD2GataTownServer.win32 (Mount Gatara)
+  - eventTextIeD2GataFldServer.win32 (Gatara Fields)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_025_1
+
 ## (030) Keymaster's Box [Keymasters' Challenges] {Super Useful}
  Dialog
   - eventTextIeP3MegiCastServer.win32
