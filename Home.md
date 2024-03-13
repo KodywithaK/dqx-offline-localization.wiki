@@ -78,22 +78,21 @@
   - eventTextCsD21Client.win32
 
  Dialog
-  - TBD
+  - eventTextIeD2GataTownServer.win32
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_101
+  - `(00/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_101
     - STT_PT_Talk:PT_TALK_TXT_15_10_x_x
+  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_101
+    - STT_PT_Talk:PT_TALK_TXT_15_20_x_x
   - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_003
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_15_30_x_x
   - `(03/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-    - STT_PT_Talk:
   - `(04/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-    - STT_PT_Talk:
   - `(05/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-    - STT_PT_Talk:
   - `(06/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_15_40_x_x
   - `(07/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
     - STT_PT_Talk:
   - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
