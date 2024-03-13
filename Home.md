@@ -682,6 +682,15 @@
    - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_010_1
    - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_FQ_010_1_10
 
+ ## (007) An Immature Old Man's Big Trick {Sub Story}
+ Dialog
+  - eventTextIeD2GataTownServer.win32 (Mount Gatara)
+  - eventTextIeD2GataFldServer.win32 (Gatara Fields)
+
+ The Story So Far
+   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_011_1
+
+
  ## (010) Actress In A Rugged Town
  Dialog
   - eventTextIeO2GlenTownServer.win32
