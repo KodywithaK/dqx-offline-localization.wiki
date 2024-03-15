@@ -19,18 +19,18 @@
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/9c47ea5f67364db87ae765e2b38b597c82de232a.jpg" width="128">|ACH_016|ベテラン討伐隊員|討伐依頼書を３０個クリアした|Strike Force Veteran|Cleared 30 Strike Force Requests!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/70359cd5d75a801891ffca2fc74a4e214e28b07a.jpg" width="128">|ACH_017|世界的な大富豪|所持金が１００万ゴールド以上になった|Planetary Plutocrat|Carried 1,000,000G!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/5b66dbbd918659d54941e14009e9379c3f993f76.jpg" width="128">|ACH_018|ドン・ギャンブラー|カジノの称号を１０個獲得した|Don Gambler|Obtained 10 Gambling Titles!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/0a4ca2e03faa60610fff69117da891d6e6bb8bcc.jpg" width="128">|ACH_019|リーネの常連客||Riine's Regular||
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/0a4ca2e03faa60610fff69117da891d6e6bb8bcc.jpg" width="128">|ACH_019|リーネの常連客|合成を３０回おこなった|Riine's Regular|Used Riine's Synthesis Shop 30 times.|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/291f87060c8b02d7807c8bde8323f1af5c74f763.jpg" width="128">|ACH_020|振り返らぬ勇気|戦士のレベルが３０になった|Unwavering Courage|Reached LVL30 as a Warrior!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/19dfeeef2ee9946857ff6e36f3df2cb7a84c66d7.jpg" width="128">|ACH_021|高司祭|僧侶のレベルが３０になった|High Priest|Reached LVL30 as a Priest!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/966da728277771fa74d476c3238f20827f3dda90.jpg" width="128">|ACH_022|ハイビショップ|魔法使いのレベルが３０になった|High Bishop|Reached LVL30 as a Mage!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/81b53fd89e3a1646a82cea87605ccffdc57d4d9c.jpg" width="128">|ACH_023|威風堂々|武闘家のレベルが３０になった|Pomp & Circumstance|Reached LVL30 as a Martial Artist!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/ee76395b55c4193f4bc303a0557f14d6091e37c0.jpg" width="128">|ACH_024|レアハンター|盗賊のレベルが３０になった|Rare Hunter|Reached LVL30 as a Thief!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/c3672b199861df5144c3d7cfe1dd270b236fab88.jpg" width="128">|ACH_025|カリスマ芸人|旅芸人のレベルが３０になった|Charismatic Comedian|Reached LVL30 as a Minstrel!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/4d1e2a470bde484e6be0d2fd334064f8844d1005.jpg" width="128">|ACH_026|マイユファン||Maiyu Fan|Maiyu has joined the party!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/e51e7f1eab658aae9c17cbec90187703847388b4.jpg" width="128">|ACH_027|ヒューザ推し||Hyuza Head|Hyuza has joined the party!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/18dba97660dba0599cfd6e3bde95c58d06be34f4.jpg" width="128">|ACH_028|フウラの学友||Fuura's Friend|Fuura has joined the party!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/604d4981437a96b60fa576508ec6336e5f76b8a3.jpg" width="128">|ACH_029|ポツコン仲間||Junkie Buddies|Duston has joined the party!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/8072000130a16f65ada30797518b1c619c414d1f.jpg" width="128">|ACH_030|ロイヤル・ガード||Royal Guard|Raguas has joined the party!|
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/4d1e2a470bde484e6be0d2fd334064f8844d1005.jpg" width="128">|ACH_026|マイユファン||Maiyu Fan|Maiyu|
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/e51e7f1eab658aae9c17cbec90187703847388b4.jpg" width="128">|ACH_027|ヒューザ推し||Hyuza Head|Hyuza|
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/18dba97660dba0599cfd6e3bde95c58d06be34f4.jpg" width="128">|ACH_028|フウラの学友||Fuura's Friend|Fuura|
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/604d4981437a96b60fa576508ec6336e5f76b8a3.jpg" width="128">|ACH_029|ポツコン仲間||Junkie Buddies|Duston|
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/8072000130a16f65ada30797518b1c619c414d1f.jpg" width="128">|ACH_030|ロイヤル・ガード||Royal Guard|Raguas|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/cb1551f250a30d893a72e1317143076ae9354a37.jpg" width="128">|ACH_031|熟練ふしぎな鍛冶職人|ふしぎな鍛冶のLvが３０になった|Skilled Smithy|Reached LVL30 with the Fun-Sized Forge!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/d2c3192f9697a1e4b3ce094153479b5e0ca45033.jpg" width="128">|ACH_032|バトルの申し子|戦闘勝利回数が１００回以上になった|Godsent For Battle|Win 100+ Battles!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/3333dee836ced7cf3a505db6e50ee27c57a0b63d.jpg" width="128">|ACH_033|エリート魔物キラー||Elite Monster Killer||
@@ -42,7 +42,7 @@
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/1f22c09099a2fab2b645f8d94bf7e32146e45899.jpg" width="128">|ACH_039|熟練アルケミスト|錬金釜でアイテムを１００回以上作成した|Adept Alchemist|Created 100+ Items With The Fun-Sized Forge!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/9f9216efc173f55e8ff2fae3fb2891eadf3264ab.jpg" width="128">|ACH_040|ふくびき職人|ふくびきを１００回以上引いた|Tombola Technician|Pulled 100+ Tombola Draws|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/b934e961abe24ebd8e47670a055ce80b3d6af69a.jpg" width="128">|ACH_041|さかな博士|３０種類以上の魚を釣った|Fish Doctor|Angled 30+ Types of Fish!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/a752f12a9892a2e25fc2f8643c8523b87030c090.jpg" width="128">|ACH_042|ラッキーデー||Lucky Day||
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/a752f12a9892a2e25fc2f8643c8523b87030c090.jpg" width="128">|ACH_042|ラッキーデー|せんれきで３桁のゾロ目がそろった|Lucky Day|When you opened the 'Adventure Overview' page, there were 3 or more matching digits; you are lucky!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/74fb176a347db48d59aadcf3f0b14f39be6aa2a9.jpg" width="128">|ACH_043|ベテラン旅行者|５０ヶ所以上の土地を巡った|Veteran Traveler|Visited 50+ (Unique) Locations!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/05e1815fdbc7313800657ad741c28072bf217597.jpg" width="128">|ACH_044|導きの盟友||Guiding Ally||
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/21b2497aacee750f4f5530ffea59e4cd5196623c.jpg" width="128">|ACH_045|世界の偽りを暴く者||False World Unveiler||
