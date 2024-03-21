@@ -82,26 +82,25 @@
 
 <details><summary>The Story So Far</summary>
 
-  - `(00/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_101
+  - `(00/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_101
     - STT_PT_Talk:PT_TALK_TXT_15_10_x_x
-  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_101
+  - `(01/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_101
     - STT_PT_Talk:PT_TALK_TXT_15_20_x_x
-  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_003
+  - `(02/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_003
     - STT_PT_Talk:PT_TALK_TXT_15_30_x_x
-  - `(03/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-  - `(04/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-  - `(05/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-  - `(06/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+  - `(03/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+  - `(04/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+  - `(05/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+  - `(06/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
     - STT_PT_Talk:PT_TALK_TXT_15_40_x_x
-  - `(07/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-    - STT_PT_Talk:
-  - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-    - STT_PT_Talk:
-  - `(09/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-    - STT_PT_Talk:
-  - `(10/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-    - STT_PT_Talk:
-    - STT_PT_Talk:
+  - `(07/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+    - STT_PT_Talk:PT_TALK_TXT_15_41_x_x
+  - `(08/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+    - STT_PT_Talk:PT_TALK_TXT_15_40_isJoined_x_x
+  - `(09/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+    - STT_PT_Talk:PT_TALK_TXT_15_50_x_x
+  - `(10/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
+    - STT_PT_Talk:PT_TALK_TXT_15_100_x_x
 
 </details>
 
