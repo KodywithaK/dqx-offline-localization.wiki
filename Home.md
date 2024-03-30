@@ -164,12 +164,32 @@
 
 </details>
 
-## Story of Orphea (Key Emblem - White)
+## Story of Orphea [Key Emblem - White] {Main Story}
  Cutscenes
   - eventTextCsP21Client.win32
 
  Dialog
-  - TBD
+  - eventTextIeP2OlfeTownServer.win32 (Town of Orphea)
+  - eventTextIeP2OlfeCakeServer.win32 (Circus Tent - Backstage)
+
+<details><summary>The Story So Far</summary>
+
+  - `(01/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_101
+    - STT_PT_Talk:PT_TALK_TXT_12_10_x_x
+  - `(02/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_003
+  - `(03/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_004
+    - STT_PT_Talk:PT_TALK_TXT_12_20_x_x
+  - `(04/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+    - STT_PT_Talk:PT_TALK_TXT_12_21_x_x
+  - `(05/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+    - STT_PT_Talk:PT_TALK_TXT_12_30_Talkedto_x_x
+  - `(06/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+  - `(07/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+  - `(08/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+  - `(09/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+  - `(10/1)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+
+</details>
 
 ## Story of Julet (Key Emblem - Blue)
  Cutscenes
@@ -245,6 +265,7 @@
  Cutscenes
   - eventTextCsZ11s01x0To*.win32
   - eventTextCsZ11s02x0To*.win32
+  - eventTextCsZ11s03x0*.win32 (Obtained 4 Key Emblems)
 
  Dialog
   - STT_SystemTrainNpc (Train Stations)
@@ -255,7 +276,8 @@
     - STT_PT_Talk:PT_TALK_TXT_???
   - `(01/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(02/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(03/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(03/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_SYSTXT_CAREER_STORY_ZZZ1_003
+    - STT_PT_Talk:PT_TALK_TXT_17_40_x_x
   - `(04/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(05/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(06/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
