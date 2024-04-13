@@ -171,23 +171,31 @@
  Dialog
   - eventTextIeP2OlfeTownServer.win32 (Town of Orphea)
   - eventTextIeP2OlfeCakeServer.win32 (Circus Tent - Backstage)
+  - eventTextIeP2SilvHillServer.win32 (Silver Hill)
+  - eventTextIeP2MyulBossServer.win32 (Fostail Square)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_101
+  - `(01/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_101
     - STT_PT_Talk:PT_TALK_TXT_12_10_x_x
-  - `(02/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_003
-  - `(03/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_004
+  - `(02/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_003
+  - `(03/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_004
     - STT_PT_Talk:PT_TALK_TXT_12_20_x_x
-  - `(04/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+  - `(04/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
     - STT_PT_Talk:PT_TALK_TXT_12_21_x_x
-  - `(05/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+  - `(05/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
     - STT_PT_Talk:PT_TALK_TXT_12_30_Talkedto_x_x
-  - `(06/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
-  - `(07/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
-  - `(08/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
-  - `(09/0)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
-  - `(10/1)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+  - `(06/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+    - STT_PT_Talk:PT_TALK_TXT_12_40_x_x
+  - `(07/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+    - STT_PT_Talk:PT_TALK_TXT_12_50_x_x
+  - `(08/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+    - STT_PT_Talk:PT_TALK_TXT_12_57_x_x
+  - `(09/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+    - STT_PT_Talk:PT_TALK_TXT_12_60_x_x
+  - `(10/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
+    - STT_PT_Talk:PT_TALK_TXT_12_100_x_x
+    - STT_PT_Talk:PT_TALK_TXT_12_101_2_x_x
 
 </details>
 
