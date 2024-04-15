@@ -274,6 +274,7 @@
   - eventTextCsZ11s01x0To*.win32
   - eventTextCsZ11s02x0To*.win32
   - eventTextCsZ11s03x0*.win32 (Obtained 4 Key Emblems)
+  - eventTextCsZ11s04x0To*.win32 (Obtained 5 Key Emblems)
 
  Dialog
   - STT_SystemTrainNpc (Train Stations)
@@ -284,9 +285,10 @@
     - STT_PT_Talk:PT_TALK_TXT_???
   - `(01/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(02/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(03/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_SYSTXT_CAREER_STORY_ZZZ1_003
+  - `(03/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_003
     - STT_PT_Talk:PT_TALK_TXT_17_40_x_x
-  - `(04/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(04/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_005
+    - STT_PT_Talk:PT_TALK_TXT_17_50_x_x
   - `(05/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(06/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(07/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
@@ -765,6 +767,18 @@
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_025_1
+
+ ## (019) Medal Owner's Remorse {Super Useful}
+
+ Cutscenes
+  - eventTextCsY11Client.win32 (Introduction to Mini Medal Mansion Owner, Golek)
+
+ Dialog
+  - eventTextIeG1RackTownServer.win32 (Mini Medal Mansion)
+  - eventTextIeP3KiraCampServer.win32 (Glitter Windmill Tower)
+
+ The Story So Far
+   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_006_1
 
 ## (030) Keymaster's Box [Keymasters' Challenges] {Super Useful}
  Dialog
