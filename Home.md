@@ -275,6 +275,7 @@
   - eventTextCsZ11s02x0To*.win32
   - eventTextCsZ11s03x0*.win32 (Obtained 4 Key Emblems)
   - eventTextCsZ11s04x0To*.win32 (Obtained 5 Key Emblems)
+  - eventTextCsZ21Client.win32 (Landon Mountains Summit)
 
  Dialog
   - STT_SystemTrainNpc (Train Stations)
@@ -290,7 +291,9 @@
   - `(04/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_005
     - STT_PT_Talk:PT_TALK_TXT_17_50_x_x
   - `(05/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_20_x_x
   - `(06/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_30_x_x
   - `(07/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
 
 </details>
