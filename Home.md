@@ -275,26 +275,30 @@
   - eventTextCsZ11s02x0To*.win32
   - eventTextCsZ11s03x0*.win32 (Obtained 4 Key Emblems)
   - eventTextCsZ11s04x0To*.win32 (Obtained 5 Key Emblems)
-  - eventTextCsZ21Client.win32 (Landon Mountains Summit)
+  - eventTextCsZ21Client.win32 (Landon Mountains Summit, Fluka's Home)
 
  Dialog
   - STT_SystemTrainNpc (Train Stations)
 
 <details><summary>The Story So Far</summary>
 
-  - `(00/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_001
+  - `(00/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_001
     - STT_PT_Talk:PT_TALK_TXT_???
-  - `(01/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(02/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(03/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_003
+  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(03/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_003
     - STT_PT_Talk:PT_TALK_TXT_17_40_x_x
-  - `(04/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_005
+  - `(04/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_005
     - STT_PT_Talk:PT_TALK_TXT_17_50_x_x
-  - `(05/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(05/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
     - STT_PT_Talk:PT_TALK_TXT_18_20_x_x
-  - `(06/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(06/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
     - STT_PT_Talk:PT_TALK_TXT_18_30_x_x
-  - `(07/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(07/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_40_x_x
+  - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(09/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(10/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
 
 </details>
 
