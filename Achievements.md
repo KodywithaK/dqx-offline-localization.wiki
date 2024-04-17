@@ -3,7 +3,7 @@
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/d3e8a288714728756eb7376b76aae5b631e43de5.jpg" width="128">|ACH_000|アストルティアマスター|すべての実績を獲得した|Master of Astoltia|Unlocked All Achievements!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/c07a14096a1e303f2be8a537a4bae88aaa7f4420.jpg" width="128">|ACH_001|冥王を討てし者||Netherlord Vanquisher||
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/f09c4afe7c6b0a06a82178953efc03b70ee8c243.jpg" width="128">|ACH_002|称号コレクター|称号を獲得した数が１００個になった|Title Collector|Collected 100 Titles!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/32686cf8af00d5d85f656a5d2bef306d17666458.jpg" width="128">|ACH_003|最後のエテーネ||Ethene's End||
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/32686cf8af00d5d85f656a5d2bef306d17666458.jpg" width="128">|ACH_003|最後のエテーネ|人間の姿を取り戻した|Ethene's End|Regained your human form!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/302ab91599c9cfd6911ccedd35c9ca64c6542176.jpg" width="128">|ACH_004|風乗りの守護者|緑のキーエンブレムを入手した|Guardian of the Wind Rider|Obtained the Green Key Emblem!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/e634be108d2edfccc71d485f3419de8aa6d32b6f.jpg" width="128">|ACH_005|聖地の解放者|桜のキーエンブレムを入手した|Sanctuary's Saviour|Obtained the Pink Key Emblem!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/8f7b04af0491c1cf792e9c15faad196bca1fd63a.jpg" width="128">|ACH_006|猫島の恩人|青のキーエンブレムを入手した|Cat Island's Champion|Obtained the Blue Key Emblem!|
