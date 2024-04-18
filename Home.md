@@ -276,9 +276,15 @@
   - eventTextCsZ11s03x0*.win32 (Obtained 4 Key Emblems)
   - eventTextCsZ11s04x0To*.win32 (Obtained 5 Key Emblems)
   - eventTextCsZ21Client.win32 (Landon Mountains Summit, Fluka's Home)
+  - eventTextCsZ31Client.win32 (Train Station, Glen Castletown - 500 years ago)
 
  Dialog
-  - STT_SystemTrainNpc (Train Stations)
+  - STT_SystemTrainNpc (Train Station)
+  - eventTextSysBookshelfsServer.win32 (Train Station)
+    - 36151, 36152
+  - eventTextIeO4GlenTownServer.win32 (Glen Castletown - 500 years ago)
+  - eventTextIeO4GlenCastServer.win32 (Glen Castle - 500 years ago)
+  - eventTextIeO4GlenFldeServer.win32 (Glen East - Elven Settlement - 500 years ago)
 
 <details><summary>The Story So Far</summary>
 
@@ -299,6 +305,11 @@
   - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(09/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(10/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(11/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(12/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(13/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(14/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(15/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
 
 </details>
 
