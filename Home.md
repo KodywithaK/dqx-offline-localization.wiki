@@ -285,6 +285,7 @@
   - eventTextIeO4GlenTownServer.win32 (Glen Castletown - 500 years ago)
   - eventTextIeO4GlenCastServer.win32 (Glen Castle - 500 years ago)
   - eventTextIeO4GlenFldeServer.win32 (Glen East - Elven Settlement - 500 years ago)
+  - eventTextIeO4ViorGateServer.win32 (Gert Strait - Bridge Inn - 500 years ago)
 
 <details><summary>The Story So Far</summary>
 
@@ -309,7 +310,26 @@
   - `(12/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(13/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(14/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_90_HIMEA_1
   - `(15/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_99_HIMEA_1
+  - `(16/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ3_014
+    - STT_PT_Talk:PT_TALK_TXT_18_100_HIMEA_*
+  - `(17/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(18/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_110_HIMEA_1
+  - `(19/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(20/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(3 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
 
 </details>
 
