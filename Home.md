@@ -319,6 +319,8 @@
   - `(18/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
     - STT_PT_Talk:PT_TALK_TXT_18_110_HIMEA_1
   - `(19/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_120_GARUMII_*
+    - STT_PT_Talk:PT_TALK_TXT_18_120_HIMEA_*
   - `(20/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
