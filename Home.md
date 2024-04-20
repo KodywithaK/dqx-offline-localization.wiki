@@ -286,6 +286,7 @@
   - eventTextIeO4GlenCastServer.win32 (Glen Castle - 500 years ago)
   - eventTextIeO4GlenFldeServer.win32 (Glen East - Elven Settlement - 500 years ago)
   - eventTextIeO4ViorGateServer.win32 (Gert Strait - Bridge Inn - 500 years ago)
+  - eventTextIeO4LadmDungServer.win32 (Reidametes Temple - 500 years ago)
 
 <details><summary>The Story So Far</summary>
 
@@ -322,15 +323,20 @@
     - STT_PT_Talk:PT_TALK_TXT_18_120_GARUMII_*
     - STT_PT_Talk:PT_TALK_TXT_18_120_HIMEA_*
   - `(20/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(2 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(21/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_130_GARUMII_*
+    - STT_PT_Talk:PT_TALK_TXT_18_130_HIMEA_*
+  - `(22/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_14*_GARUMII_*
+    - STT_PT_Talk:PT_TALK_TXT_18_14*_HIMEA_*
+  - `(23/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(24/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(25/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(26/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(27/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(28/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(29/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(30/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(3 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
 
 </details>
