@@ -277,6 +277,7 @@
   - eventTextCsZ11s04x0To*.win32 (Obtained 5 Key Emblems)
   - eventTextCsZ21Client.win32 (Landon Mountains Summit, Fluka's Home)
   - eventTextCsZ31Client.win32 (Train Station, Glen Castletown - 500 years ago)
+  - eventTextCsZ41Client.win32 (Fluka's Home - New Present)
 
  Dialog
   - STT_SystemTrainNpc (Train Station)
@@ -332,6 +333,7 @@
   - `(23/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(24/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(25/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_170_x_x
   - `(26/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(27/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(28/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
