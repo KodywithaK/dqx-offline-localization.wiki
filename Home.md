@@ -269,7 +269,7 @@
  Dialog
   - TBD
 
-## Story of Hollow's Encounter [Key Emblems] {Main Story}
+## Story of Hollow's Encounter [Key Emblems/Sacred Ship] {Main Story}
  Cutscenes
   - eventTextCsZ11s01x0To*.win32
   - eventTextCsZ11s02x0To*.win32
@@ -283,9 +283,11 @@
   - STT_SystemTrainNpc (Train Station)
   - eventTextSysBookshelfsServer.win32 (Train Station)
     - 36151, 36152
+  - eventTextIeO4GlenStatServer.win32 (Glen Castletown Station - 500 years ago)
   - eventTextIeO4GlenTownServer.win32 (Glen Castletown - 500 years ago)
   - eventTextIeO4GlenCastServer.win32 (Glen Castle - 500 years ago)
   - eventTextIeO4GlenFldeServer.win32 (Glen East - Elven Settlement - 500 years ago)
+  - eventTextIeO4FootFldServer.win32 (Landonfoot - Wild Settlement - 500 years ago)
   - eventTextIeO4ViorGateServer.win32 (Gert Strait - Bridge Inn - 500 years ago)
   - eventTextIeO4LadmDungServer.win32 (Reidametes Temple - 500 years ago)
 
@@ -335,6 +337,7 @@
   - `(25/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
     - STT_PT_Talk:PT_TALK_TXT_18_170_x_x
   - `(26/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_180_x_x
   - `(27/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(28/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(29/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
