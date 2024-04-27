@@ -248,12 +248,53 @@
  Dialog
   - TBD
 
-## Story of Gartlant (Key Emblem - Red)
+## Story of Gartlant (Key Emblem - Red) {Main Story}
  Cutscenes
   - eventTextCsO31Client.win32
 
  Dialog
-  - TBD
+  - eventTextIeO3GartTownServer.win32 (Gartlant Castletown)
+ - eventTextIeO3GartCastServer.win32 (Gartlant Castle)
+
+<details><summary>The Story So Far</summary>
+
+  - `(01/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_10_10_x_x
+  - `(02/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_10_13_x_x
+  - `(03/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_10_20_x_x
+  - `(04/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_10_23_x_x
+  - `(05/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(06/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(07/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(08/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(09/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(10/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(11/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(12/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(13/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(14/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(15/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(16/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(17/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+    - STT_PT_Talk:
+
+</details>
 
 ## Story of Megistris (Key Emblem - Purple)
  Cutscenes
@@ -290,6 +331,7 @@
   - eventTextIeO4FootFldServer.win32 (Landonfoot - Wild Settlement - 500 years ago)
   - eventTextIeO4ViorGateServer.win32 (Gert Strait - Bridge Inn - 500 years ago)
   - eventTextIeO4LadmDungServer.win32 (Reidametes Temple - 500 years ago)
+  - eventTextIeO2RandInteServer.win32 (Landon Mountains Summit - Summit)
 
 <details><summary>The Story So Far</summary>
 
@@ -339,6 +381,7 @@
   - `(26/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
     - STT_PT_Talk:PT_TALK_TXT_18_180_x_x
   - `(27/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
   - `(28/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(29/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(30/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
@@ -830,6 +873,17 @@
 
  The Story So Far
    - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_006_1
+
+ ## (025) Cook Around The Clock {Sub Story}
+
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeO3GartCastServer.win32 (Gartlant Castle)
+
+ The Story So Far
+   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_014_1
 
 ## (030) Keymaster's Box [Keymasters' Challenges] {Super Useful}
  Dialog
