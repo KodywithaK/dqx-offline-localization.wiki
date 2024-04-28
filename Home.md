@@ -254,45 +254,33 @@
 
  Dialog
   - eventTextIeO3GartTownServer.win32 (Gartlant Castletown)
- - eventTextIeO3GartCastServer.win32 (Gartlant Castle)
+  - eventTextIeO3GartCastServer.win32 (Gartlant Castle)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(01/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_101
     - STT_PT_Talk:PT_TALK_TXT_10_10_x_x
-  - `(02/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(02/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_003
     - STT_PT_Talk:PT_TALK_TXT_10_13_x_x
-  - `(03/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(03/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_005
     - STT_PT_Talk:PT_TALK_TXT_10_20_x_x
-  - `(04/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(04/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_006
     - STT_PT_Talk:PT_TALK_TXT_10_23_x_x
-  - `(05/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(06/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(07/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(08/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(09/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(10/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(11/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(12/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(13/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(14/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(15/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(16/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(17/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-    - STT_PT_Talk:
+  - `(05/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_008
+  - `(06/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_010
+    - STT_PT_Talk:PT_TALK_TXT_10_30_x_x
+  - `(07/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_011
+    - STT_PT_Talk:PT_TALK_TXT_10_40_x_x
+  - `(08/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_015
+    - STT_PT_Talk:PT_TALK_TXT_10_50_x_x
+  - `(09/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_018
+    - STT_PT_Talk:PT_TALK_TXT_10_60_x_x
+  - `(10/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_020
+  - `(11/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_022
+    - STT_PT_Talk:PT_TALK_TXT_10_70_x_x
+  - `(12/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_023
+    - STT_PT_Talk:PT_TALK_TXT_10_100_x_x
+    - STT_PT_Talk:PT_TALK_TXT_10_100_x_x_x
 
 </details>
 
@@ -876,14 +864,12 @@
 
  ## (025) Cook Around The Clock {Sub Story}
 
- Cutscenes
-  - TBD
-
  Dialog
   - eventTextIeO3GartCastServer.win32 (Gartlant Castle)
 
  The Story So Far
-   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_014_1
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_014_1
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_FQ_014_1_10
 
 ## (030) Keymaster's Box [Keymasters' Challenges] {Super Useful}
  Dialog
