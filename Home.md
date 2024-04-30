@@ -255,6 +255,7 @@
  Dialog
   - eventTextIeO3GartTownServer.win32 (Gartlant Castletown)
   - eventTextIeO3GartCastServer.win32 (Gartlant Castle)
+  - eventTextIeO3GartStatServer.win32 (Gartlant Castle Station)
 
 <details><summary>The Story So Far</summary>
 
@@ -284,12 +285,42 @@
 
 </details>
 
-## Story of Megistris (Key Emblem - Purple)
+## Story of Megistris (Key Emblem - Purple) {Main Story}
  Cutscenes
   - eventTextCsP31Client.win32
 
  Dialog
-  - TBD
+  - eventTextIeP3MegiTownServer.win32 (Megistris)
+
+<details><summary>The Story So Far</summary>
+
+  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_101
+    - STT_PT_Talk:PT_TALK_TXT_13_10_x_x
+  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:
+  - `(03/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:
+  - `(04/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:
+  - `(05/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:
+  - `(06/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:
+  - `(07/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:
+  - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:
+  - `(09/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:
+  - `(10/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:
+  - `(11/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:
+  - `(12/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:
+    - STT_PT_Talk:
+
+</details>
 
  ## Story of Verinard (Key Emblem - Silver)
  Cutscenes
@@ -758,7 +789,8 @@
 
  ## (001) Love & Trust Depository {Super Useful}
  Dialog
-  - eventTextSysQuestsServer.win32:43979
+  - eventTextSysQuestsServer.win32
+    - 43979
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_001_1
@@ -766,14 +798,16 @@
 
  ## (002) Welcome to the Adventurers' Tavern! {Super Useful}
  Dialog
-  - TBD
+  - eventTextSysQuestsServer.win32
+    - 61924
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_007
 
 ## (003) Travel Concierge {Super Useful}
  Dialog
-  - eventTextSysQuestsServer.win32:48565
+  - eventTextSysQuestsServer.win32
+    - 48565
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_005_1
@@ -1054,11 +1088,12 @@
   - eventTextCsFq10011Client.win32
 
  Dialog
-  - eventTextIeO3GartCastServer.win32
+  - eventTextIeO3GartCastServer.win32 (Gartlant Castle)
   - eventTextIeP2OlfeFldeServer.win32 (Orphea Region East - Pipi's Inn)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_001_1
+  - STT_DaijinamonoItem:NAME_ID_ITEM_DAIJINAMONO_TYOKOSINNUIGURUMI
 
  ## (106) King's Hunting [Gazbaran's Fang] {Sub Story}
  Cutscenes
