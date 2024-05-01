@@ -32,7 +32,7 @@
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/604d4981437a96b60fa576508ec6336e5f76b8a3.jpg" width="128">|ACH_029|ポツコン仲間||Junkie Buddies|Duston|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/8072000130a16f65ada30797518b1c619c414d1f.jpg" width="128">|ACH_030|ロイヤル・ガード||Royal Guard|Raguas|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/cb1551f250a30d893a72e1317143076ae9354a37.jpg" width="128">|ACH_031|熟練ふしぎな鍛冶職人|ふしぎな鍛冶のLvが３０になった|Skilled Smithy|Reached LVL30 with the Fun-Sized Forge!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/d2c3192f9697a1e4b3ce094153479b5e0ca45033.jpg" width="128">|ACH_032|バトルの申し子|戦闘勝利回数が１００回以上になった|Godsent For Battle|Win 100+ Battles!|
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/d2c3192f9697a1e4b3ce094153479b5e0ca45033.jpg" width="128">|ACH_032|バトルの申し子|戦闘勝利回数が１００回以上になった|Battleborn|Win 100+ Battles!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/3333dee836ced7cf3a505db6e50ee27c57a0b63d.jpg" width="128">|ACH_033|エリート魔物キラー||Elite Monster Killer||
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/e8beb0903afc67616daad891051a6c992979864e.jpg" width="128">|ACH_034|魔物研究者|討伐モンスターリストを１５０種以上埋めた|Monster Researcher|Defeated 150+ Types From The Monster List!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/8f4a9a7a0ef2571d025ce2899df456858bf02f17.jpg" width="128">|ACH_035|コレクトマニア|１００種以上のアイテムを集めた|Collectomania|Collected 100+ Types Of Items!|
