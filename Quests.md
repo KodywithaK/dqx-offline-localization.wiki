@@ -29,7 +29,7 @@
 |027|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
 |028|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
 |029|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
-|030|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
+|030|<sub>カギ師の小箱</sub>|<sub>Keymaster's Box</sub>|<sub>Nejiro</sub>|<sub>Megistris Castle (3F)<br>Treasury</sub>|<sub>N/A</sub>|<sub>Thief's Key</sub>|<details><sub>1) In Verinard South (F2-G2), Wena Islands, defeat a Crystal Hand.<br>2) Report to Nejiro.</sub></details>|
 |031|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
 |032|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
 |033|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>N/A</sub>|<sub></sub>|<sub></sub>|
