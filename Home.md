@@ -290,35 +290,39 @@
   - eventTextCsP31Client.win32
 
  Dialog
-  - eventTextIeP3MegiTownServer.win32 (Megistris)
+  - eventTextIeP3MegiTownServer.win32 (Megistris City)
+  - eventTextIeP3MegiCastServer.win32 (Megistris Castle)
+  - eventTextIeP3KiraCampServer.win32 (Glitter Windmill Tower)
+  - eventTextIeP2RinkFldServer.win32 (Alwe's Mansion)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_101
+  - `(01/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_101
     - STT_PT_Talk:PT_TALK_TXT_13_10_x_x
-  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:
-  - `(03/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:
-  - `(04/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:
-  - `(05/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:
-  - `(06/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:
-  - `(07/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:
-  - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:
-  - `(09/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:
-  - `(10/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:
-  - `(11/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:
-  - `(12/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:
-    - STT_PT_Talk:
+  - `(02/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:PT_TALK_TXT_13_11_x_x
+  - `(03/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:PT_TALK_TXT_13_20_x_x
+  - `(04/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:PT_TALK_TXT_13_21_x_x
+  - `(05/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:PT_TALK_TXT_13_30_x_x
+  - `(06/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:PT_TALK_TXT_13_35_x_x
+  - `(07/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:PT_TALK_TXT_13_40_x_x
+  - `(08/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:PT_TALK_TXT_13_41_x_x
+  - `(09/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:PT_TALK_TXT_13_50_x_x
+  - `(10/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:PT_TALK_TXT_13_60_x_x
+  - `(11/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:PT_TALK_TXT_13_70_x_x
+  - `(12/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
+    - STT_PT_Talk:PT_TALK_TXT_13_100_x_x
+    - STT_PT_Talk:PT_TALK_TXT_13_100_1_x_x
+    - STT_PT_Talk:PT_TALK_TXT_13_100_2_x_x (Maiyu has joined the party already)
 
 </details>
 
@@ -911,6 +915,7 @@
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_020
+  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_NAZONOKOBAKO_*
 
  ## (046) Oath Of The Red Sun {Useful}
  Cutscenes
