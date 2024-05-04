@@ -199,7 +199,7 @@
 
 </details>
 
-## Story of Julet (Key Emblem - Blue)
+## Story of Julet [Key Emblem - Blue] {Main Story}
  Cutscenes
   - eventTextCsW21Client.win32
 
@@ -234,21 +234,21 @@
 
 </details>
 
-## Story of Dolworm (Key Emblem - Gold)
+## Story of Dolworm [Key Emblem - Gold] {Main Story}
  Cutscenes
   - eventTextCsD31Client.win32
 
  Dialog
   - TBD
 
-## Story of Kamiharumui (Key Emblem - Sakura)
+## Story of Kamiharumui [Key Emblem - Sakura] {Main Story}
  Cutscenes
   - eventTextCsE31Client.win32
 
  Dialog
   - TBD
 
-## Story of Gartlant (Key Emblem - Red) {Main Story}
+## Story of Gartlant [Key Emblem - Red] {Main Story}
  Cutscenes
   - eventTextCsO31Client.win32
 
@@ -285,7 +285,7 @@
 
 </details>
 
-## Story of Megistris (Key Emblem - Purple) {Main Story}
+## Story of Megistris [Key Emblem - Purple] {Main Story}
  Cutscenes
   - eventTextCsP31Client.win32
 
@@ -326,12 +326,43 @@
 
 </details>
 
- ## Story of Verinard (Key Emblem - Silver)
+ ## Story of Verinard [Key Emblem - Silver] {Main Story}
  Cutscenes
   - eventTextCsW31Client.win32
 
  Dialog
-  - TBD
+  - eventTextIeW3VeriTownServer.win32 (Verinard Castletown)
+
+<details><summary>The Story So Far</summary>
+
+  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_101
+    - STT_PT_Talk:PT_TALK_TXT_7_10_x_x
+  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:PT_TALK_TXT_7_13_x_x
+  - `(03/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:
+  - `(04/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:
+  - `(05/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:
+  - `(06/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:
+  - `(07/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:
+  - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:
+  - `(09/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:
+  - `(10/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:
+  - `(11/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:
+  - `(12/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:
+    - STT_PT_Talk:
+    - STT_PT_Talk:
+
+</details>
 
 ## Story of Hollow's Encounter [Key Emblems/Sacred Ship] {Main Story}
  Cutscenes
@@ -981,6 +1012,16 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_5
   - STT_Syougou:NAME_SYOUGOU_QUEST_STORY_11
+
+## (078) Floriography of Asters {Sub Story}
+ Dialog
+  - eventTextIeW3VeriCastServer.win32 (Verinard Castle)
+  - eventTextIeW3VeriFldeServer.win32 (Verinard South - Daybreak Coast)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_021_1
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_FQ_021_1_10
+  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_SIONNOHANA
 
 ## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
  Cutscenes
