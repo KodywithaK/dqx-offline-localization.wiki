@@ -1,5 +1,7 @@
 <details><summary>Main Story</summary>
 
+# Version 1
+
 ## Prologues
 
  ## Story of Ethene Village [Prologue] {Main Story}
@@ -234,6 +236,87 @@
 
 </details>
 
+## Story of Hollow's Encounter [Key Emblems/Sacred Ship] {Main Story}
+ Cutscenes
+  - eventTextCsZ11s01x0To*.win32
+  - eventTextCsZ11s02x0To*.win32
+  - eventTextCsZ11s03x0*.win32 (Obtained 4 Key Emblems)
+  - eventTextCsZ11s04x0To*.win32 (Obtained 5 Key Emblems)
+  - eventTextCsZ21Client.win32 (Landon Mountains Summit, Fluka's Home)
+  - eventTextCsZ31Client.win32 (Train Station, Glen Castletown - 500 years ago)
+  - eventTextCsZ41Client.win32 (Fluka's Home - New Present)
+
+ Dialog
+  - STT_SystemTrainNpc (Train Station)
+  - eventTextSysBookshelfsServer.win32 (Train Station)
+    - 36151, 36152
+  - eventTextIeO4GlenStatServer.win32 (Glen Castletown Station - 500 years ago)
+  - eventTextIeO4GlenTownServer.win32 (Glen Castletown - 500 years ago)
+  - eventTextIeO4GlenCastServer.win32 (Glen Castle - 500 years ago)
+  - eventTextIeO4GlenFldeServer.win32 (Glen East - Elven Settlement - 500 years ago)
+  - eventTextIeO4FootFldServer.win32 (Landonfoot - Wild Settlement - 500 years ago)
+  - eventTextIeO4ViorGateServer.win32 (Gert Strait - Bridge Inn - 500 years ago)
+  - eventTextIeO4LadmDungServer.win32 (Reidametes Temple - 500 years ago)
+  - eventTextIeO2RandInteServer.win32 (Landon Mountains Summit - Summit)
+
+<details><summary>The Story So Far</summary>
+
+  - `(00/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_001
+    - STT_PT_Talk:PT_TALK_TXT_???
+  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(03/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_003
+    - STT_PT_Talk:PT_TALK_TXT_17_40_x_x
+  - `(04/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_005
+    - STT_PT_Talk:PT_TALK_TXT_17_50_x_x
+  - `(05/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_20_x_x
+  - `(06/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_30_x_x
+  - `(07/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_40_x_x
+  - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(09/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(10/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(11/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(12/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(13/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(14/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_90_HIMEA_1
+  - `(15/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_99_HIMEA_1
+  - `(16/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ3_014
+    - STT_PT_Talk:PT_TALK_TXT_18_100_HIMEA_*
+  - `(17/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(18/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_110_HIMEA_1
+  - `(19/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_120_GARUMII_*
+    - STT_PT_Talk:PT_TALK_TXT_18_120_HIMEA_*
+  - `(20/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(21/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_130_GARUMII_*
+    - STT_PT_Talk:PT_TALK_TXT_18_130_HIMEA_*
+  - `(22/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_14*_GARUMII_*
+    - STT_PT_Talk:PT_TALK_TXT_18_14*_HIMEA_*
+  - `(23/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(24/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(25/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_170_x_x
+  - `(26/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:PT_TALK_TXT_18_180_x_x
+  - `(27/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(28/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(29/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(30/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(3 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+
+</details>
+
+***
+
 ## Story of Dolworm [Key Emblem - Gold] {Main Story}
  Cutscenes
   - eventTextCsD31Client.win32
@@ -321,8 +404,8 @@
     - STT_PT_Talk:PT_TALK_TXT_13_70_x_x
   - `(12/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
     - STT_PT_Talk:PT_TALK_TXT_13_100_x_x
-    - STT_PT_Talk:PT_TALK_TXT_13_100_1_x_x
-    - STT_PT_Talk:PT_TALK_TXT_13_100_2_x_x (Maiyu has joined the party already)
+    - STT_PT_Talk:PT_TALK_TXT_13_100_1_x_x (Maiyu has joined the party)
+    - STT_PT_Talk:PT_TALK_TXT_13_100_2_x_x
 
 </details>
 
@@ -332,126 +415,41 @@
 
  Dialog
   - eventTextIeW3VeriTownServer.win32 (Verinard Castletown)
+  - eventTextIeW3VeriCastServer.win32 (Verinard Castle)
+  - eventTextIeW3EienDungServer.win32 (Eternal Maze)
+  - eventTextSysWldwedcServer.win32 (Poetry Ruins)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_101
+  - `(01/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_101
     - STT_PT_Talk:PT_TALK_TXT_7_10_x_x
-  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+  - `(02/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
     - STT_PT_Talk:PT_TALK_TXT_7_13_x_x
-  - `(03/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:
-  - `(04/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:
-  - `(05/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:
-  - `(06/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:
-  - `(07/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:
-  - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:
-  - `(09/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:
-  - `(10/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:
-  - `(11/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:
-  - `(12/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:
-    - STT_PT_Talk:
-    - STT_PT_Talk:
-
-</details>
-
-## Story of Hollow's Encounter [Key Emblems/Sacred Ship] {Main Story}
- Cutscenes
-  - eventTextCsZ11s01x0To*.win32
-  - eventTextCsZ11s02x0To*.win32
-  - eventTextCsZ11s03x0*.win32 (Obtained 4 Key Emblems)
-  - eventTextCsZ11s04x0To*.win32 (Obtained 5 Key Emblems)
-  - eventTextCsZ21Client.win32 (Landon Mountains Summit, Fluka's Home)
-  - eventTextCsZ31Client.win32 (Train Station, Glen Castletown - 500 years ago)
-  - eventTextCsZ41Client.win32 (Fluka's Home - New Present)
-
- Dialog
-  - STT_SystemTrainNpc (Train Station)
-  - eventTextSysBookshelfsServer.win32 (Train Station)
-    - 36151, 36152
-  - eventTextIeO4GlenStatServer.win32 (Glen Castletown Station - 500 years ago)
-  - eventTextIeO4GlenTownServer.win32 (Glen Castletown - 500 years ago)
-  - eventTextIeO4GlenCastServer.win32 (Glen Castle - 500 years ago)
-  - eventTextIeO4GlenFldeServer.win32 (Glen East - Elven Settlement - 500 years ago)
-  - eventTextIeO4FootFldServer.win32 (Landonfoot - Wild Settlement - 500 years ago)
-  - eventTextIeO4ViorGateServer.win32 (Gert Strait - Bridge Inn - 500 years ago)
-  - eventTextIeO4LadmDungServer.win32 (Reidametes Temple - 500 years ago)
-  - eventTextIeO2RandInteServer.win32 (Landon Mountains Summit - Summit)
-
-<details><summary>The Story So Far</summary>
-
-  - `(00/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_001
-    - STT_PT_Talk:PT_TALK_TXT_???
-  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(03/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_003
-    - STT_PT_Talk:PT_TALK_TXT_17_40_x_x
-  - `(04/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_005
-    - STT_PT_Talk:PT_TALK_TXT_17_50_x_x
-  - `(05/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_20_x_x
-  - `(06/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_30_x_x
-  - `(07/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_40_x_x
-  - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(09/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(10/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(11/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(12/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(13/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(14/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_90_HIMEA_1
-  - `(15/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_99_HIMEA_1
-  - `(16/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ3_014
-    - STT_PT_Talk:PT_TALK_TXT_18_100_HIMEA_*
-  - `(17/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(18/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_110_HIMEA_1
-  - `(19/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_120_GARUMII_*
-    - STT_PT_Talk:PT_TALK_TXT_18_120_HIMEA_*
-  - `(20/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(21/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_130_GARUMII_*
-    - STT_PT_Talk:PT_TALK_TXT_18_130_HIMEA_*
-  - `(22/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_14*_GARUMII_*
-    - STT_PT_Talk:PT_TALK_TXT_18_14*_HIMEA_*
-  - `(23/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(24/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(25/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_170_x_x
-  - `(26/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_180_x_x
-  - `(27/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(28/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(29/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(30/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(3 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(03/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+  - `(04/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:PT_TALK_TXT_7_20_x_x
+  - `(05/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:PT_TALK_TXT_7_30_x_x
+  - `(06/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:PT_TALK_TXT_7_33_x_x
+  - `(07/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:PT_TALK_TXT_7_40_x_x
+  - `(08/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+  - `(09/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:PT_TALK_TXT_7_50_x_x
+  - `(10/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:PT_TALK_TXT_7_60_x_x
+  - `(11/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:PT_TALK_TXT_7_70_x_x
+  - `(12/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
+    - STT_PT_Talk:PT_TALK_TXT_7_100_x_x
+    - STT_PT_Talk:PT_TALK_TXT_7_100_1_x_x (Maiyu has joined the party)
+    - STT_PT_Talk:PT_TALK_TXT_7_100_2_x_x
 
 </details>
 
 ---
-## Story of Ship Shapers
- Cutscenes
-  - eventTextCsZ21Client.win32
-  - eventTextCsZ31Client.win32
-  - eventTextCsZ41Client.win32
-
- Dialog
-  - TBD
+# Version 2
 
  ## Story of Grand Titus
  Cutscenes
