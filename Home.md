@@ -929,10 +929,38 @@
  The Story So Far
    - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_006_1
 
+ ## (020) Super Sorting Technique [Teach Me! Miracle Sorting Technique] {Super Useful}
+
+ Dialog
+  - eventTextIeG1RackTownServer.win32 (Luckland Island)
+  - eventTextIeE3KamiKitaServer.win32 (Royal City Kamiharmui - North)
+  - eventTextIeP3MegiTownServer.win32 (Megistris City - Upper)
+  - eventTextIeD3DoruTownServer.win32 (Dolworm Kingdom)
+  - eventTextIeW3VeriTownServer.win32 (Verinard Castle Town)
+  - eventTextIeW3BonrFldServer.win32 (Booner Rainforest)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_008_1
+  - eventTextSysQuestsServer.win32:48317
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_008_1_30
+  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_AKAIKOBIN (Red Phial - item info)
+  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_AKAIKOBIN (Red Phial - item use)
+  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_WAKUTINNOHUKURO (Vaccine Bag - item info)
+  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_WAKUTINNOHUKURO (Vaccine Bag - item use)
+
+ ## (021) The Master of Fishing [Faraway Fishing Path] {Sub Story}
+
+ Dialog
+  - eventTextIeG1RendPortServer.win32 (South Port Lendor)
+
+ The Story So Far
+   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_112_1
+
  ## (025) Cook Around The Clock {Sub Story}
 
  Dialog
   - eventTextIeO3GartCastServer.win32 (Gartlant Castle)
+  - STT_FishingSys (Fishing Dialog)
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_014_1
@@ -1509,8 +1537,10 @@
 >
 >  ## <se_nots .*>
 >    - Joutyu_SE 57: Door unlocks
+>    - joutyu glass_parin:Red Phial glass shatters, Quest 020
 >    - joutyu kapoon: Glasses fog up, Quest 016
 >    - joutyu mizuganagareru: Unclogged the hot water outlet, Quest 016
+>    - joutyu sekihi: stone monument moves, Quest 020
 >    - joutyu tag_AQ_019_1_Special_lunch: TBD
 >    - joutyu tag_ev_FQ_101_1_chick: baby birds chirping, Quest 216
 >    - joutyu tag_ev_FQ_101_1_wing: bird flapping wings, Quest 216
