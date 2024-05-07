@@ -324,12 +324,43 @@
  Dialog
   - TBD
 
-## Story of Kamiharumui [Key Emblem - Sakura] {Main Story}
+## Story of Kamiharmui [Key Emblem - Sakura] {Main Story}
  Cutscenes
   - eventTextCsE31Client.win32
 
  Dialog
-  - TBD
+  - eventTextIeE3KamiTownServer.win32 (Royal City Kamiharmui - South)
+  - eventTextIeE3KamiKitaServer.win32 (Royal City Kamiharmui - North)
+
+<details><summary>The Story So Far</summary>
+
+  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_101
+    - STT_PT_Talk:PT_TALK_TXT_4_10_x_x
+  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+    - STT_PT_Talk:PT_TALK_TXT_4_20_x_x
+    - STT_PT_Talk:PT_TALK_TXT_4_23_x_x (Entered Dream Forest)
+  - `(03/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+  - `(04/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+    - STT_PT_Talk:PT_TALK_TXT_4_30_x_x
+  - `(05/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+    - STT_PT_Talk:PT_TALK_TXT_4_40_x_x
+  - `(06/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+    - STT_PT_Talk:PT_TALK_TXT_4_45_x_x
+  - `(07/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+    - STT_PT_Talk:PT_TALK_TXT_4_50_x_x
+  - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+    - STT_PT_Talk:PT_TALK_TXT_4_60_x_x
+  - `(09/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+    - STT_PT_Talk:PT_TALK_TXT_4_66_x_x 
+  - `(10/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+    - STT_PT_Talk:PT_TALK_TXT_4_70_x_x
+  - `(11/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+    - STT_PT_Talk:
+  - `(12/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+    - STT_PT_Talk:
+    - STT_PT_Talk:
+
+</details>
 
 ## Story of Gartlant [Key Emblem - Red] {Main Story}
  Cutscenes
@@ -817,8 +848,8 @@
 
  The Story So Far
   - `(0/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-   - STT_PT_Talk:PT_TALK_TXT_
-   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_
+  - STT_PT_Talk:PT_TALK_TXT_
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_
 
  ## (001) Love & Trust Depository {Super Useful}
  Dialog
@@ -966,6 +997,16 @@
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_014_1
   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_FQ_014_1_10
 
+ ## (028) In Search of True Beauty {Sub Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeE3KamiCastServer.win32 (Kamiharmui Castle - Tea Room)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_017_1
+
 ## (030) Keymaster's Box [Keymasters' Challenges] {Super Useful}
  Dialog
   - eventTextIeP3MegiCastServer.win32
@@ -973,6 +1014,16 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_020
   - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_NAZONOKOBAKO_*
+
+ ## (033) I Love To Cook ♪
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeE3KamiCastServer.win32 (Kamiharmui Castle - Kitchen)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_022_1
 
  ## (046) Oath Of The Red Sun {Useful}
  Cutscenes
