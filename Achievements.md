@@ -1,7 +1,7 @@
 |Icon|Filename|        DisplayNameJP        |DescriptionJP|DisplayName EN|Description EN|
 |:-:|:-|:-:|:-|:-:|:-|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/d3e8a288714728756eb7376b76aae5b631e43de5.jpg" width="128">|ACH_000|アストルティアマスター|すべての実績を獲得した|Master of Astoltia|Unlocked All Achievements!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/c07a14096a1e303f2be8a537a4bae88aaa7f4420.jpg" width="128">|ACH_001|冥王を討てし者||Netherlord Vanquisher||
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/c07a14096a1e303f2be8a537a4bae88aaa7f4420.jpg" width="128">|ACH_001|冥王を討てし者|五大陸に平和をもたらした|Netherlord Vanquisher|Defeated Netherlord Nergel and brought peace to the 5 continents!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/f09c4afe7c6b0a06a82178953efc03b70ee8c243.jpg" width="128">|ACH_002|称号コレクター|称号を獲得した数が１００個になった|Title Collector|Collected 100 Titles!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/32686cf8af00d5d85f656a5d2bef306d17666458.jpg" width="128">|ACH_003|最後のエテーネ|人間の姿を取り戻した|Ethene's End|Regained your human form!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/302ab91599c9cfd6911ccedd35c9ca64c6542176.jpg" width="128">|ACH_004|風乗りの守護者|緑のキーエンブレムを入手した|Guardian of the Wind Rider|Obtained the Green Key Emblem!|
@@ -26,14 +26,14 @@
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/81b53fd89e3a1646a82cea87605ccffdc57d4d9c.jpg" width="128">|ACH_023|威風堂々|武闘家のレベルが３０になった|Pomp & Circumstance|Reached LVL30 as a Martial Artist!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/ee76395b55c4193f4bc303a0557f14d6091e37c0.jpg" width="128">|ACH_024|レアハンター|盗賊のレベルが３０になった|Rare Hunter|Reached LVL30 as a Thief!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/c3672b199861df5144c3d7cfe1dd270b236fab88.jpg" width="128">|ACH_025|カリスマ芸人|旅芸人のレベルが３０になった|Charismatic Comedian|Reached LVL30 as a Minstrel!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/4d1e2a470bde484e6be0d2fd334064f8844d1005.jpg" width="128">|ACH_026|マイユファン||Maiyu Fan|Maiyu|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/e51e7f1eab658aae9c17cbec90187703847388b4.jpg" width="128">|ACH_027|ヒューザ推し||Hyuza Head|Hyuza|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/18dba97660dba0599cfd6e3bde95c58d06be34f4.jpg" width="128">|ACH_028|フウラの学友||Fuura's Friend|Fuura|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/604d4981437a96b60fa576508ec6336e5f76b8a3.jpg" width="128">|ACH_029|ポツコン仲間||Junkie Buddies|Duston|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/8072000130a16f65ada30797518b1c619c414d1f.jpg" width="128">|ACH_030|ロイヤル・ガード||Royal Guard|Raguas|
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/4d1e2a470bde484e6be0d2fd334064f8844d1005.jpg" width="128">|ACH_026|マイユファン|マイユのスキルパネルを３０個開放した|Maiyu Fan|Opened up 30 panels on Maiyu's skill-panel|
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/e51e7f1eab658aae9c17cbec90187703847388b4.jpg" width="128">|ACH_027|ヒューザ推し|ヒューザのスキルパネルを３０個開放した|Hyuza Head|Opened up 30 panels on Hyuza's skill-panel|
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/18dba97660dba0599cfd6e3bde95c58d06be34f4.jpg" width="128">|ACH_028|フウラの学友|フウラのスキルパネルを３０個開放した|Fuura's Friend|Opened up 30 panels on Fuura's skill-panel|
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/604d4981437a96b60fa576508ec6336e5f76b8a3.jpg" width="128">|ACH_029|ポツコン仲間|ダストンのスキルパネルを３０個開放した|Junkie Buddies|Opened up 30 panels on Duston's skill-panel|
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/8072000130a16f65ada30797518b1c619c414d1f.jpg" width="128">|ACH_030|ロイヤル・ガード|ラグアスのスキルパネルを３０個開放した|Royal Guard|Opened up 30 panels on Raguas' skill-panel|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/cb1551f250a30d893a72e1317143076ae9354a37.jpg" width="128">|ACH_031|熟練ふしぎな鍛冶職人|ふしぎな鍛冶のLvが３０になった|Skilled Smithy|Reached LVL30 with the Fun-Sized Forge!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/d2c3192f9697a1e4b3ce094153479b5e0ca45033.jpg" width="128">|ACH_032|バトルの申し子|戦闘勝利回数が１００回以上になった|Battleborn|Win 100+ Battles!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/3333dee836ced7cf3a505db6e50ee27c57a0b63d.jpg" width="128">|ACH_033|エリート魔物キラー||Elite Monster Killer||
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/3333dee836ced7cf3a505db6e50ee27c57a0b63d.jpg" width="128">|ACH_033|エリート魔物キラー|１０００匹以上のモンスターを討伐した|Elite Monster Killer|Defeated 1000+ monsters!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/e8beb0903afc67616daad891051a6c992979864e.jpg" width="128">|ACH_034|魔物研究者|討伐モンスターリストを１５０種以上埋めた|Monster Researcher|Defeated 150+ Types From The Monster List!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/8f4a9a7a0ef2571d025ce2899df456858bf02f17.jpg" width="128">|ACH_035|コレクトマニア|１００種以上のアイテムを集めた|Collectomania|Collected 100+ Types Of Items!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/dd7ffcf4e1151638f76f49c3880f8d8f340100c6.jpg" width="128">|ACH_036|おしゃれリーダー|１００種以上の装備品を集めた|Trendsetter|Gathered 100+ Pieces of Equipment!|
@@ -44,8 +44,8 @@
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/b934e961abe24ebd8e47670a055ce80b3d6af69a.jpg" width="128">|ACH_041|さかな博士|３０種類以上の魚を釣った|Fish Doctor|Angled 30+ Types of Fish!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/a752f12a9892a2e25fc2f8643c8523b87030c090.jpg" width="128">|ACH_042|ラッキーデー|せんれきで３桁のゾロ目がそろった|Lucky Day|When you opened the 'Adventure Overview' page, there were 3 or more matching digits; you are lucky!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/74fb176a347db48d59aadcf3f0b14f39be6aa2a9.jpg" width="128">|ACH_043|ベテラン旅行者|５０ヶ所以上の土地を巡った|Veteran Traveler|Visited 50+ (Unique) Locations!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/05e1815fdbc7313800657ad741c28072bf217597.jpg" width="128">|ACH_044|導きの盟友||Guiding Ally||
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/21b2497aacee750f4f5530ffea59e4cd5196623c.jpg" width="128">|ACH_045|世界の偽りを暴く者||False World Unveiler||
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/05e1815fdbc7313800657ad741c28072bf217597.jpg" width="128">|ACH_044|導きの盟友|大魔王マデサゴーラを倒し世界にを平和もたらした|Guiding Ally|Defeated Great Demon King Madesagora and brought peace to the world!|
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/21b2497aacee750f4f5530ffea59e4cd5196623c.jpg" width="128">|ACH_045|世界の偽りを暴く者|魔勇者アンルシアを倒した|False World Unveiler|Defeated Evil Hero Anlucia!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/836694ed2afacb68fddf6b5fbe958cd238cb297a.jpg" width="128">|ACH_046|格闘場の解放者||Arena's Liberator|Obtained the Green Butterfly!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/6a73ab7ab6d2dfcbb9cbfeb97c2c3d5961ec8411.jpg" width="128">|ACH_047|セレドの名誉子供||Honorary Child of Celed|Obtained the Amber Butterfly!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/7d5fef2279c8444d0dca7593bf672bd90e5e9946.jpg" width="128">|ACH_048|永遠の二番手||Eternal Runner-Up|Obtained the Silver Butterfly!|
