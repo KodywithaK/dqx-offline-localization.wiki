@@ -334,31 +334,32 @@
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_101
+  - `(01/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_101
     - STT_PT_Talk:PT_TALK_TXT_4_10_x_x
-  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+  - `(02/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
     - STT_PT_Talk:PT_TALK_TXT_4_20_x_x
     - STT_PT_Talk:PT_TALK_TXT_4_23_x_x (Entered Dream Forest)
-  - `(03/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-  - `(04/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+  - `(03/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+  - `(04/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
     - STT_PT_Talk:PT_TALK_TXT_4_30_x_x
-  - `(05/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+  - `(05/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
     - STT_PT_Talk:PT_TALK_TXT_4_40_x_x
-  - `(06/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+  - `(06/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
     - STT_PT_Talk:PT_TALK_TXT_4_45_x_x
-  - `(07/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+  - `(07/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
     - STT_PT_Talk:PT_TALK_TXT_4_50_x_x
-  - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+  - `(08/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
     - STT_PT_Talk:PT_TALK_TXT_4_60_x_x
-  - `(09/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+  - `(09/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
     - STT_PT_Talk:PT_TALK_TXT_4_66_x_x 
-  - `(10/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+  - `(10/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
     - STT_PT_Talk:PT_TALK_TXT_4_70_x_x
-  - `(11/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-    - STT_PT_Talk:
-  - `(12/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-    - STT_PT_Talk:
-    - STT_PT_Talk:
+  - `(11/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+    - STT_PT_Talk:PT_TALK_TXT_4_80_x_x
+  - `(12/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
+    - STT_PT_Talk:PT_TALK_TXT_4_100_x_x
+    - STT_PT_Talk:PT_TALK_TXT_4_100_1_x_1
+    - STT_PT_Talk:PT_TALK_TXT_4_100_2_x_1 (Maiyu has joined the party)
 
 </details>
 
@@ -435,8 +436,8 @@
     - STT_PT_Talk:PT_TALK_TXT_13_70_x_x
   - `(12/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
     - STT_PT_Talk:PT_TALK_TXT_13_100_x_x
-    - STT_PT_Talk:PT_TALK_TXT_13_100_1_x_x (Maiyu has joined the party)
-    - STT_PT_Talk:PT_TALK_TXT_13_100_2_x_x
+    - STT_PT_Talk:PT_TALK_TXT_13_100_1_x_x
+    - STT_PT_Talk:PT_TALK_TXT_13_100_2_x_x (Maiyu has joined the party)
 
 </details>
 
@@ -474,8 +475,8 @@
     - STT_PT_Talk:PT_TALK_TXT_7_70_x_x
   - `(12/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
     - STT_PT_Talk:PT_TALK_TXT_7_100_x_x
-    - STT_PT_Talk:PT_TALK_TXT_7_100_1_x_x (Maiyu has joined the party)
-    - STT_PT_Talk:PT_TALK_TXT_7_100_2_x_x
+    - STT_PT_Talk:PT_TALK_TXT_7_100_1_x_x
+    - STT_PT_Talk:PT_TALK_TXT_7_100_2_x_x (Maiyu has joined the party)
 
 </details>
 
