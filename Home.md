@@ -322,7 +322,38 @@
   - eventTextCsD31Client.win32
 
  Dialog
-  - TBD
+  - eventTextIeD3DoruTownServer.win32 (Dolworm Kingdom)
+
+<details><summary>The Story So Far</summary>
+
+  - `(01/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_101
+    - STT_PT_Talk:PT_TALK_TXT_16_10_x_x
+  - `(02/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:
+  - `(03/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:
+  - `(04/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:
+  - `(05/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:
+  - `(06/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:
+  - `(07/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:
+  - `(08/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:
+  - `(09/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:
+  - `(10/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:
+  - `(11/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:
+  - `(12/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:
+    - STT_PT_Talk:
+    - STT_PT_Talk:
+
+</details>
 
 ## Story of Kamiharmui [Key Emblem - Sakura] {Main Story}
  Cutscenes
