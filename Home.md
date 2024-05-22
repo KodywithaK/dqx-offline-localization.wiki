@@ -323,25 +323,26 @@
 
  Dialog
   - eventTextIeD3DoruTownServer.win32 (Dolworm Kingdom)
+  - eventTextIeD3DoruCastServer.win32 (Dolworm Crystal Palace - Lower)
+  - eventTextIeD3DoruKingServer.win32 (Dolworm Crystal Palace - Upper)
+  - eventTextIeD3KalsDungServer.win32 (Calsadora Volcano)
 
 <details><summary>The Story So Far</summary>
 
   - `(01/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_101
     - STT_PT_Talk:PT_TALK_TXT_16_10_x_x
   - `(02/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:
   - `(03/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_16_20_x_x
   - `(04/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:
   - `(05/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_16_22_x_x
   - `(06/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_16_30_x_x
   - `(07/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_16_31_x_x
   - `(08/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_16_32_x_x
   - `(09/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
     - STT_PT_Talk:
   - `(10/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
