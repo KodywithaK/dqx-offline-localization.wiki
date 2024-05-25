@@ -309,6 +309,7 @@
   - `(27/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
     - STT_PT_Talk:
   - `(28/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `All Key Emblems Collected`
   - `(29/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(30/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
   - `(3 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
@@ -326,30 +327,31 @@
   - eventTextIeD3DoruCastServer.win32 (Dolworm Crystal Palace - Lower)
   - eventTextIeD3DoruKingServer.win32 (Dolworm Crystal Palace - Upper)
   - eventTextIeD3KalsDungServer.win32 (Calsadora Volcano)
+  - eventTextSysWlddwfcServer.win32 (Boronus Hole - Epitaph)
+    - 49034
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_101
+  - `(01/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_101
     - STT_PT_Talk:PT_TALK_TXT_16_10_x_x
-  - `(02/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-  - `(03/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+  - `(02/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+  - `(03/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
     - STT_PT_Talk:PT_TALK_TXT_16_20_x_x
-  - `(04/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-  - `(05/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+  - `(04/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+  - `(05/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
     - STT_PT_Talk:PT_TALK_TXT_16_22_x_x
-  - `(06/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+  - `(06/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
     - STT_PT_Talk:PT_TALK_TXT_16_30_x_x
-  - `(07/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+  - `(07/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
     - STT_PT_Talk:PT_TALK_TXT_16_31_x_x
-  - `(08/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+  - `(08/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
     - STT_PT_Talk:PT_TALK_TXT_16_32_x_x
-  - `(09/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:
-  - `(10/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:
-  - `(11/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:
-  - `(12/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+  - `(09/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:PT_TALK_TXT_16_40_x_x
+  - `(10/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:PT_TALK_TXT_16_50_x_x
+  - `(11/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
+    - STT_PT_Talk:PT_TALK_TXT_16_100_x_x
     - STT_PT_Talk:
     - STT_PT_Talk:
     - STT_PT_Talk:
@@ -509,6 +511,62 @@
     - STT_PT_Talk:PT_TALK_TXT_7_100_x_x
     - STT_PT_Talk:PT_TALK_TXT_7_100_1_x_x
     - STT_PT_Talk:PT_TALK_TXT_7_100_2_x_x (Maiyu has joined the party)
+
+</details>
+
+## Story of Hollow's Encounter [All Key Emblems Collected] {Main Story}
+ Cutscenes
+  - eventTextCsZ41Client.win32
+
+ Dialog
+  - TBD
+
+<details><summary>The Story So Far</summary>
+
+  - `(29/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(30/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(31/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(32/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(33/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(34/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(35/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(36/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(37/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(38/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(39/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(40/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(41/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(42/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(43/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(44/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(45/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(46/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(47/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(48/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(49/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(50/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
 
 </details>
 
