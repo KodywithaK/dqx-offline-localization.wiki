@@ -309,10 +309,6 @@
   - `(27/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
     - STT_PT_Talk:
   - `(28/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `All Key Emblems Collected`
-  - `(29/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(30/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(3 /)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
 
 </details>
 
@@ -514,59 +510,28 @@
 
 </details>
 
-## Story of Hollow's Encounter [All Key Emblems Collected] {Main Story}
+## Story of Hollow's Encounter [Part 3 / All Key Emblems Collected] {Main Story}
  Cutscenes
   - eventTextCsZ41Client.win32
+    - (Ogre) 8185-8193, 8279-8281, 8419-8433
 
  Dialog
-  - TBD
+  - eventTextIeO2RandInteServer.win32 (Landon Mountains - Summit)
+  - eventTextIeG1MeioDungServer.win32 (Hades' Heart)
+  - eventTextSysWldgencServer.win32 (Hades' Heart - 3rd Isle Upper)
+    - 45215
 
 <details><summary>The Story So Far</summary>
 
-  - `(29/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(30/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(31/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(32/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(33/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(34/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(35/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(36/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(37/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(38/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(39/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(40/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(41/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(42/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(43/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(44/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(45/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(46/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(47/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(48/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(49/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
-  - `(50/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
+  - `(29/32)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(30/32)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:PT_TALK_TXT_200_50_x_x
+  - `(31/32)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:PT_TALK_TXT_18_183_x_x
+  - `(32/32)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:PT_TALK_TXT_19_10_(IsOgre_|IsNotOgre_)x_x
+      - STT_Tips_Content:Content_ID_TIPS_OTHER_xxxxx
+        - 00080, 00040
 
 </details>
 
