@@ -212,8 +212,8 @@
 |210|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |211|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |212|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|213|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|214|<sub>思い出の整理術</sub>|<sub>Organizing Memories Technique</sub>|<sub>Sasarana</sub>|<sub>Medal Owner's Mansion, Luckland</sub>|<sub>Cleareed 133,<br>Reached F. Cocolata Beach</sub>|<sub>Equipment bag capacity increases to 500.</sub>|<details><sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .<br>7) .<br>8) .<br>9) Report to Sasarana.</sub></details>|
+|213|<sub>タイタス号の羅針盤</sub>|<sub>Titus' Compass</sub>|<sub>Any Travel Concierge Receptionist</sub>|<sub>Any Travel Concierge</sub>|<sub>Cleared Version 1</sub>|<sub>Boarding Pass Voucher</sub>|<details><sub>1) Gather 1 Chronocrystal, 5 Magic Waters, and an Infinite Magnetite (Dropped by Killing Machines in Ragi Snowfield [G2]).<br>2) Give the Travel Concierge the gathered items.</sub></details>|
+|214|<sub>思い出の整理術</sub>|<sub>Organizing Memories Technique</sub>|<sub>Sasarana</sub>|<sub>Medal Owner's Mansion, Luckland</sub>|<sub>Cleared 133,<br>Reached F. Cocolata Beach</sub>|<sub>Equipment bag capacity increases to 500.</sub>|<details><sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .<br>7) .<br>8) .<br>9) Report to Sasarana.</sub></details>|
 |215|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |216|<sub>デニーの帽子</sub>|<sub>Denny's Hat</sub>|<sub>Denny</sub>|<sub>F. Melsandy Village</sub>|<sub>Reached T. Gran Zedora Kingdom</sub>|<sub>(5) Lottery Ticket</sub>|<details><sub>1) In F. Rhone Forest Belt, obtain the 'Hat'chlings by defeating Gryphons.<br>2) Give Denny the 'Hat'chlings.<br>3) Go to F. Rhone Forest Belt and examine the northwestern sapling.<br>4) Report to Denny.</sub></details>|
 |217|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Reached T. Gran Zedora Kingdom</sub>|<sub>(3) Yggdrasil Leaf</sub>|<sub>1) .<br>2) .</sub>|
