@@ -538,13 +538,64 @@
 ---
 # Version 2
 
- ## Story of Grand Titus
+ ## Story of Lendersia [The Grand Titus] {Main Story}
  Cutscenes
   - eventTextCsY22Client
   - eventTextCsY32Client
 
  Dialog
-  - TBD
+  - eventTextIeG1RendPortServer.win32 (Port Town Lendor)
+  - eventTextSysQuestsServer.win32 (Travel Concierge)
+    - 74737-74751
+
+<details><summary>The Story So Far</summary>
+
+  - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_YYY2_001
+      - STT_PT_Talk:PT_TALK_TXT_19_10_(IsOgre_|IsNotOgre_)x_x
+      - STT_Tips_Content:Content_ID_TIPS_OTHER_xxxxx
+        - 00080, 00040
+      - STT_PT_Talk:PT_TALK_TXT_19_10_343_10_5_2 (Accepted Quest 213)
+      - STT_PT_Talk:PT_TALK_TXT_19_10_343_15_x_x (Quest 213 - obtained the Infinite Magnetite)
+  - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:PT_TALK_TXT_19_10_343_200_x_x (Quest 213 Cleared!)
+  - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(12/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(13/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(14/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(15/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(16/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(17/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(18/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(19/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+        - STT_PT_Talk:
+  - `(2/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+      - STT_PT_Talk:
+
+</details>
 
  ## Story of 3 Butterflies
  Cutscenes
@@ -1394,14 +1445,17 @@
    - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_HQ_001_1
 
 ## (213) Titus' Compass {Main Story}
- Cutscenes
-  - TBD
 
  Dialog
-  - TBD
+  - eventTextSysQuestsServer.win32 (Travel Concierge)
+    - 74737-74751
 
  The Story So Far
   - STT_CareerStoryVer2:SYSTXT_CAREER_STORY_xxxx_xxx
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_100_1
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_FQ_100_1_10
+  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_MUGENNOZIRYOKUSEKI
+  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_MUGENNOZIRYOKUSEKI
 
 ## (216) Denny's Hat {Sub Story}
  Dialog
