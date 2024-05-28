@@ -549,6 +549,7 @@
     - 74737-74751
   - eventTextIeG2GrndShipServer.win32 (Grand Titus)
   - eventTextIeR2CocoTownfServer.win32 (Cocolata Beach)
+  - eventTextIeR3WaldFldfServer.win32 (Wald Headwaters - Lake Retreat)
 
 <details><summary>The Story So Far</summary>
 
@@ -570,6 +571,18 @@
     - STT_PT_Talk:PT_TALK_TXT_20_30_x_x
   - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
     - STT_PT_Talk:PT_TALK_TXT_21_10_x_x (Grand Titus lands on Cocolata Beach)
+
+</details>
+
+ ## Story of Lendersia [The 3 Butterflies] {Main Story}
+ Cutscenes
+  - eventTextCsN12Client.win32
+
+ Dialog
+  - eventTextIeR2SanmGatefServer.win32
+
+<details><summary>The Story So Far</summary>
+
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
     - STT_PT_Talk:PT_TALK_TXT_21_20_x_x (Entered Three Way Gate)
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
@@ -599,19 +612,56 @@
 
 </details>
 
- ## Story of 3 Butterflies
- Cutscenes
-  - eventTextCsN12Client.win32
-
- Dialog
-  - eventTextIeR2SanmGatefServer.win32
-
  ## Story of F. Melsandy [3 Butterflies - Silver]
  Cutscenes
   - eventTextCsN22Client.win32
 
  Dialog
   - eventTextIeR3MelsTownfServer.win32
+
+<details><summary>The Story So Far</summary>
+
+  - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_001
+  - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_002
+    - STT_PT_Talk:PT_TALK_TXT_22_15_x_x
+  - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(12/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(13/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(14/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(15/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(16/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(17/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(18/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(19/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+  - `(2/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
+    - STT_PT_Talk:
+
+</details>
 
 <details><summary>The Story So Far</summary>
 
