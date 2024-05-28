@@ -540,60 +540,62 @@
 
  ## Story of Lendersia [The Grand Titus] {Main Story}
  Cutscenes
-  - eventTextCsY22Client
-  - eventTextCsY32Client
+  - eventTextCsY22Client.win32 (Making the Magic Compass)
+  - eventTextCsY32Client.win32 (Magic Compass goes missing)
 
  Dialog
   - eventTextIeG1RendPortServer.win32 (Port Town Lendor)
   - eventTextSysQuestsServer.win32 (Travel Concierge)
     - 74737-74751
+  - eventTextIeG2GrndShipServer.win32 (Grand Titus)
+  - eventTextIeR2CocoTownfServer.win32 (Cocolata Beach)
 
 <details><summary>The Story So Far</summary>
 
   - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_YYY2_001
-      - STT_PT_Talk:PT_TALK_TXT_19_10_(IsOgre_|IsNotOgre_)x_x
+    - STT_PT_Talk:PT_TALK_TXT_19_10_(IsOgre_|IsNotOgre_)x_x
       - STT_Tips_Content:Content_ID_TIPS_OTHER_xxxxx
         - 00080, 00040
-      - STT_PT_Talk:PT_TALK_TXT_19_10_343_10_5_2 (Accepted Quest 213)
-      - STT_PT_Talk:PT_TALK_TXT_19_10_343_15_x_x (Quest 213 - obtained the Infinite Magnetite)
+    - STT_PT_Talk:PT_TALK_TXT_19_10_343_10_x_x (Accepted Quest 213)
+    - STT_PT_Talk:PT_TALK_TXT_19_10_343_15_x_x (Quest 213 - Obtained the Infinite Magnetite)
   - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:PT_TALK_TXT_19_10_343_200_x_x (Quest 213 Cleared!)
+    - STT_PT_Talk:PT_TALK_TXT_19_10_343_200_x_x (Quest 213 Cleared!)
   - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_19_20_x_x
   - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_20_10_x_x
   - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_20_20_x_x
   - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_20_30_x_x
   - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_21_10_x_x (Grand Titus lands on Cocolata Beach)
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_21_20_x_x (Entered Three Way Gate)
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:
   - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:
   - `(12/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:
   - `(13/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:
   - `(14/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:
   - `(15/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:
   - `(16/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:
   - `(17/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:
   - `(18/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:
   - `(19/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-        - STT_PT_Talk:
+    - STT_PT_Talk:
   - `(2/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:
+    - STT_PT_Talk:
 
 </details>
 
