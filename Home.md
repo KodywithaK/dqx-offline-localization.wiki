@@ -612,7 +612,7 @@
 
 </details>
 
- ## Story of F. Melsandy [3 Butterflies - Silver]
+ ## Story of F. Melsandy [3 Butterflies - Silver] {Main Story}
  Cutscenes
   - eventTextCsN22Client.win32
 
@@ -624,73 +624,29 @@
   - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_001
   - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_002
     - STT_PT_Talk:PT_TALK_TXT_22_15_x_x
-  - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(12/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(13/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(14/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(15/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(16/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(17/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(18/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(19/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(2/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-
-</details>
-
-<details><summary>The Story So Far</summary>
-
-  - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_001
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_002
-    - STT_PT_Talk:PT_TALK_TXT_
   - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_003
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:PT_TALK_TXT_22_20_x_x
+    - STT_PT_Talk:PT_TALK_TXT_22_23_x_x (Mishua joins the party!)
   - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_005
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:PT_TALK_TXT_22_30_x_x
   - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_006
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
   - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_008
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
   - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_009
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_010
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_011
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_014
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
   - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_015
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
 
 </details>
 
- ## Story of F. Celed [3 Butterflies - Amber]
+ ## Story of F. Celed [3 Butterflies - Amber] {Main Story}
  Cutscenes
   - eventTextCsN32Client.win32
 
@@ -731,7 +687,7 @@
 
 </details>
 
- ## Story of F. Arahaghiro [3 Butterflies - Green]
+ ## Story of F. Arahaghiro [3 Butterflies - Green] {Main Story}
  Cutscenes
   - eventTextCsN42Client.win32
 
