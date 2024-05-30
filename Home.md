@@ -618,6 +618,7 @@
 
  Dialog
   - eventTextIeR3MelsTownfServer.win32
+  - STT_PT_InOut:STT_PT_INOUT_GUEST_MISHUA (Leaving Melsandy region)
 
 <details><summary>The Story So Far</summary>
 
@@ -630,19 +631,19 @@
   - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_005
     - STT_PT_Talk:PT_TALK_TXT_22_30_x_x
   - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_006
-    - STT_PT_Talk:
   - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_008
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_22_50_x_x
   - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_009
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_22_53_x_x
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_010
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_22_60_x_x
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_011
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_22_70_x_x
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_014
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_22_80_x_x
   - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_015
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_22_100_x_x
+    - STT_PT_Talk:PT_TALK_TXT_21_20_Clear1over_x_x
 
 </details>
 
