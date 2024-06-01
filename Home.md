@@ -652,39 +652,38 @@
   - eventTextCsN32Client.win32
 
  Dialog
-  - eventTextIeR4CeleTownfServer.win32
-  - eventTextIeR4CeleCrchfServer.win32
+  - eventTextIeR4CeleTownfServer.win32 (Celed)
+  - eventTextIeR4CeleCrchfServer.win32 (Celed - High Church)
 
 <details><summary>The Story So Far</summary>
 
   - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_001
-    - STT_PT_Talk:PT_TALK_TXT_
   - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_002
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:PT_TALK_TXT_23_11_x_x
   - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_003
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:PT_TALK_TXT_23_20_x_x (Spoke with Bosch, in front of High Church)
   - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_004
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:PT_TALK_TXT_23_30_x_x (Obtained the Dragon's Tail)
   - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_005
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:PT_TALK_TXT_23_33_x_x
   - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_006
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:PT_TALK_TXT_23_40_x_x
   - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_007
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:PT_TALK_TXT_23_50_x_x
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_008
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_009
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_011
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
   - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_013
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
   - `(12/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_014
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
   - `(13/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_016
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
   - `(14/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_018
-    - STT_PT_Talk:PT_TALK_TXT_
+    - STT_PT_Talk:
 
 </details>
 
@@ -1205,6 +1204,18 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_5
   - STT_Syougou:NAME_SYOUGOU_QUEST_STORY_11
+
+ ## (076) Father & Son [Rumored Item Bag Workshop] {Super Useful}
+
+ Dialog
+  - eventTextIeW2JureIdo1Server.win32 (Julet - Bolter's Bag Workshop)
+  - eventTextIeO3BadoFldServer.win32 (Budley Rock Zone - Cabin)
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_002_3_30 (Item obtained)
+  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_KODAIJYUUNOKAWA (Item description)
+  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_KODAIJYUUNOKAWA (Item usage)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_002_3
 
 ## (078) Floriography of Asters {Sub Story}
  Dialog
