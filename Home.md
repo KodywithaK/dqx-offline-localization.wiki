@@ -579,7 +579,7 @@
   - eventTextCsN12Client.win32
 
  Dialog
-  - eventTextIeR2SanmGatefServer.win32
+  - eventTextIeR2SanmGatefServer.win32 (F. Three Way Gate)
 
 <details><summary>The Story So Far</summary>
 
@@ -617,31 +617,31 @@
   - eventTextCsN22Client.win32
 
  Dialog
-  - eventTextIeR3MelsTownfServer.win32
+  - eventTextIeR3MelsTownfServer.win32 (F. Melsandy Village)
   - STT_PT_InOut:STT_PT_INOUT_GUEST_MISHUA (Leaving Melsandy region)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_001
-  - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_002
+  - `(01/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_001
+  - `(02/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_002
     - STT_PT_Talk:PT_TALK_TXT_22_15_x_x
-  - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_003
+  - `(03/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_003
     - STT_PT_Talk:PT_TALK_TXT_22_20_x_x
     - STT_PT_Talk:PT_TALK_TXT_22_23_x_x (Mishua joins the party!)
-  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_005
+  - `(04/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_005
     - STT_PT_Talk:PT_TALK_TXT_22_30_x_x
-  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_006
-  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_008
+  - `(05/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_006
+  - `(06/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_008
     - STT_PT_Talk:PT_TALK_TXT_22_50_x_x
-  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_009
+  - `(07/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_009
     - STT_PT_Talk:PT_TALK_TXT_22_53_x_x
-  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_010
+  - `(08/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_010
     - STT_PT_Talk:PT_TALK_TXT_22_60_x_x
-  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_011
+  - `(09/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_011
     - STT_PT_Talk:PT_TALK_TXT_22_70_x_x
-  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_014
+  - `(10/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_014
     - STT_PT_Talk:PT_TALK_TXT_22_80_x_x
-  - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_015
+  - `(11/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_015
     - STT_PT_Talk:PT_TALK_TXT_22_100_x_x
     - STT_PT_Talk:PT_TALK_TXT_21_20_Clear1over_x_x
 
@@ -652,72 +652,76 @@
   - eventTextCsN32Client.win32
 
  Dialog
-  - eventTextIeR4CeleTownfServer.win32 (Celed)
-  - eventTextIeR4CeleCrchfServer.win32 (Celed - High Church)
+  - eventTextIeR4CeleTownfServer.win32 (F. Celed)
+  - eventTextIeR4CeleCrchfServer.win32 (F. Celed - High Church)
+  - eventTextCsC22Client.win32 (Rinja Tower - Gate of Trials)
+  - eventTextIeR4RinjBossfServer.win32 (F. Rinja Tower - Forbidden Altar)
+  - eventTextIeR4DarmTmplfServer.win32 (F. Alltrades Abbey - Obtained the Amber Jewel)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_001
-  - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_002
+  - `(01/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_001
+  - `(02/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_002
     - STT_PT_Talk:PT_TALK_TXT_23_11_x_x
-  - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_003
+  - `(03/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_003
     - STT_PT_Talk:PT_TALK_TXT_23_20_x_x (Spoke with Bosch, in front of High Church)
-  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_004
+  - `(04/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_004
     - STT_PT_Talk:PT_TALK_TXT_23_30_x_x (Obtained the Dragon's Tail)
-  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_005
+  - `(05/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_005
     - STT_PT_Talk:PT_TALK_TXT_23_33_x_x
-  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_006
+  - `(06/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_006
     - STT_PT_Talk:PT_TALK_TXT_23_40_x_x
-  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_007
+  - `(07/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_007
     - STT_PT_Talk:PT_TALK_TXT_23_50_x_x
-  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_008
-    - STT_PT_Talk:
-  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_009
-    - STT_PT_Talk:
-  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_011
-    - STT_PT_Talk:
-  - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_013
-    - STT_PT_Talk:
-  - `(12/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_014
-    - STT_PT_Talk:
-  - `(13/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_016
-    - STT_PT_Talk:
-  - `(14/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_018
-    - STT_PT_Talk:
+  - `(08/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_008
+    - STT_PT_Talk:PT_TALK_TXT_23_60_x_x
+  - `(09/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_009
+    - STT_PT_Talk:PT_TALK_TXT_23_70_x_x
+    - STT_PT_InOut:STT_PT_INOUT_GUEST_FIIRO (Leaving Celed region)
+  - `(10/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_011
+  - `(11/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_013
+    - STT_PT_Talk:PT_TALK_TXT_23_80_x_x
+  - `(12/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_014
+    - STT_PT_Talk:PT_TALK_TXT_23_83_x_x (Lose the battle with Genie Enrajah's Forces)
+  - `(13/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_016
+    - STT_PT_Talk:PT_TALK_TXT_23_90_x_x
+  - `(14/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_018
+    - STT_PT_Talk:PT_TALK_TXT_23_100_x_x
+    - STT_PT_Talk:PT_TALK_TXT_21_20_Clear1over_x_x
 
 </details>
 
- ## Story of F. Arahaghiro [3 Butterflies - Green] {Main Story}
+ ## Story of F. Arahaghiro Kingdom [3 Butterflies - Green] {Main Story}
  Cutscenes
   - eventTextCsN42Client.win32
 
  Dialog
-  - TBD
+  - eventTextIeR5ArahTownfServer.win32 (F. Arahaghiro Kingdom)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_001
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_002
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_004
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_006
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_007
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_010
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_011
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_012
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_013
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_015
-    - STT_PT_Talk:PT_TALK_TXT_
-  - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_016
-    - STT_PT_Talk:PT_TALK_TXT_
+  - `(01/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_001
+    - STT_PT_Talk:
+  - `(02/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_002
+    - STT_PT_Talk:
+  - `(03/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_004
+    - STT_PT_Talk:
+  - `(04/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_006
+    - STT_PT_Talk:
+  - `(05/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_007
+    - STT_PT_Talk:
+  - `(06/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_010
+    - STT_PT_Talk:
+  - `(07/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_011
+    - STT_PT_Talk:
+  - `(08/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_012
+    - STT_PT_Talk:
+  - `(09/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_013
+    - STT_PT_Talk:
+  - `(10/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_015
+    - STT_PT_Talk:
+  - `(11/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_016
+    - STT_PT_Talk:
 
 </details>
 
@@ -729,19 +733,19 @@
   - eventTextCsN72Client.win32 (Anlucia Restored)
 
  Dialog
-  - eventTextIeR2GranTownfServer.win32
-  - eventTextIeR2GranBrigfServer.win32
-  - eventTextIeR2GranCastfServer.win32
+  - eventTextIeR2GranTownfServer.win32 (F. Gran Zedora Kingdom)
+  - eventTextIeR2GranBrigfServer.win32 (F. Gran Zedora Kingdom - Bridge)
+  - eventTextIeR2GranCastfServer.win32 (F. Gran Zedora Kingdom - Castle)
   - eventTextIeR2GramBrgr1Server.win32
   - eventTextIeR2ZedrDungfServer.win32
   - eventTextIeR2GranTowfServer.win32
   - eventTextIeR2GranTowlfServer.win32
   - eventTextIeR2GramTowr1Server.win32 (World of Mishua's memories)
   - eventTextIeR2GramCstr1Server.win32 (World of Mishua's memories)
-  - eventTextIeR6EtenTownfServer.win32 (Teleportal Destination)
+  - eventTextIeR6EtenTownfServer.win32 (F. Ethene - Teleportal Destination)
   - eventTextIeR6HaguFldfServer.win32
   - eventTextIeR6HaguFldrServer.win32
-  - eventTextIeR6JadoDungfServer.win32 (Creation Cave)
+  - eventTextIeR6JadoDungfServer.win32 (F. Creation Cave)
 
 <details><summary>The Story So Far</summary>
 
