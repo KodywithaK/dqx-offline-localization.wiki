@@ -697,17 +697,18 @@
 
  Dialog
   - eventTextIeR5ArahTownfServer.win32 (F. Arahaghiro Kingdom)
+  - eventTextIeR5ArahColsfServer.win32 (F. Arahaghiro Kingdom - Monster Arena)
 
 <details><summary>The Story So Far</summary>
 
   - `(01/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_001
     - STT_PT_Talk:
   - `(02/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_002
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_24_20_x_x
   - `(03/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_004
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_24_30_x_x
   - `(04/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_006
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_24_35_x_x
   - `(05/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_007
     - STT_PT_Talk:
   - `(06/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_010
