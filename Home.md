@@ -586,7 +586,7 @@
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
     - STT_PT_Talk:PT_TALK_TXT_21_20_x_x (Entered Three Way Gate)
   - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_21_30_x_x (Collect the 3 Butterflies)
   - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
     - STT_PT_Talk:
   - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
@@ -698,6 +698,8 @@
  Dialog
   - eventTextIeR5ArahTownfServer.win32 (F. Arahaghiro Kingdom)
   - eventTextIeR5ArahColsfServer.win32 (F. Arahaghiro Kingdom - Monster Arena)
+  - eventTextIeR5MuruFldfServer.win32 (F. Murudo Moutain - Obtained the Papillion Bracelet)
+  - STT_PT_InOut:STT_PT_INOUT_GUEST_SERAFI (Leaving the Arahaghiro Region)
 
 <details><summary>The Story So Far</summary>
 
@@ -710,19 +712,22 @@
   - `(04/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_006
     - STT_PT_Talk:PT_TALK_TXT_24_35_x_x
   - `(05/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_007
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_24_40_x_x
+    - STT_PT_Talk:PT_TALK_TXT_24_45_x_x (Entered Jyra Jungle)
   - `(06/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_010
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_24_50_x_x
   - `(07/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_011
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_24_60_x_x
   - `(08/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_012
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_24_65_x_x
   - `(09/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_013
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_24_70_x_x
+    - STT_PT_Talk:PT_TALK_TXT_24_73_x_x (Lose the battle with Sin King Bermud)
   - `(10/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_015
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_24_80_x_x
   - `(11/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_016
-    - STT_PT_Talk:
+    - STT_PT_Talk:PT_TALK_TXT_24_100_x_x
+    - STT_PT_Talk:PT_TALK_TXT_21_20_Clear1over_x_x
 
 </details>
 
@@ -1456,6 +1461,32 @@
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
+
+ ## (164) Busyworking Battlemaster! [Mask Of The Battlemaster 00] {Job Quest}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeG1RackColoServer.win32 (Luckland Island - Colosseum B1F)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_TQ_001_1
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_TQ_001_1_10
+
+ ## (170) The Paladins' Principles [A True Paladin Is... 00] {Job Quest}
+ Cutscenes
+  - eventTextCsTq10021Client.win32
+
+ Dialog
+  - eventTextIeO3GartCastServer.win32 (Gartlant Castle - Holy Knights' Office)
+  - eventTextSysWldogrcServer.win32 (Zama Pass - Love Statues - Sign)
+    - 26841
+  - eventTextIeO2ZamaFldServer.win32 (Zama Pass - After praying to Love Statues)
+    - 40536
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_TQ_002_1
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_TQ_002_1_10
 
  ## (212) Goddess Will & Liberation [Level Cap Increase] {Super Useful}
  Cutscenes
