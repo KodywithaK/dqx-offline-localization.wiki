@@ -1462,9 +1462,7 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
 
- ## (164) Busyworking Battlemaster! [Mask Of The Battlemaster 00] {Job Quest}
- Cutscenes
-  - TBD
+ ## (164) Busyworking Battle Master! [Masked Battle Master] {Job Quest}
 
  Dialog
   - eventTextIeG1RackColoServer.win32 (Luckland Island - Colosseum B1F)
@@ -1473,7 +1471,7 @@
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_TQ_001_1
   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_TQ_001_1_10
 
- ## (170) The Paladins' Principles [A True Paladin Is... 00] {Job Quest}
+ ## (170) The Paladins' Principles [A True Paladin Is...] {Job Quest}
  Cutscenes
   - eventTextCsTq10021Client.win32
 
@@ -1487,6 +1485,17 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_TQ_002_1
   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_TQ_002_1_10
+
+ ## (200) Dancer's Desideration [Legendary Dancer's Revival] {Job Quest}
+ Cutscenes
+  - eventTextCsTq30091Client.win32
+
+ Dialog
+  - eventTextIeO1LionGateServer.win32 (Lionsgate)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_TQ_009_1
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_TQ_009_1_10
 
  ## (212) Goddess Will & Liberation [Level Cap Increase] {Super Useful}
  Cutscenes
