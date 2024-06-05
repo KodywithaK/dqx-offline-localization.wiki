@@ -48,6 +48,6 @@
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/21b2497aacee750f4f5530ffea59e4cd5196623c.jpg" width="128">|ACH_045|世界の偽りを暴く者|魔勇者アンルシアを倒した|False World Unveiler|Defeated Evil Hero Anlucia!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/836694ed2afacb68fddf6b5fbe958cd238cb297a.jpg" width="128">|ACH_046|格闘場の解放者|パピヨンブレスを入手した|Arena's Liberator|Obtained the Papillon Bracelet (Green Butterfly)!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/6a73ab7ab6d2dfcbb9cbfeb97c2c3d5961ec8411.jpg" width="128">|ACH_047|セレドの名誉子供|こはくの宝珠を入手した|Honorary Child of Celed|Obtained the Amber Jewel (Amber Butterfly)!|
-|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/7d5fef2279c8444d0dca7593bf672bd90e5e9946.jpg" width="128">|ACH_048|永遠の二番手||Eternal Runner-Up|Obtained the Butterfly Hairpin (Silver Butterfly)!|
+|<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/7d5fef2279c8444d0dca7593bf672bd90e5e9946.jpg" width="128">|ACH_048|永遠の二番手|蝶のかみかざりを入手した|Eternal Runner-Up|Obtained the Butterfly Hairpin (Silver Butterfly)!|
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/45ab685fc7092b707de841734818ead9ffa53797.jpg" width="128">|ACH_049|追憶の覇者||Reminiscence Record-Holder||
 |<img src="https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1358750/185b1c6310bad128659bf3723a127a76608123b8.jpg" width="128">|ACH_050|追憶の入門者||Reminiscence Recruit||
