@@ -163,13 +163,13 @@
 |161|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |162|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |163|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|164|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|164|<sub>パシれ！　バトルマスター</sub>|<sub>Busyworking Battle Master!</sub>|<sub>Jakov</sub>|<sub>Luckland Island<br>Colosseum (B1F)</sub>|<sub>Reached lvl30+ as<br>Warrior & Martial Artist</sub>|<sub>You can now change to the Battle Master job.<br>(1) Skill Panel - Bronze</sub>|<details><sub>1) Give Jakov an Antidote Herb & Wakerobin.<br>2) In Verinard North, Wena Islands, defeat a Weaken Beakon with a barehanded ''attack'', while equipped with the Bangle of Trials--but not a weapon or shield.<br>3) Report to Jakov.</sub></details>|
 |165|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |166|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |167|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |168|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |169|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|170|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|170|<sub>パラディンの心得</sub>|<sub>The Paladins' Principles</sub>|<sub>Commander Strong</sub>|<sub>Gartlant Castle (1F), Ogreed<br>Gartlant Holy Knights Office</sub>|<sub>Reached lvl30+ as<br>Warrior & Priest</sub>|<sub>You can now change to the Paladin job.<br>(1) Skill Panel - Bronze</sub>|<details><sub>1) In Gartlant Territory during battle, use the Whipping Boy skill to defend a companion and then win.<br>2) In Zama Pass, use the 'Pray' emote in front of the Loves Statues.<br>3) Report to Commander Strong.</sub></details>|
 |171|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |172|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |173|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
@@ -187,7 +187,7 @@
 |185|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |186|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |187|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|188|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|188|<sub>賢者への登竜門</sub>|<sub>The Gateway To Success For Sages</sub>|<sub>Tiza</sub>|<sub>Dolworm Crystal Palace (3F), Dwachakka<br>Guardroom</sub>|<sub>Reach lvl30+ as<br>Mage & Gadabout</sub>|<sub>You can now change to the Sage job.<br>(1) Skill Panel - Bronze</sub>|<details><sub>1) At the Royal Research Institute at Dolworm Crystal Palace (2F), speak with Anya.<br>2) In Juleria Underground Mine, Wena Islands, defeat 3 Fightgeists.<br>3) Report to Anya.<br>4) Report to Tize.</sub></details>|
 |189|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |190|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |191|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
