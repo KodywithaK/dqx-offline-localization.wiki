@@ -188,11 +188,11 @@
 |186|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |187|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |188|<sub>賢者への登竜門</sub>|<sub>The Gateway To Success For Sages</sub>|<sub>Tiza</sub>|<sub>Dolworm Crystal Palace (3F), Dwachakka<br>Guardroom</sub>|<sub>Reach lvl30+ as<br>Mage & Gadabout</sub>|<sub>You can now change to the Sage job.<br>(1) Skill Panel - Bronze</sub>|<details><sub>1) At the Royal Research Institute at Dolworm Crystal Palace (2F), speak with Anya.<br>2) In Juleria Underground Mine, Wena Islands, defeat 3 Fightgeists.<br>3) Report to Anya.<br>4) Report to Tize.</sub></details>|
-|189|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|190|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|191|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|192|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|193|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|189|<sub>ドルマ★レッスン</sub>|<sub>Zam ★ Lessons</sub>|<sub>Anya</sub>|<sub>Dolworm Crystal Palace (2F)<br>Laboratory</sub>|<sub>Cleared 188<br>Reached lvl10+ as a Sage</sub>|<sub>Sage's Robe Bottom</sub>|<details><sub>1) At Chaldea Mountain Road, finish off 3 Pickeerers with a Zam.<br>2) Report to Anya.<br>3) In Dolworm Kingdom's tavern, pick up the Magic Pelt from the merchant.<br>4) Give Anya the Magic Pelt.</sub></details>|
+|190|<sub>友の行方</sub>|<sub>A Friend's Future</sub>|<sub>Anya</sub>|<sub>Dolworm Crystal Palace (2F)<br>Laboratory</sub>|<sub>Cleared 189<br>Reached lvl15+ as a Sage</sub>|<sub>Sage's Hat</sub>|<details><sub>1) In the Withered Well northeast of Gartlant Territory, defeat the Phantom Fencer.<br>2) Report to Anya.</sub></details>|
+|191|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 190<br>Reached lvl20+ as a Sage</sub>|<sub>Sage's Robes Top</sub>|<sub></sub>|
+|192|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 191<br>Reached lvl25+ as a Sage</sub>|<sub></sub>|<sub></sub>|
+|193|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 192<br>Reached lvl30+ as a Sage</sub>|<sub></sub>|<sub></sub>|
 |194|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |195|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |196|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
