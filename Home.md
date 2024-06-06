@@ -973,8 +973,9 @@
 
  The Story So Far
   - `(0/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-  - STT_PT_Talk:PT_TALK_TXT_
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_
+  - STT_PT_Talk:
+  - STT_QuestListName:
+  - STT_Quest_ItemGet:
 
  ## (001) Love & Trust Depository {Super Useful}
  Dialog
@@ -1485,6 +1486,52 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_TQ_002_1
   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_TQ_002_1_10
+
+ ## (188) The Gateway To Success For Sages [Sage & Fool] {Job Quest}
+ Cutscenes
+  - eventTextCsTq10051Client.win32
+
+ Dialog
+  - eventTextIeD3DoruCastServer.win32 (Dolworm Crystal Palace 3F - Guardroom)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_TQ_005_1
+  - STT_Quest_ItemGet:
+    - SYSTEXT_GetItemText_Mid_TQ_005_1_20 (Defeated some Fightgeists)
+    - SYSTEXT_GetItemText_Comp_TQ_005_1_20 (Defeated all Fightgeists)
+
+ ## (189) Zam ★ Lessons [Sage & Fool] {Job Quest}
+ Cutscenes
+  - eventTextCsJq10111Client.win32
+
+ Dialog
+  - eventTextIeD3DoruCastServer.win32 (Dolworm Crystal Palace 2F - Laboratory)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_011_1
+  - STT_Quest_ItemGet:
+    - SYSTEXT_GetItemText_Mid_JQ_011_1_10 (Defeated some Pickeerers)
+    - SYSTEXT_GetItemText_Comp_JQ_011_1_10 (Defeated all Pickeerers)
+
+ ## (190) A Friend's Future [Sage & Fool] {Job Quest}
+ Cutscenes
+  - eventTextCsJq10112Client.win32
+
+ Dialog
+  - eventTextIeD3DoruCastServer.win32 (Dolworm Crystal Palace 2F - Laboratory)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_011_2
+
+ ## (191) A Friend's Future [Sage & Fool] {Job Quest}
+ Cutscenes
+  - eventTextCsJq10113Client.win32
+
+ Dialog
+  - eventTextIeD3DoruCastServer.win32 (Dolworm Crystal Palace 2F - Laboratory)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_011_3
 
  ## (200) Dancer's Desideration [Legendary Dancer's Revival] {Job Quest}
  Cutscenes
