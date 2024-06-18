@@ -580,35 +580,18 @@
 
  Dialog
   - eventTextIeR2SanmGatefServer.win32 (F. Three Way Gate)
+  - eventTextIeR2GranTownfServer.win32 (Gran Zedora Castle Town)
 
 <details><summary>The Story So Far</summary>
 
   - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
     - STT_PT_Talk:PT_TALK_TXT_21_20_x_x (Entered Three Way Gate)
-  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_21_30_x_x (Collect the 3 Butterflies)
-  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(11/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(12/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(13/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(14/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(15/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(16/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(17/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(18/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(19/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(2/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
+  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS1_005
+    - STT_PT_Talk:PT_TALK_TXT_21_30_x_x (Collected the 3 Butterflies)
+    - STT_PT_Talk:PT_TALK_TXT_21_35_x_x (Speak with the gatekeepers)
+  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS1_006
+    - STT_PT_Talk:PT_TALK_TXT_25_10_x_x
+    - STT_PT_Talk:PT_TALK_TXT_25_11_3_x (Upon entering Gran Zedora Castle Town)
 
 </details>
 
@@ -758,9 +741,9 @@
   - STT_PT_InOut:STT_PT_INOUT_GUEST_MISHUA
   - `(01/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_001
     - STT_PT_Talk:PT_TALK_TXT_25_10_x_x
+    - STT_PT_Talk:PT_TALK_TXT_25_11_3_x (Upon entering Gran Zedora Castle Town)
   - `(02/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_002
     - STT_PT_Talk:PT_TALK_TXT_25_15_x_x
-      - STT_PT_Talk:PT_TALK_TXT_25_11_3_x (Fuura)
   - `(03/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_004
     - STT_PT_Talk:PT_TALK_TXT_25_20_x_x
   - `(04/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_005
