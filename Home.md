@@ -727,7 +727,7 @@
   - eventTextIeR2GranCastfServer.win32 (F. Gran Zedora Kingdom - Castle)
   - eventTextIeR2GramBrgr1Server.win32
   - eventTextIeR2ZedrDungfServer.win32
-  - eventTextIeR2GranTowfServer.win32
+  - eventTextIeR2GranTowfServer.win32  (F. Gran Zedora Kingdom - Castle - Western Tower 3F)
   - eventTextIeR2GranTowlfServer.win32
   - eventTextIeR2GramTowr1Server.win32 (World of Mishua's memories)
   - eventTextIeR2GramCstr1Server.win32 (World of Mishua's memories)
