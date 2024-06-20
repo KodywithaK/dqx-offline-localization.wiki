@@ -726,9 +726,9 @@
   - eventTextIeR2GranBrigfServer.win32 (F. Gran Zedora Kingdom - Bridge)
   - eventTextIeR2GranCastfServer.win32 (F. Gran Zedora Kingdom - Castle)
   - eventTextIeR2GramBrgr1Server.win32
-  - eventTextIeR2ZedrDungfServer.win32
   - eventTextIeR2GranTowfServer.win32  (F. Gran Zedora Kingdom - Castle - Western Tower 3F)
-  - eventTextIeR2GranTowlfServer.win32
+  - eventTextIeR2ZedrDungfServer.win32 (F. Zedra Cave)
+  - eventTextIeR2GranTowlfServer.win32 (F. Gran Zedora Kingdom - Castle - Secret Underground B1F)
   - eventTextIeR2GramTowr1Server.win32 (World of Mishua's memories)
   - eventTextIeR2GramCstr1Server.win32 (World of Mishua's memories)
   - eventTextIeR6EtenTownfServer.win32 (F. Ethene - Teleportal Destination)
