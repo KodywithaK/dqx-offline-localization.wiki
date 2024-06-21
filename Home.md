@@ -716,7 +716,7 @@
 
  ## (01-29) Story of F. Gran Zedora [3 Butterflies - Anlucia's Memories] {Main Story}
  Cutscenes
-  - eventTextCsN52Client.win32
+  - eventTextCsN52Client.win32 (Gran Zedora Castle Town)
   - eventTextCsC22Client.win32 (Gate of Trials)
   - eventTextCsN62Client.win32 (World of Mishua's Memories)
   - eventTextCsN72Client.win32 (Anlucia Restored)
@@ -725,12 +725,12 @@
   - eventTextIeR2GranTownfServer.win32 (F. Gran Zedora Kingdom)
   - eventTextIeR2GranBrigfServer.win32 (F. Gran Zedora Kingdom - Bridge)
   - eventTextIeR2GranCastfServer.win32 (F. Gran Zedora Kingdom - Castle)
-  - eventTextIeR2GramBrgr1Server.win32
   - eventTextIeR2GranTowfServer.win32  (F. Gran Zedora Kingdom - Castle - Western Tower 3F)
   - eventTextIeR2ZedrDungfServer.win32 (F. Zedra Cave)
   - eventTextIeR2GranTowlfServer.win32 (F. Gran Zedora Kingdom - Castle - Secret Underground B1F)
-  - eventTextIeR2GramTowr1Server.win32 (World of Mishua's memories)
-  - eventTextIeR2GramCstr1Server.win32 (World of Mishua's memories)
+  - eventTextIeR2GramTowr1Server.win32 (World of Mishua's memories - Mishua's Bedroom)
+  - eventTextIeR2GramCstr1Server.win32 (World of Mishua's memories - Gran Zedora Castle - Interior)
+  - eventTextIeR2GramBrgr1Server.win32 (World of Mishua's memories - Gran Zedora Castle - Exterior) 
   - eventTextIeR6EtenTownfServer.win32 (F. Ethene - Teleportal Destination)
   - eventTextIeR6HaguFldfServer.win32
   - eventTextIeR6HaguFldrServer.win32
