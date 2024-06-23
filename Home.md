@@ -731,9 +731,9 @@
   - eventTextIeR2GramTowr1Server.win32 (World of Mishua's memories - Mishua's Bedroom)
   - eventTextIeR2GramCstr1Server.win32 (World of Mishua's memories - Gran Zedora Castle - Interior)
   - eventTextIeR2GramBrgr1Server.win32 (World of Mishua's memories - Gran Zedora Castle - Exterior) 
-  - eventTextIeR6EtenTownfServer.win32 (F. Ethene - Teleportal Destination)
-  - eventTextIeR6HaguFldfServer.win32
-  - eventTextIeR6HaguFldrServer.win32
+  - eventTextIeR6EtenTownfServer.win32 (F. Ethene Village - Teleportal Destination)
+  - eventTextIeR6HaguFldfServer.win32 (F. Nurturing Land)
+  - eventTextIeR6HaguFldrServer.win32 (T. Nurturing Land)
   - eventTextIeR6JadoDungfServer.win32 (F. Creation Cave)
 
 <details><summary>The Story So Far</summary>
