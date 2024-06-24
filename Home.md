@@ -595,7 +595,7 @@
 
 </details>
 
- ## Story of F. Melsandy [3 Butterflies - Silver] {Main Story}
+ ## Story of F. Melsandy Village [3 Butterflies - Silver] {Main Story}
  Cutscenes
   - eventTextCsN22Client.win32
 
@@ -835,9 +835,28 @@
 
 </details>
 
- ## Story of T. Celed (231-235; Life & Death Overlap)
+ ## (01-) Story of T. Melsandy Village [Pendulum of Fate] {Main Story}
  Cutscenes
-  - eventTextCsS32Client.win32
+  - TBD
+
+ Dialog
+  - TBD
+
+<details><summary>The Story So Far</summary>
+
+    - STT_PT_Talk:PT_TALK_TXT_27_20
+      - STT_PT_Talk:PT_TALK_TXT_27_20_melsr
+      - STT_PT_Talk:PT_TALK_TXT_27_20_serer
+
+  - `(03/)` SYSTXT_CAREER_STORY_SIN1_
+    - STT_PT_Talk:PT_TALK_TXT_
+
+</details>
+
+
+ ## (231-235) Story of T. Celed [When Life & Death Overlap] {Main Story}
+ Cutscenes
+  - eventTextCsS32Client.win32 (Introduction to T. Celed)
   - eventTextCsMq20021Client.win32
   - eventTextCsMq2002hClient.win32
   - eventTextCsMq20022Client.win32
@@ -1653,15 +1672,74 @@ SYSTEXT_GetItemText_Mid_FQ_104_1_10
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_5
 
-## (231) Words Buried In The Rubble [Life & Death Overlap] {Main Story}
+## (231) Words Buried In The Rubble [When Life & Death Overlap] {Main Story}
  Cutscenes
   - eventTextCsS32Client.win32
+  - eventTextCsMq20021Client.win32 (T. Celed - Mayor's House)
 
  Dialog
   - eventTextIeR4CeleTownrServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_1
+  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_MQ_002_1_10
+  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_KIRAKIRASITAHON (Item description)
+  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_KIRAKIRASITAHON (Item usage)
+
+## (232) Letter To Heaven [When Life & Death Overlap] {Main Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeR4CeleTownrServer.win32
+
+<details><summary>The Story So Far</summary>
+
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_0 0
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_2
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_005
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_010
+    - STT_PT_Talk:PT_TALK_TXT_27_20_397_10_*_* (Accepted Quest)
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_020
+    - STT_PT_Talk:PT_TALK_TXT_27_20_397_20_*_* (Obtained Key Item)
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_030
+    - STT_PT_Talk:PT_TALK_TXT_27_20_397_30_*_* 
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_040
+    - STT_PT_Talk:PT_TALK_TXT_27_20_397_40_*_*
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_200
+    - STT_PT_Talk:PT_TALK_TXT_27_20_397_200_*_*
+
+</details>
+
+## (233) Glimpse Of The Scenery [When Life & Death Overlap] {Main Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeR4CeleTownrServer.win32
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_3
+
+## (234) Seeking Peace [When Life & Death Overlap] {Main Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeR4CeleTownrServer.win32
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_4
+
+## (235) Sole Connection [When Life & Death Overlap] {Main Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - eventTextIeR4CeleTownrServer.win32
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_5
 
 ## (236) Mysterious Black Lump [Dawn of Arahaghiro] {Main Story}
  Cutscenes
