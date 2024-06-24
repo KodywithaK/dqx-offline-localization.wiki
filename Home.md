@@ -799,8 +799,9 @@
   - eventTextCsS12Client.win32 (T. Gran Zedora Castle)
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32 (T. Gran Zedora Castle)
-  - eventTextIeR2GranTownrServer.win32 (T. Gran Zedora Castletown)
+  - eventTextIeR2GranCastrServer.win32 (T. Gran Zedora - Castle)
+  - eventTextIeR2GranBrigrServer.win32 (T. Gran Zedora - Bridge)
+  - eventTextIeR2GranTownrServer.win32 (T. Gran Zedora - Castle Town)
 
 <details><summary>The Story So Far</summary>
 
@@ -959,6 +960,10 @@
   - STT_PT_Talk:
   - STT_QuestListName:
   - STT_Quest_ItemGet:
+    - (Collected some items)
+    - (Collected all items)
+  - STT_DaijinamonoItem: (Item description)
+  - STT_UIDouguSys: (Item usage)
 
  ## (001) Love & Trust Depository {Super Useful}
  Dialog
@@ -1561,6 +1566,25 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_101
   - STT_DaijinamonoItem:NAME_ID_ITEM_DAIJINAMONO_HINAIRIBOUSI
+
+
+ ## (219) Eat My Cuisine {Sub Story}
+
+ Dialog
+  - eventTextIeR2GranCastfServer.win32 (F. Gran Zedora Castle - Kitchen)
+  - eventTextIeR2RovsFldfServer.win32 (F. Rovos Highlands - Salt Crystal Cave)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_104_1
+  - STT_Quest_ItemGet:
+    - SYSTEXT_GetItemText_Mid_FQ_104_1_10 (Collected some Sorcery Souls)
+    - SYSTEXT_GetItemText_Comp_FQ_104_1_10 (Collected all Sorcery Souls)
+  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON (Item description)
+  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_MARYOKUNORENKON (Item usage)
+  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_SORUTOKWOTU (Item description)
+  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_SORUTOKWOTU (Item usage)
+
+SYSTEXT_GetItemText_Mid_FQ_104_1_10
 
 ## (222) Woven Wish {Sub Story}
  Dialog
