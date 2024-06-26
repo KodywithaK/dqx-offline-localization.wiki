@@ -976,13 +976,15 @@
 
  The Story So Far
   - `(0/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-  - STT_PT_Talk:
+    - STT_PT_Talk:
   - STT_QuestListName:
+    - STT_QuestListDetail:
+      - STT_DaijinamonoItem: (Item description)
+      - STT_UIDouguSys: (Item usage)
+      - STT_PT_Talk:
   - STT_Quest_ItemGet:
     - (Collected some items)
     - (Collected all items)
-  - STT_DaijinamonoItem: (Item description)
-  - STT_UIDouguSys: (Item usage)
 
  ## (001) Love & Trust Depository {Super Useful}
  Dialog
@@ -1586,6 +1588,23 @@
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_101
   - STT_DaijinamonoItem:NAME_ID_ITEM_DAIJINAMONO_HINAIRIBOUSI
 
+## (217) I Wanna Go To The Flower Field! {Sub Story}
+
+ Dialog
+  - eventTextIeR4CeleCrchfServer.win32 (F. Celed - High Church)
+  - eventTextIeR4CeleFldfServer.win32 (F. Celedot Mountain Pass)
+
+ The Story So Far
+
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_102_1
+    - STT_QuestListDetail:
+      - SYSTEXT_QUESTLIST_NAME_FQ_102_1_000
+      - SYSTEXT_QUESTLIST_NAME_FQ_102_1_005
+      - SYSTEXT_QUESTLIST_NAME_FQ_102_1_010
+      - SYSTEXT_QUESTLIST_NAME_FQ_102_1_020
+        - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_UWASANOMAMONONOSYASIN (Item description)
+        - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_UWASANOMAMONONOSYASIN (Item usage)
+      - SYSTEXT_QUESTLIST_NAME_FQ_102_1_200
 
  ## (219) Eat My Cuisine {Sub Story}
 
@@ -1603,7 +1622,31 @@
   - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_SORUTOKWOTU (Item description)
   - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_SORUTOKWOTU (Item usage)
 
-SYSTEXT_GetItemText_Mid_FQ_104_1_10
+## (220) A Friend's Request {Sub Story}
+
+ Dialog
+  - eventTextIeR4CeleCrchfServer.win32 (F. Celed - High Church (2F))
+  - eventTextIeE3KamiKitaServer.win32 (Royal City Kamiharmui North - Woodworking Guild (3F))
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_106_1
+    - STT_QuestListDetail:
+      - SYSTEXT_QUESTLIST_NAME_FQ_106_1_000
+      - SYSTEXT_QUESTLIST_NAME_FQ_106_1_005
+      - SYSTEXT_QUESTLIST_NAME_FQ_106_1_010
+      - SYSTEXT_QUESTLIST_NAME_FQ_106_1_020
+        - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_FQ_106_1_10 (Collected Friend Fern)
+        - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_TOMOGARANONAE (Item description)
+        - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_TOMOGARANONAE (Item usage)
+        - STT_CommonItem:*_ID_ITEM_MATERIAL_UMANOFUN (Item description)
+        - STT_UIDouguSys:ID_TEXT_DOUGUBUKURO_USEABLE_USI_UMANOHUN_1 (Item usage)
+        - STT_UIDouguSys:ID_TEXT_DOUGUBUKURO_USEABLE_USI_UMANOHUN_2 (Item usage, cont'd)
+      - SYSTEXT_QUESTLIST_NAME_FQ_106_1_030
+      - SYSTEXT_QUESTLIST_NAME_FQ_106_1_040
+      - SYSTEXT_QUESTLIST_NAME_FQ_106_1_050
+        - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_KODOMOMUKENOMOKKOKYOHON (Item description)
+        - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_KODOMOMUKENOMOKKOKYOHON (Item usage)
+      - SYSTEXT_QUESTLIST_NAME_FQ_106_1_200
 
 ## (222) Woven Wish {Sub Story}
  Dialog
@@ -1688,58 +1731,64 @@ SYSTEXT_GetItemText_Mid_FQ_104_1_10
 
 ## (232) Letter To Heaven [When Life & Death Overlap] {Main Story}
  Cutscenes
-  - TBD
+  - eventTextCsMq2002hClient.win32 (Accepted quest, went downstairs)
+  - eventTextCsMq20022Client.win32
 
  Dialog
   - eventTextIeR4CeleTownrServer.win32
 
 <details><summary>The Story So Far</summary>
 
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_0 0
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_2
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_005
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_010
-    - STT_PT_Talk:PT_TALK_TXT_27_20_397_10_*_* (Accepted Quest)
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_020
-    - STT_PT_Talk:PT_TALK_TXT_27_20_397_20_*_* (Obtained Key Item)
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_030
-    - STT_PT_Talk:PT_TALK_TXT_27_20_397_30_*_* 
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_040
-    - STT_PT_Talk:PT_TALK_TXT_27_20_397_40_*_*
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_1_200
-    - STT_PT_Talk:PT_TALK_TXT_27_20_397_200_*_*
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_2_000
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_2_005
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_2_010
+    - STT_PT_Talk:PT_TALK_TXT_27_20_398_10_*_*
+  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_RUKORIANOTEGAMI (Item description)
+  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_RUKORIANOTEGAMI (Item usage)
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_2_015
+    - STT_PT_Talk:
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_2_020
+    - STT_PT_Talk:
+  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_2_200
+    - STT_PT_Talk:
 
 </details>
 
 ## (233) Glimpse Of The Scenery [When Life & Death Overlap] {Main Story}
  Cutscenes
-  - TBD
+  - eventTextCsMq20023Client.win32
 
  Dialog
   - eventTextIeR4CeleTownrServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_3
+  - STT_QuestListDetail:
+    - STT_PT_Talk:
 
 ## (234) Seeking Peace [When Life & Death Overlap] {Main Story}
  Cutscenes
-  - TBD
+  - eventTextCsMq20024Client.win32
 
  Dialog
   - eventTextIeR4CeleTownrServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_4
+  - STT_QuestListDetail:
+    - STT_PT_Talk:
 
 ## (235) Sole Connection [When Life & Death Overlap] {Main Story}
  Cutscenes
-  - TBD
+  - eventTextCsMq20025Client.win32
 
  Dialog
   - eventTextIeR4CeleTownrServer.win32
 
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_5
+  - STT_QuestListDetail:
+    - STT_PT_Talk:
 
 ## (236) Mysterious Black Lump [Dawn of Arahaghiro] {Main Story}
  Cutscenes
