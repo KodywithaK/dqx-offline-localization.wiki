@@ -4,40 +4,40 @@
 
 ## Prologues
 
- ## Story of Ethene Village [Prologue] {Main Story}
- Cutscenes
+### Story of Ethene Village [Prologue] {Main Story}
+  Cutscenes
   - eventTextCsA11Client.win32
 
- Dialog
-  - eventTextIeR1EtenTownServer.win32
-  - eventTextIeR1KiyoDungServer.win32
-  - eventTextIeRpHikaRaceServer.win32
+  Dialog
+  - eventTextIeRpEtenTownServer.win32 (Ethene Village)
+  - eventTextIeRpHaguFldServer.win32 (Nameless Field)
+  - eventTextIeRpKiyoDungServer.win32 (Dungeon)
+  - eventTextIeRpHikaRaceServer.win32 (Realm of Resurrection)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_001
-    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_001
-  - `(02/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_002
-    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_002
-  - `(03/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_003
-    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_003
-  - `(04/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_004
-    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_004
-  - `(05/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_005
-    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_005
-  - `(06/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_007
-    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_007
-  - `(07/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_008
-    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_008
-  - `(08/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_012
-    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_012
-  - `(09/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_013
-    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_013
-  - `(10/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ATH1_014
-    - STT_LoadingArasujiVer1:SYSTXT_LOADING_ARASUJI_ATH1_014
+  - STT_QuestListName:
+    - STT_QuestListDetail:
+      - STT_DaijinamonoItem: (Item description)
+      - STT_UIDouguSys: (Item usage)
+      - STT_PT_Talk:
+    - STT_Quest_ItemGet:
+      - (Collected some items)
+      - (Collected all items)
+
+-  STT_CareerStoryVer1:`SYSTXT_(CAREER_STORY|LOADING_ARASUJI)_ATH1_*`
+    - `001` (01/10)
+    - `002` (02/10)
+    - `003` (03/10)
+    - `004` (04/10)
+    - `005` (05/10)
+    - `007` (06/10)
+    - `008` (07/10)
+    - `012` (08/10)
+    - `013` (09/10)
+    - `014` (10/10)
 
 </details>
-
 
 ## Story of Rangao Village [Prologue - Ogre] {Main Story}
  Cutscenes
