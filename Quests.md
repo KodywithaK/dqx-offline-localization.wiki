@@ -59,7 +59,7 @@
 |057|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 56</sub>|<sub></sub>|<sub></sub>|
 |058|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 57</sub>|<sub></sub>|<sub></sub>|
 |059|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 58</sub>|<sub></sub>|<sub></sub>|
-|060|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Obtained the Blue Key Emblem</sub>|<sub></sub>|<sub></sub>|
+|060|<sub>ネコババはダメなのニャ</sub>|<sub>Cat-Burglary Is No Good Meow</sub>|<sub>Schale</sub>|<sub>Julet</sub>|<sub>Obtained the Blue Key Emblem</sub>|<sub>(4) Blue Eyes</sub>|<details><sub>1) Speak with Schale.<br>2) In King Ladis Island's Beach Hut, speak with Myarji.<br>3) Report back to Schale.</sub></details>|
 |061|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 60</sub>|<sub></sub>|<sub></sub>|
 |062|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 61</sub>|<sub></sub>|<sub></sub>|
 |063|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 62</sub>|<sub></sub>|<sub></sub>|
