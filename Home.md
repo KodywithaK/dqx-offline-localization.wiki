@@ -1225,6 +1225,17 @@
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_5
   - STT_Syougou:NAME_SYOUGOU_QUEST_STORY_11
 
+ ## (060) Cat Burglary Is No Good Meow [I Want To Forgive Meow] {Sub Story}
+ Cutscenes
+  - eventTextCsAq10051Client.win32
+
+ Dialog
+  - eventTextIeW2JureTownServer.win32 (Julet)
+  - eventTextIeW2MuzeFldsServer.win32 (Muse Coast - Peddler Eban's wagon)
+
+ The Story So Far
+  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_005_1
+
  ## (076) Father & Son [Rumored Item Bag Workshop] {Super Useful}
 
  Dialog
