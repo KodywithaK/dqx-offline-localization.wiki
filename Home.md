@@ -1,4 +1,4 @@
-<details><summary>Main Story</summary>
+<details><summary><h1>Main Story</h1></summary>
 
 # Version 1
 
@@ -36,6 +36,38 @@
     - `012` (08/10)
     - `013` (09/10)
     - `014` (10/10)
+
+</details>
+
+### Story of Tsusukul Village [Prologue - Elf] {Main Story}
+  Cutscenes
+  - eventTextCsAq10011Client.win32
+
+  Dialog
+  - eventTextIeE1TuskTownServer.win32 (Tsusukul Village)
+
+<details><summary>The Story So Far</summary>
+
+-  STT_CareerStoryVer1:`SYSTXT_(CAREER_STORY|LOADING_ARASUJI)_ELF1_*`
+    - `001` (01/10)
+    - `002` (02/10)
+    - `003` (03/10)
+    - `004` (04/10)
+    - `005` (05/10)
+    - `007` (06/10)
+    - `008` (07/10)
+    - `012` (08/10)
+    - `013` (09/10)
+    - `014` (10/10)
+
+  - STT_QuestListName:
+    - STT_QuestListDetail:
+      - STT_DaijinamonoItem: (Item description)
+      - STT_UIDouguSys: (Item usage)
+      - STT_PT_Talk:
+    - STT_Quest_ItemGet:
+      - (Collected some items)
+      - (Collected all items)
 
 </details>
 
@@ -965,9 +997,9 @@
 
 </details>
 
-<details><summary>Quests</summary>
+<details><summary><h1>Quests</h1></summary>
 
- ## (XXX) Template
+## (XXX) Template
  Cutscenes
   - TBD
 
@@ -982,9 +1014,9 @@
       - STT_DaijinamonoItem: (Item description)
       - STT_UIDouguSys: (Item usage)
       - STT_PT_Talk:
-  - STT_Quest_ItemGet:
-    - (Collected some items)
-    - (Collected all items)
+      - STT_Quest_ItemGet:
+        - (Collected some items)
+        - (Collected all items)
 
  ## (001) Love & Trust Depository {Super Useful}
  Dialog
@@ -1011,6 +1043,20 @@
  The Story So Far
   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_005_1
   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_005_1_10
+
+## (004) Put Your Feelings Into Flowers {Sub Story}
+ Dialog
+  - eventTextIeE2AzurTownServer.win32 (Windy City Azlan)
+
+ The Story So Far
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_008_1
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_FQ_008_1_*
+      - 000,005,
+      - 010
+        - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_008_1_10
+        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_KAZAOTONOYURI (Item description)
+        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_KAZAOTONOYURI (Item usage)
+      - 020,030,040,200
 
  ## (005) Herbal Warrior & Rich Soil {Sub Story}
  Dialog
