@@ -1375,15 +1375,21 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_004_5
 
- ## (089) Snowy Mountain Search [Champion of Rangao Village] {Sub Story}
+## (089) Snowy Mountain Search [Champion of Rangao Village] {Sub Story}
  Cutscenes
   - `eventTextCsAq10101Client.win32`
 
  Dialog
-  - `eventTextIeO1RangTownServer.win32`
+  - `eventTextIeO1RangTownServer.win32` (Rangao Village)
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_010_1
+    - SYSTEXT_QUESTLIST_NAME_AQ_010_1_*
+      - 000, 005,
+      - 010,
+        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_NUKUSOU (Item description)
+        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_NUKUSOU (Item usage)
+      - 020, 200
 
  ## (090) Village Sanctum [Champion of Rangao Village] {Sub Story}
  Cutscenes
