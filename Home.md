@@ -1282,6 +1282,23 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_005_1
 
+## (065) Find Nibel's Ring! [Dolls' Ragnarok] {Sub Story}
+ Cutscenes
+  - eventTextCsAq10021Client.win32
+
+ Dialog
+  - eventTextIeE2AzurTownServer.win32 (Windy City Azlan)
+
+ The Story So Far
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_002_1
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_AQ_002_1_*
+      - 000, 005, 010
+      - 020
+        - `STT_EventMonsterName`:AQ_ELF2_1
+        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_SENSISIGURUDO (Item description)
+        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_SENSISIGURUDO (Item usage)
+      - 030, 200
+
  ## (076) Father & Son [Rumored Item Bag Workshop] {Super Useful}
 
  Dialog
