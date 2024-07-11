@@ -138,11 +138,11 @@
 |136|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |137|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |138|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|139|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|140|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|141|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|142|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|143|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|139|<sub>香術師の依頼</sub>|<sub>An Incense Maker's Request</sub>|<sub>Karan</sub>|<sub>Windy City Azlan<br>Church</sub>|<sub>Reached Lvl10+ as Priest</sub>|<sub>(1) Softwort<br>Priest Boots</sub>|<details><sub>1) Speak with Father Bart, then accept Karan's request.<br>2) North of Suizen Marsh, near Sui Tower, examine the Lamplight Tree.<br>3) Return to Windy City Azlan's Church.</sub></details>|
+|140|<sub>エルドナ神の洗礼</sub>|<sub>God Eldona's Baptism</sub>|<sub>Kokuyou</sub>|<sub>Windy City Azlan<br>Church</sub>|<sub>Reached Lvl15+ as Priest<br>Cleared 139</sub>|<sub>Priest's Calotte</sub>|<sub>1) .<br>2) .<br>3) .</sub>|
+|141|<sub>死神の呼び声</sub>|<sub>Call Of The Reaper</sub>|<sub>Father Bart</sub>|<sub>Windy City Azlan<br>Church</sub>|<sub>Reached Lvl20+ as Priest<br>Cleared 140</sub>|<sub>Priest's Robe</sub>|<sub>1) .<br>2) .<br>3) .</sub>|
+|142|<sub>聖者の天秤</sub>|<sub>Saint's Scales</sub>|<sub>Father Bart</sub>|<sub>Windy City Azlan<br>Church</sub>|<sub>Reached Lvl25+ as Priest<br>Cleared 141</sub>|<sub>Learn the special move: 'Saint's Song'</sub>|<sub>1) .<br>2) .<br>3) .</sub>|
+|143|<sub>僧侶の戦い</sub>|<sub>Priest's Battle</sub>|<sub>Father Bart</sub>|<sub>Windy City Azlan<br>Church</sub>|<sub>Reached Lvl30+ as Priest<br>Cleared 142</sub>|<sub>(1) Skill Up Panel - Silver<br>Priest's Outfit Book<br>Priest's Proof</sub>|<details><sub>1) At Verse Cave in Verse Mountain Forest, defeat Epidemex けがれの渦.<br>2) Return to Windy City Azlan's Church.</sub></details>|
 |144|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |145|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |146|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
