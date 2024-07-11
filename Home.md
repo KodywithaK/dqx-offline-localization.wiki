@@ -6,26 +6,26 @@
 
 ### Story of Ethene Village [Prologue] {Main Story}
   Cutscenes
-  - eventTextCsA11Client.win32
+  - `eventTextCsA11Client.win32`
 
   Dialog
-  - eventTextIeRpEtenTownServer.win32 (Ethene Village)
-  - eventTextIeRpHaguFldServer.win32 (Nameless Field)
-  - eventTextIeRpKiyoDungServer.win32 (Dungeon)
-  - eventTextIeRpHikaRaceServer.win32 (Realm of Resurrection)
+  - `eventTextIeRpEtenTownServer.win32` (Ethene Village)
+  - `eventTextIeRpHaguFldServer.win32` (Nameless Field)
+  - `eventTextIeRpKiyoDungServer.win32` (Dungeon)
+  - `eventTextIeRpHikaRaceServer.win32` (Realm of Resurrection)
 
 <details><summary>The Story So Far</summary>
 
-  - STT_QuestListName:
-    - STT_QuestListDetail:
-      - STT_DaijinamonoItem: (Item description)
-      - STT_UIDouguSys: (Item usage)
-      - STT_PT_Talk:
-    - STT_Quest_ItemGet:
+  - `STT_QuestListName`:
+    - `STT_QuestListDetail`:
+      - `STT_DaijinamonoItem`: (Item description)
+      - `STT_UIDouguSys`: (Item usage)
+      - `STT_PT_Talk`:
+    - `STT_Quest_ItemGet`:
       - (Collected some items)
       - (Collected all items)
 
--  STT_CareerStoryVer1:`SYSTXT_(CAREER_STORY|LOADING_ARASUJI)_ATH1_*`
+-  `STT_CareerStoryVer1`:`SYSTXT_(CAREER_STORY|LOADING_ARASUJI)_ATH1_*`
     - `001` (01/10)
     - `002` (02/10)
     - `003` (03/10)
@@ -41,14 +41,14 @@
 
 ### Story of Tsusukul Village [Prologue - Elf] {Main Story}
   Cutscenes
-  - eventTextCsAq10011Client.win32
+  - `eventTextCsAq10011Client.win32`
 
   Dialog
-  - eventTextIeE1TuskTownServer.win32 (Tsusukul Village)
+  - `eventTextIeE1TuskTownServer.win32` (Tsusukul Village)
 
 <details><summary>The Story So Far</summary>
 
--  STT_CareerStoryVer1:`SYSTXT_(CAREER_STORY|LOADING_ARASUJI)_ELF1_*`
+-  `STT_CareerStoryVer1`:`SYSTXT_(CAREER_STORY|LOADING_ARASUJI)_ELF1_*`
     - `001` (01/10)
     - `002` (02/10)
     - `003` (03/10)
@@ -60,12 +60,12 @@
     - `013` (09/10)
     - `014` (10/10)
 
-  - STT_QuestListName:
-    - STT_QuestListDetail:
-      - STT_DaijinamonoItem: (Item description)
-      - STT_UIDouguSys: (Item usage)
-      - STT_PT_Talk:
-    - STT_Quest_ItemGet:
+  - `STT_QuestListName`:
+    - `STT_QuestListDetail`:
+      - `STT_DaijinamonoItem`: (Item description)
+      - `STT_UIDouguSys`: (Item usage)
+      - `STT_PT_Talk`:
+    - `STT_Quest_ItemGet`:
       - (Collected some items)
       - (Collected all items)
 
@@ -73,34 +73,34 @@
 
 ## Story of Rangao Village [Prologue - Ogre] {Main Story}
  Cutscenes
-  - eventTextCsO11Client.win32
+  - `eventTextCsO11Client.win32`
 
  Dialog
-  - eventTextIeO1RangTownServer.win32
+  - `eventTextIeO1RangTownServer.win32`
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_002
-  - `(02/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_003
-  - `(03/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_006
-  - `(04/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_007
-  - `(05/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_008
-  - `(06/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_010
-  - `(07/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR1_011
+  - `(01/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR1_002
+  - `(02/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR1_003
+  - `(03/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR1_006
+  - `(04/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR1_007
+  - `(05/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR1_008
+  - `(06/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR1_010
+  - `(07/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR1_011
 
 </details>
 
 ## Story of Leen Village [Prologue - Weddie] {Main Story}
  Cutscenes
-  - eventTextCsW11Client.win32
+  - `eventTextCsW11Client.win32`
 
  Dialog
-  - eventTextIeW1LeenTownServer.win32
+  - `eventTextIeW1LeenTownServer.win32`
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED1_002
-  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED1_
+  - `(01/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED1_002
+  - `(02/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED1_
 
 </details>
 
@@ -109,238 +109,238 @@
 
 ## Story of Gatara [Key Emblem - Yellow] {Main Story}
  Cutscenes
-  - eventTextCsD21Client.win32
+  - `eventTextCsD21Client.win32`
 
  Dialog
-  - eventTextIeD2GataTownServer.win32
+  - `eventTextIeD2GataTownServer.win32`
 
 <details><summary>The Story So Far</summary>
 
-  - `(00/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_101
-    - STT_PT_Talk:PT_TALK_TXT_15_10_x_x
-  - `(01/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_101
-    - STT_PT_Talk:PT_TALK_TXT_15_20_x_x
-  - `(02/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_003
-    - STT_PT_Talk:PT_TALK_TXT_15_30_x_x
-  - `(03/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-  - `(04/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-  - `(05/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-  - `(06/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-    - STT_PT_Talk:PT_TALK_TXT_15_40_x_x
-  - `(07/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-    - STT_PT_Talk:PT_TALK_TXT_15_41_x_x
-  - `(08/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-    - STT_PT_Talk:PT_TALK_TXT_15_40_isJoined_x_x
-  - `(09/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-    - STT_PT_Talk:PT_TALK_TXT_15_50_x_x
-  - `(10/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF2_
-    - STT_PT_Talk:PT_TALK_TXT_15_100_x_x
+  - `(00/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF2_101
+    - `STT_PT_Talk`:PT_TALK_TXT_15_10_x_x
+  - `(01/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF2_101
+    - `STT_PT_Talk`:PT_TALK_TXT_15_20_x_x
+  - `(02/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF2_003
+    - `STT_PT_Talk`:PT_TALK_TXT_15_30_x_x
+  - `(03/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF2_
+  - `(04/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF2_
+  - `(05/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF2_
+  - `(06/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF2_
+    - `STT_PT_Talk`:PT_TALK_TXT_15_40_x_x
+  - `(07/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF2_
+    - `STT_PT_Talk`:PT_TALK_TXT_15_41_x_x
+  - `(08/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF2_
+    - `STT_PT_Talk`:PT_TALK_TXT_15_40_isJoined_x_x
+  - `(09/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF2_
+    - `STT_PT_Talk`:PT_TALK_TXT_15_50_x_x
+  - `(10/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF2_
+    - `STT_PT_Talk`:PT_TALK_TXT_15_100_x_x
 
 </details>
 
 ## Story of Azlan [Key Emblem - Green] {Main Story}
  Cutscenes
-  - eventTextCsE21Client.win32
+  - `eventTextCsE21Client.win32`
 
  Dialog
-  - eventTextIeE2AzurTownServer.win32 (Windy City Azlan)
-  - eventTextIeE2KazeFldServer.win32 (Windweep Cape)
-  - eventTextIeE2InamFldServer.win32 (Inamino Highway - Mountain Pass)
+  - `eventTextIeE2AzurTownServer.win32` (Windy City Azlan)
+  - `eventTextIeE2KazeFldServer.win32` (Windweep Cape)
+  - `eventTextIeE2InamFldServer.win32` (Inamino Highway - Mountain Pass)
 
 <details><summary>The Story So Far</summary>
 
-  - `(00/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_101
-    - STT_PT_Talk:PT_TALK_TXT_3_10_2_1
-  - `(01/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_101
-    - STT_PT_Talk:
-  - `(02/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_003
-    - STT_PT_Talk:
-  - `(03/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_004
-    - STT_PT_Talk:
-  - `(04/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_005
-    - STT_PT_Talk:
-  - `(05/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_007
-    - STT_PT_Talk:
-  - `(06/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_009
-    - STT_PT_Talk:
-  - `(07/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_011
-    - STT_PT_Talk:PT_TALK_TXT_3_40_x_x
-  - `(08/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_015
-    - STT_PT_Talk:PT_TALK_TXT_3_45_x_x
-  - `(09/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_016
-    - STT_PT_Talk:PT_TALK_TXT_3_50_x_x
-  - `(10/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF2_017
-    - STT_PT_Talk:PT_TALK_TXT_3_60_x_x
-    - STT_PT_Talk:PT_TALK_TXT_3_100_x_x
+  - `(00/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF2_101
+    - `STT_PT_Talk`:PT_TALK_TXT_3_10_2_1
+  - `(01/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF2_101
+    - `STT_PT_Talk`:
+  - `(02/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF2_003
+    - `STT_PT_Talk`:
+  - `(03/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF2_004
+    - `STT_PT_Talk`:
+  - `(04/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF2_005
+    - `STT_PT_Talk`:
+  - `(05/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF2_007
+    - `STT_PT_Talk`:
+  - `(06/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF2_009
+    - `STT_PT_Talk`:
+  - `(07/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF2_011
+    - `STT_PT_Talk`:PT_TALK_TXT_3_40_x_x
+  - `(08/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF2_015
+    - `STT_PT_Talk`:PT_TALK_TXT_3_45_x_x
+  - `(09/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF2_016
+    - `STT_PT_Talk`:PT_TALK_TXT_3_50_x_x
+  - `(10/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF2_017
+    - `STT_PT_Talk`:PT_TALK_TXT_3_60_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_3_100_x_x
 
 </details>
 
 ## Story of Glen [Key Emblem - Black] {Main Story}
  Cutscenes
-  - eventTextCsO21Client.win32
+  - `eventTextCsO21Client.win32`
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32 (Glen Castletown)
-  - eventTextIeO2GlenCastServer.win32 (Glen Castle)
-  - eventTextIeO2ViorGateServer.win32 (Gert Strait - Bungee Jump)
+  - `eventTextIeO2GlenTownServer.win32` (Glen Castletown)
+  - `eventTextIeO2GlenCastServer.win32` (Glen Castle)
+  - `eventTextIeO2ViorGateServer.win32` (Gert Strait - Bungee Jump)
 
 <details><summary>The Story So Far</summary>
 
-  - `(00/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_101
-    - STT_PT_Talk:PT_TALK_TXT_???
-  - `(01/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_003
-  - `(02/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_004
-  - `(03/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_005
-  - `(04/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_008
-  - `(05/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_011
-  - `(06/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_016
-  - `(07/07)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR2_017
+  - `(00/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR2_101
+    - `STT_PT_Talk`:PT_TALK_TXT_???
+  - `(01/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR2_003
+  - `(02/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR2_004
+  - `(03/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR2_005
+  - `(04/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR2_008
+  - `(05/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR2_011
+  - `(06/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR2_016
+  - `(07/07)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR2_017
 
 </details>
 
 ## Story of Orphea [Key Emblem - White] {Main Story}
  Cutscenes
-  - eventTextCsP21Client.win32
+  - `eventTextCsP21Client.win32`
 
  Dialog
-  - eventTextIeP2OlfeTownServer.win32 (Town of Orphea)
-  - eventTextIeP2OlfeCakeServer.win32 (Circus Tent - Backstage)
-  - eventTextIeP2SilvHillServer.win32 (Silver Hill)
-  - eventTextIeP2MyulBossServer.win32 (Fostail Square)
+  - `eventTextIeP2OlfeTownServer.win32` (Town of Orphea)
+  - `eventTextIeP2OlfeCakeServer.win32` (Circus Tent - Backstage)
+  - `eventTextIeP2SilvHillServer.win32` (Silver Hill)
+  - `eventTextIeP2MyulBossServer.win32` (Fostail Square)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_101
-    - STT_PT_Talk:PT_TALK_TXT_12_10_x_x
-  - `(02/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_003
-  - `(03/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_004
-    - STT_PT_Talk:PT_TALK_TXT_12_20_x_x
-  - `(04/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
-    - STT_PT_Talk:PT_TALK_TXT_12_21_x_x
-  - `(05/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
-    - STT_PT_Talk:PT_TALK_TXT_12_30_Talkedto_x_x
-  - `(06/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
-    - STT_PT_Talk:PT_TALK_TXT_12_40_x_x
-  - `(07/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
-    - STT_PT_Talk:PT_TALK_TXT_12_50_x_x
-  - `(08/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
-    - STT_PT_Talk:PT_TALK_TXT_12_57_x_x
-  - `(09/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
-    - STT_PT_Talk:PT_TALK_TXT_12_60_x_x
-  - `(10/10)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK2_
-    - STT_PT_Talk:PT_TALK_TXT_12_100_x_x
-    - STT_PT_Talk:PT_TALK_TXT_12_101_2_x_x
+  - `(01/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK2_101
+    - `STT_PT_Talk`:PT_TALK_TXT_12_10_x_x
+  - `(02/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK2_003
+  - `(03/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK2_004
+    - `STT_PT_Talk`:PT_TALK_TXT_12_20_x_x
+  - `(04/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK2_
+    - `STT_PT_Talk`:PT_TALK_TXT_12_21_x_x
+  - `(05/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK2_
+    - `STT_PT_Talk`:PT_TALK_TXT_12_30_Talkedto_x_x
+  - `(06/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK2_
+    - `STT_PT_Talk`:PT_TALK_TXT_12_40_x_x
+  - `(07/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK2_
+    - `STT_PT_Talk`:PT_TALK_TXT_12_50_x_x
+  - `(08/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK2_
+    - `STT_PT_Talk`:PT_TALK_TXT_12_57_x_x
+  - `(09/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK2_
+    - `STT_PT_Talk`:PT_TALK_TXT_12_60_x_x
+  - `(10/10)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK2_
+    - `STT_PT_Talk`:PT_TALK_TXT_12_100_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_12_101_2_x_x
 
 </details>
 
 ## Story of Julet [Key Emblem - Blue] {Main Story}
  Cutscenes
-  - eventTextCsW21Client.win32
+  - `eventTextCsW21Client.win32`
 
  Dialog
-  - eventTextIeW2JureTownServer.win32 (Julet Town)
-  - eventTextIeW2TienDungServer.win32 (Sleeping Wisdom Ruins)
-  - eventTextIeW2NekoBossServer.win32 (Big Cat Nest)
+  - `eventTextIeW2JureTownServer.win32` (Julet Town)
+  - `eventTextIeW2TienDungServer.win32` (Sleeping Wisdom Ruins)
+  - `eventTextIeW2NekoBossServer.win32` (Big Cat Nest)
 
 <details><summary>The Story So Far</summary>
 
-  - `(00/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_101
-    - STT_PT_Talk:PT_TALK_TXT_6_x_x_x
-  - `(01/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_003
-  - `(02/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_003
-  - `(03/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_004
-  - `(04/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_006
-  - `(05/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_008
-  - `(06/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_009
-  - `(07/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_010
-  - `(08/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_011
-  - `(09/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_012
-  - `(10/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_013
-  - `(11/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_014
-  - `(12/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_015
-  - `(13/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_016
-  - `(14/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_017
-  - `(15/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_020
-  - `(16/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_021
-  - `(17/17)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED2_022
-    - STT_PT_Talk:PT_TALK_TXT_6_100_x_x
-    - STT_PT_Talk:PT_TALK_TXT_6_101_x_x
+  - `(00/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_101
+    - `STT_PT_Talk`:PT_TALK_TXT_6_x_x_x
+  - `(01/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_003
+  - `(02/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_003
+  - `(03/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_004
+  - `(04/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_006
+  - `(05/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_008
+  - `(06/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_009
+  - `(07/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_010
+  - `(08/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_011
+  - `(09/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_012
+  - `(10/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_013
+  - `(11/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_014
+  - `(12/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_015
+  - `(13/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_016
+  - `(14/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_017
+  - `(15/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_020
+  - `(16/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_021
+  - `(17/17)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED2_022
+    - `STT_PT_Talk`:PT_TALK_TXT_6_100_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_6_101_x_x
 
 </details>
 
 ## Story of Hollow's Encounter [Key Emblems/Sacred Ship] {Main Story}
  Cutscenes
-  - eventTextCsZ11s01x0To*.win32
-  - eventTextCsZ11s02x0To*.win32
-  - eventTextCsZ11s03x0*.win32 (Obtained 4 Key Emblems)
-  - eventTextCsZ11s04x0To*.win32 (Obtained 5 Key Emblems)
-  - eventTextCsZ21Client.win32 (Landon Mountains Summit, Fluka's Home)
-  - eventTextCsZ31Client.win32 (Train Station, Glen Castletown - 500 years ago)
-  - eventTextCsZ41Client.win32 (Fluka's Home - New Present)
+  - `eventTextCsZ11s01x0To*.win32`
+  - `eventTextCsZ11s02x0To*.win32`
+  - `eventTextCsZ11s03x0*.win32` (Obtained 4 Key Emblems)
+  - `eventTextCsZ11s04x0To*.win32` (Obtained 5 Key Emblems)
+  - `eventTextCsZ21Client.win32` (Landon Mountains Summit, Fluka's Home)
+  - `eventTextCsZ31Client.win32` (Train Station, Glen Castletown - 500 years ago)
+  - `eventTextCsZ41Client.win32` (Fluka's Home - New Present)
 
  Dialog
-  - STT_SystemTrainNpc (Train Station)
-  - eventTextSysBookshelfsServer.win32 (Train Station)
+  - `STT_SystemTrainNpc` (Train Station)
+  - `eventTextSysBookshelfsServer.win32` (Train Station)
     - 36151, 36152
-  - eventTextIeO4GlenStatServer.win32 (Glen Castletown Station - 500 years ago)
-  - eventTextIeO4GlenTownServer.win32 (Glen Castletown - 500 years ago)
-  - eventTextIeO4GlenCastServer.win32 (Glen Castle - 500 years ago)
-  - eventTextIeO4GlenFldeServer.win32 (Glen East - Elven Settlement - 500 years ago)
-  - eventTextIeO4FootFldServer.win32 (Landonfoot - Wild Settlement - 500 years ago)
-  - eventTextIeO4ViorGateServer.win32 (Gert Strait - Bridge Inn - 500 years ago)
-  - eventTextIeO4LadmDungServer.win32 (Reidametes Temple - 500 years ago)
-  - eventTextIeO2RandInteServer.win32 (Landon Mountains Summit - Summit)
+  - `eventTextIeO4GlenStatServer.win32` (Glen Castletown Station - 500 years ago)
+  - `eventTextIeO4GlenTownServer.win32` (Glen Castletown - 500 years ago)
+  - `eventTextIeO4GlenCastServer.win32` (Glen Castle - 500 years ago)
+  - `eventTextIeO4GlenFldeServer.win32` (Glen East - Elven Settlement - 500 years ago)
+  - `eventTextIeO4FootFldServer.win32` (Landonfoot - Wild Settlement - 500 years ago)
+  - `eventTextIeO4ViorGateServer.win32` (Gert Strait - Bridge Inn - 500 years ago)
+  - `eventTextIeO4LadmDungServer.win32` (Reidametes Temple - 500 years ago)
+  - `eventTextIeO2RandInteServer.win32` (Landon Mountains Summit - Summit)
 
 <details><summary>The Story So Far</summary>
 
-  - `(00/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_001
-    - STT_PT_Talk:PT_TALK_TXT_???
-  - `(01/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(02/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(03/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_003
-    - STT_PT_Talk:PT_TALK_TXT_17_40_x_x
-  - `(04/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ1_005
-    - STT_PT_Talk:PT_TALK_TXT_17_50_x_x
-  - `(05/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_20_x_x
-  - `(06/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_30_x_x
-  - `(07/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_40_x_x
-  - `(08/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(09/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(10/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(11/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(12/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(13/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(14/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_90_HIMEA_1
-  - `(15/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_99_HIMEA_1
-  - `(16/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ZZZ3_014
-    - STT_PT_Talk:PT_TALK_TXT_18_100_HIMEA_*
-  - `(17/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(18/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_110_HIMEA_1
-  - `(19/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_120_GARUMII_*
-    - STT_PT_Talk:PT_TALK_TXT_18_120_HIMEA_*
-  - `(20/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(21/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_130_GARUMII_*
-    - STT_PT_Talk:PT_TALK_TXT_18_130_HIMEA_*
-  - `(22/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_14*_GARUMII_*
-    - STT_PT_Talk:PT_TALK_TXT_18_14*_HIMEA_*
-  - `(23/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(24/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(25/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_170_x_x
-  - `(26/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_18_180_x_x
-  - `(27/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - `(28/)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
+  - `(00/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ZZZ1_001
+    - `STT_PT_Talk`:PT_TALK_TXT_???
+  - `(01/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+  - `(02/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+  - `(03/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ZZZ1_003
+    - `STT_PT_Talk`:PT_TALK_TXT_17_40_x_x
+  - `(04/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ZZZ1_005
+    - `STT_PT_Talk`:PT_TALK_TXT_17_50_x_x
+  - `(05/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_18_20_x_x
+  - `(06/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_18_30_x_x
+  - `(07/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_18_40_x_x
+  - `(08/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+  - `(09/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+  - `(10/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+  - `(11/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+  - `(12/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+  - `(13/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+  - `(14/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_18_90_HIMEA_1
+  - `(15/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_18_99_HIMEA_1
+  - `(16/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ZZZ3_014
+    - `STT_PT_Talk`:PT_TALK_TXT_18_100_HIMEA_*
+  - `(17/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+  - `(18/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_18_110_HIMEA_1
+  - `(19/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_18_120_GARUMII_*
+    - `STT_PT_Talk`:PT_TALK_TXT_18_120_HIMEA_*
+  - `(20/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+  - `(21/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_18_130_GARUMII_*
+    - `STT_PT_Talk`:PT_TALK_TXT_18_130_HIMEA_*
+  - `(22/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_18_14*_GARUMII_*
+    - `STT_PT_Talk`:PT_TALK_TXT_18_14*_HIMEA_*
+  - `(23/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+  - `(24/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+  - `(25/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_18_170_x_x
+  - `(26/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_18_180_x_x
+  - `(27/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:
+  - `(28/)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
 
 </details>
 
@@ -348,221 +348,221 @@
 
 ## Story of Dolworm [Key Emblem - Gold] {Main Story}
  Cutscenes
-  - eventTextCsD31Client.win32
+  - `eventTextCsD31Client.win32`
 
  Dialog
-  - eventTextIeD3DoruTownServer.win32 (Dolworm Kingdom)
-  - eventTextIeD3DoruCastServer.win32 (Dolworm Crystal Palace - Lower)
-  - eventTextIeD3DoruKingServer.win32 (Dolworm Crystal Palace - Upper)
-  - eventTextIeD3KalsDungServer.win32 (Calsadora Volcano)
-  - eventTextSysWlddwfcServer.win32 (Boronus Hole - Epitaph)
+  - `eventTextIeD3DoruTownServer.win32` (Dolworm Kingdom)
+  - `eventTextIeD3DoruCastServer.win32` (Dolworm Crystal Palace - Lower)
+  - `eventTextIeD3DoruKingServer.win32` (Dolworm Crystal Palace - Upper)
+  - `eventTextIeD3KalsDungServer.win32` (Calsadora Volcano)
+  - `eventTextSysWlddwfcServer.win32` (Boronus Hole - Epitaph)
     - 49034
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_101
-    - STT_PT_Talk:PT_TALK_TXT_16_10_x_x
-  - `(02/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-  - `(03/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:PT_TALK_TXT_16_20_x_x
-  - `(04/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-  - `(05/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:PT_TALK_TXT_16_22_x_x
-  - `(06/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:PT_TALK_TXT_16_30_x_x
-  - `(07/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:PT_TALK_TXT_16_31_x_x
-  - `(08/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:PT_TALK_TXT_16_32_x_x
-  - `(09/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:PT_TALK_TXT_16_40_x_x
-  - `(10/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:PT_TALK_TXT_16_50_x_x
-  - `(11/11)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_DWF3_
-    - STT_PT_Talk:PT_TALK_TXT_16_100_x_x
-    - STT_PT_Talk:
-    - STT_PT_Talk:
-    - STT_PT_Talk:
+  - `(01/11)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF3_101
+    - `STT_PT_Talk`:PT_TALK_TXT_16_10_x_x
+  - `(02/11)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF3_
+  - `(03/11)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_16_20_x_x
+  - `(04/11)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF3_
+  - `(05/11)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_16_22_x_x
+  - `(06/11)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_16_30_x_x
+  - `(07/11)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_16_31_x_x
+  - `(08/11)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_16_32_x_x
+  - `(09/11)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_16_40_x_x
+  - `(10/11)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_16_50_x_x
+  - `(11/11)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_DWF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_16_100_x_x
+    - `STT_PT_Talk`:
+    - `STT_PT_Talk`:
+    - `STT_PT_Talk`:
 
 </details>
 
 ## Story of Kamiharmui [Key Emblem - Sakura] {Main Story}
  Cutscenes
-  - eventTextCsE31Client.win32
+  - `eventTextCsE31Client.win32`
 
  Dialog
-  - eventTextIeE3KamiTownServer.win32 (Royal City Kamiharmui - South)
-  - eventTextIeE3KamiKitaServer.win32 (Royal City Kamiharmui - North)
+  - `eventTextIeE3KamiTownServer.win32` (Royal City Kamiharmui - South)
+  - `eventTextIeE3KamiKitaServer.win32` (Royal City Kamiharmui - North)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_101
-    - STT_PT_Talk:PT_TALK_TXT_4_10_x_x
-  - `(02/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-    - STT_PT_Talk:PT_TALK_TXT_4_20_x_x
-    - STT_PT_Talk:PT_TALK_TXT_4_23_x_x (Entered Dream Forest)
-  - `(03/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-  - `(04/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-    - STT_PT_Talk:PT_TALK_TXT_4_30_x_x
-  - `(05/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-    - STT_PT_Talk:PT_TALK_TXT_4_40_x_x
-  - `(06/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-    - STT_PT_Talk:PT_TALK_TXT_4_45_x_x
-  - `(07/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-    - STT_PT_Talk:PT_TALK_TXT_4_50_x_x
-  - `(08/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-    - STT_PT_Talk:PT_TALK_TXT_4_60_x_x
-  - `(09/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-    - STT_PT_Talk:PT_TALK_TXT_4_66_x_x 
-  - `(10/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-    - STT_PT_Talk:PT_TALK_TXT_4_70_x_x
-  - `(11/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-    - STT_PT_Talk:PT_TALK_TXT_4_80_x_x
-  - `(12/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_ELF3_
-    - STT_PT_Talk:PT_TALK_TXT_4_100_x_x
-    - STT_PT_Talk:PT_TALK_TXT_4_100_1_x_1
-    - STT_PT_Talk:PT_TALK_TXT_4_100_2_x_1 (Maiyu has joined the party)
+  - `(01/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF3_101
+    - `STT_PT_Talk`:PT_TALK_TXT_4_10_x_x
+  - `(02/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_4_20_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_4_23_x_x (Entered Dream Forest)
+  - `(03/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF3_
+  - `(04/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_4_30_x_x
+  - `(05/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_4_40_x_x
+  - `(06/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_4_45_x_x
+  - `(07/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_4_50_x_x
+  - `(08/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_4_60_x_x
+  - `(09/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_4_66_x_x 
+  - `(10/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_4_70_x_x
+  - `(11/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_4_80_x_x
+  - `(12/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_ELF3_
+    - `STT_PT_Talk`:PT_TALK_TXT_4_100_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_4_100_1_x_1
+    - `STT_PT_Talk`:PT_TALK_TXT_4_100_2_x_1 (Maiyu has joined the party)
 
 </details>
 
 ## Story of Gartlant [Key Emblem - Red] {Main Story}
  Cutscenes
-  - eventTextCsO31Client.win32
+  - `eventTextCsO31Client.win32`
 
  Dialog
-  - eventTextIeO3GartTownServer.win32 (Gartlant Castletown)
-  - eventTextIeO3GartCastServer.win32 (Gartlant Castle)
-  - eventTextIeO3GartStatServer.win32 (Gartlant Castle Station)
+  - `eventTextIeO3GartTownServer.win32` (Gartlant Castletown)
+  - `eventTextIeO3GartCastServer.win32` (Gartlant Castle)
+  - `eventTextIeO3GartStatServer.win32` (Gartlant Castle Station)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_101
-    - STT_PT_Talk:PT_TALK_TXT_10_10_x_x
-  - `(02/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_003
-    - STT_PT_Talk:PT_TALK_TXT_10_13_x_x
-  - `(03/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_005
-    - STT_PT_Talk:PT_TALK_TXT_10_20_x_x
-  - `(04/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_006
-    - STT_PT_Talk:PT_TALK_TXT_10_23_x_x
-  - `(05/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_008
-  - `(06/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_010
-    - STT_PT_Talk:PT_TALK_TXT_10_30_x_x
-  - `(07/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_011
-    - STT_PT_Talk:PT_TALK_TXT_10_40_x_x
-  - `(08/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_015
-    - STT_PT_Talk:PT_TALK_TXT_10_50_x_x
-  - `(09/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_018
-    - STT_PT_Talk:PT_TALK_TXT_10_60_x_x
-  - `(10/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_020
-  - `(11/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_022
-    - STT_PT_Talk:PT_TALK_TXT_10_70_x_x
-  - `(12/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_OGR3_023
-    - STT_PT_Talk:PT_TALK_TXT_10_100_x_x
-    - STT_PT_Talk:PT_TALK_TXT_10_100_x_x_x
+  - `(01/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR3_101
+    - `STT_PT_Talk`:PT_TALK_TXT_10_10_x_x
+  - `(02/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR3_003
+    - `STT_PT_Talk`:PT_TALK_TXT_10_13_x_x
+  - `(03/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR3_005
+    - `STT_PT_Talk`:PT_TALK_TXT_10_20_x_x
+  - `(04/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR3_006
+    - `STT_PT_Talk`:PT_TALK_TXT_10_23_x_x
+  - `(05/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR3_008
+  - `(06/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR3_010
+    - `STT_PT_Talk`:PT_TALK_TXT_10_30_x_x
+  - `(07/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR3_011
+    - `STT_PT_Talk`:PT_TALK_TXT_10_40_x_x
+  - `(08/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR3_015
+    - `STT_PT_Talk`:PT_TALK_TXT_10_50_x_x
+  - `(09/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR3_018
+    - `STT_PT_Talk`:PT_TALK_TXT_10_60_x_x
+  - `(10/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR3_020
+  - `(11/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR3_022
+    - `STT_PT_Talk`:PT_TALK_TXT_10_70_x_x
+  - `(12/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_OGR3_023
+    - `STT_PT_Talk`:PT_TALK_TXT_10_100_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_10_100_x_x_x
 
 </details>
 
 ## Story of Megistris [Key Emblem - Purple] {Main Story}
  Cutscenes
-  - eventTextCsP31Client.win32
+  - `eventTextCsP31Client.win32`
 
  Dialog
-  - eventTextIeP3MegiTownServer.win32 (Megistris City)
-  - eventTextIeP3MegiCastServer.win32 (Megistris Castle)
-  - eventTextIeP3KiraCampServer.win32 (Glitter Windmill Tower)
-  - eventTextIeP2RinkFldServer.win32 (Alwe's Mansion)
+  - `eventTextIeP3MegiTownServer.win32` (Megistris City)
+  - `eventTextIeP3MegiCastServer.win32` (Megistris Castle)
+  - `eventTextIeP3KiraCampServer.win32` (Glitter Windmill Tower)
+  - `eventTextIeP2RinkFldServer.win32` (Alwe's Mansion)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_101
-    - STT_PT_Talk:PT_TALK_TXT_13_10_x_x
-  - `(02/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:PT_TALK_TXT_13_11_x_x
-  - `(03/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:PT_TALK_TXT_13_20_x_x
-  - `(04/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:PT_TALK_TXT_13_21_x_x
-  - `(05/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:PT_TALK_TXT_13_30_x_x
-  - `(06/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:PT_TALK_TXT_13_35_x_x
-  - `(07/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:PT_TALK_TXT_13_40_x_x
-  - `(08/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:PT_TALK_TXT_13_41_x_x
-  - `(09/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:PT_TALK_TXT_13_50_x_x
-  - `(10/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:PT_TALK_TXT_13_60_x_x
-  - `(11/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:PT_TALK_TXT_13_70_x_x
-  - `(12/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_PUK3_
-    - STT_PT_Talk:PT_TALK_TXT_13_100_x_x
-    - STT_PT_Talk:PT_TALK_TXT_13_100_1_x_x
-    - STT_PT_Talk:PT_TALK_TXT_13_100_2_x_x (Maiyu has joined the party)
+  - `(01/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK3_101
+    - `STT_PT_Talk`:PT_TALK_TXT_13_10_x_x
+  - `(02/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK3_
+    - `STT_PT_Talk`:PT_TALK_TXT_13_11_x_x
+  - `(03/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK3_
+    - `STT_PT_Talk`:PT_TALK_TXT_13_20_x_x
+  - `(04/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK3_
+    - `STT_PT_Talk`:PT_TALK_TXT_13_21_x_x
+  - `(05/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK3_
+    - `STT_PT_Talk`:PT_TALK_TXT_13_30_x_x
+  - `(06/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK3_
+    - `STT_PT_Talk`:PT_TALK_TXT_13_35_x_x
+  - `(07/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK3_
+    - `STT_PT_Talk`:PT_TALK_TXT_13_40_x_x
+  - `(08/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK3_
+    - `STT_PT_Talk`:PT_TALK_TXT_13_41_x_x
+  - `(09/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK3_
+    - `STT_PT_Talk`:PT_TALK_TXT_13_50_x_x
+  - `(10/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK3_
+    - `STT_PT_Talk`:PT_TALK_TXT_13_60_x_x
+  - `(11/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK3_
+    - `STT_PT_Talk`:PT_TALK_TXT_13_70_x_x
+  - `(12/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_PUK3_
+    - `STT_PT_Talk`:PT_TALK_TXT_13_100_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_13_100_1_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_13_100_2_x_x (Maiyu has joined the party)
 
 </details>
 
  ## Story of Verinard [Key Emblem - Silver] {Main Story}
  Cutscenes
-  - eventTextCsW31Client.win32
+  - `eventTextCsW31Client.win32`
 
  Dialog
-  - eventTextIeW3VeriTownServer.win32 (Verinard Castletown)
-  - eventTextIeW3VeriCastServer.win32 (Verinard Castle)
-  - eventTextIeW3EienDungServer.win32 (Eternal Maze)
-  - eventTextSysWldwedcServer.win32 (Poetry Ruins)
+  - `eventTextIeW3VeriTownServer.win32` (Verinard Castletown)
+  - `eventTextIeW3VeriCastServer.win32` (Verinard Castle)
+  - `eventTextIeW3EienDungServer.win32` (Eternal Maze)
+  - `eventTextSysWldwedcServer.win32` (Poetry Ruins)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_101
-    - STT_PT_Talk:PT_TALK_TXT_7_10_x_x
-  - `(02/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:PT_TALK_TXT_7_13_x_x
-  - `(03/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-  - `(04/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:PT_TALK_TXT_7_20_x_x
-  - `(05/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:PT_TALK_TXT_7_30_x_x
-  - `(06/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:PT_TALK_TXT_7_33_x_x
-  - `(07/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:PT_TALK_TXT_7_40_x_x
-  - `(08/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-  - `(09/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:PT_TALK_TXT_7_50_x_x
-  - `(10/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:PT_TALK_TXT_7_60_x_x
-  - `(11/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:PT_TALK_TXT_7_70_x_x
-  - `(12/12)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_WED3_
-    - STT_PT_Talk:PT_TALK_TXT_7_100_x_x
-    - STT_PT_Talk:PT_TALK_TXT_7_100_1_x_x
-    - STT_PT_Talk:PT_TALK_TXT_7_100_2_x_x (Maiyu has joined the party)
+  - `(01/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED3_101
+    - `STT_PT_Talk`:PT_TALK_TXT_7_10_x_x
+  - `(02/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED3_
+    - `STT_PT_Talk`:PT_TALK_TXT_7_13_x_x
+  - `(03/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED3_
+  - `(04/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED3_
+    - `STT_PT_Talk`:PT_TALK_TXT_7_20_x_x
+  - `(05/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED3_
+    - `STT_PT_Talk`:PT_TALK_TXT_7_30_x_x
+  - `(06/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED3_
+    - `STT_PT_Talk`:PT_TALK_TXT_7_33_x_x
+  - `(07/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED3_
+    - `STT_PT_Talk`:PT_TALK_TXT_7_40_x_x
+  - `(08/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED3_
+  - `(09/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED3_
+    - `STT_PT_Talk`:PT_TALK_TXT_7_50_x_x
+  - `(10/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED3_
+    - `STT_PT_Talk`:PT_TALK_TXT_7_60_x_x
+  - `(11/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED3_
+    - `STT_PT_Talk`:PT_TALK_TXT_7_70_x_x
+  - `(12/12)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_WED3_
+    - `STT_PT_Talk`:PT_TALK_TXT_7_100_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_7_100_1_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_7_100_2_x_x (Maiyu has joined the party)
 
 </details>
 
 ## Story of Hollow's Encounter [Part 3 / All Key Emblems Collected] {Main Story}
  Cutscenes
-  - eventTextCsZ41Client.win32
+  - `eventTextCsZ41Client.win32`
     - (Ogre) 8185-8193, 8279-8281, 8419-8433
 
  Dialog
-  - eventTextIeO2RandInteServer.win32 (Landon Mountains - Summit)
-  - eventTextIeG1MeioDungServer.win32 (Hades' Heart)
-  - eventTextSysWldgencServer.win32 (Hades' Heart - 3rd Isle Upper)
+  - `eventTextIeO2RandInteServer.win32` (Landon Mountains - Summit)
+  - `eventTextIeG1MeioDungServer.win32` (Hades' Heart)
+  - `eventTextSysWldgencServer.win32` (Hades' Heart - 3rd Isle Upper)
     - 45215
 
 <details><summary>The Story So Far</summary>
 
-  - `(29/32)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-  - `(30/32)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:PT_TALK_TXT_200_50_x_x
-  - `(31/32)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:PT_TALK_TXT_18_183_x_x
-  - `(32/32)` STT_CareerStoryVer1:SYSTXT_CAREER_STORY_
-      - STT_PT_Talk:PT_TALK_TXT_19_10_(IsOgre_|IsNotOgre_)x_x
-      - STT_Tips_Content:Content_ID_TIPS_OTHER_xxxxx
+  - `(29/32)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+  - `(30/32)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+      - `STT_PT_Talk`:PT_TALK_TXT_200_50_x_x
+  - `(31/32)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+      - `STT_PT_Talk`:PT_TALK_TXT_18_183_x_x
+  - `(32/32)` `STT_CareerStoryVer1`:SYSTXT_CAREER_STORY_
+      - `STT_PT_Talk`:PT_TALK_TXT_19_10_(IsOgre_|IsNotOgre_)x_x
+      - `STT_Tips_Content`:Content_ID_TIPS_OTHER_xxxxx
         - 00080, 00040
 
 </details>
@@ -572,298 +572,298 @@
 
  ## Story of Lendersia [The Grand Titus] {Main Story}
  Cutscenes
-  - eventTextCsY22Client.win32 (Making the Magic Compass)
-  - eventTextCsY32Client.win32 (Magic Compass goes missing)
+  - `eventTextCsY22Client.win32` (Making the Magic Compass)
+  - `eventTextCsY32Client.win32` (Magic Compass goes missing)
 
  Dialog
-  - eventTextIeG1RendPortServer.win32 (Port Town Lendor)
-  - eventTextSysQuestsServer.win32 (Travel Concierge)
+  - `eventTextIeG1RendPortServer.win32` (Port Town Lendor)
+  - `eventTextSysQuestsServer.win32` (Travel Concierge)
     - 74737-74751
-  - eventTextIeG2GrndShipServer.win32 (Grand Titus)
-  - eventTextIeR2CocoTownfServer.win32 (Cocolata Beach)
-  - eventTextIeR3WaldFldfServer.win32 (Wald Headwaters - Lake Retreat)
+  - `eventTextIeG2GrndShipServer.win32` (Grand Titus)
+  - `eventTextIeR2CocoTownfServer.win32` (Cocolata Beach)
+  - `eventTextIeR3WaldFldfServer.win32` (Wald Headwaters - Lake Retreat)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_YYY2_001
-    - STT_PT_Talk:PT_TALK_TXT_19_10_(IsOgre_|IsNotOgre_)x_x
-      - STT_Tips_Content:Content_ID_TIPS_OTHER_xxxxx
+  - `(01/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_YYY2_001
+    - `STT_PT_Talk`:PT_TALK_TXT_19_10_(IsOgre_|IsNotOgre_)x_x
+      - `STT_Tips_Content`:Content_ID_TIPS_OTHER_xxxxx
         - 00080, 00040
-    - STT_PT_Talk:PT_TALK_TXT_19_10_343_10_x_x (Accepted Quest 213)
-    - STT_PT_Talk:PT_TALK_TXT_19_10_343_15_x_x (Quest 213 - Obtained the Infinite Magnetite)
-  - `(02/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_19_10_343_200_x_x (Quest 213 Cleared!)
-  - `(03/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_19_20_x_x
-  - `(04/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_20_10_x_x
-  - `(05/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_20_20_x_x
-  - `(06/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_20_30_x_x
-  - `(07/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_21_10_x_x (Grand Titus lands on Cocolata Beach)
+    - `STT_PT_Talk`:PT_TALK_TXT_19_10_343_10_x_x (Accepted Quest 213)
+    - `STT_PT_Talk`:PT_TALK_TXT_19_10_343_15_x_x (Quest 213 - Obtained the Infinite Magnetite)
+  - `(02/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_19_10_343_200_x_x (Quest 213 Cleared!)
+  - `(03/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_19_20_x_x
+  - `(04/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_20_10_x_x
+  - `(05/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_20_20_x_x
+  - `(06/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_20_30_x_x
+  - `(07/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_21_10_x_x (Grand Titus lands on Cocolata Beach)
 
 </details>
 
  ## Story of Lendersia [The 3 Butterflies] {Main Story}
  Cutscenes
-  - eventTextCsN12Client.win32
+  - `eventTextCsN12Client.win32`
 
  Dialog
-  - eventTextIeR2SanmGatefServer.win32 (F. Three Way Gate)
-  - eventTextIeR2GranTownfServer.win32 (Gran Zedora Castle Town)
+  - `eventTextIeR2SanmGatefServer.win32` (F. Three Way Gate)
+  - `eventTextIeR2GranTownfServer.win32` (Gran Zedora Castle Town)
 
 <details><summary>The Story So Far</summary>
 
-  - `(08/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:PT_TALK_TXT_21_20_x_x (Entered Three Way Gate)
-  - `(09/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS1_005
-    - STT_PT_Talk:PT_TALK_TXT_21_30_x_x (Collected the 3 Butterflies)
-    - STT_PT_Talk:PT_TALK_TXT_21_35_x_x (Speak with the gatekeepers)
-  - `(10/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS1_006
-    - STT_PT_Talk:PT_TALK_TXT_25_10_x_x
-    - STT_PT_Talk:PT_TALK_TXT_25_11_3_x (Upon entering Gran Zedora Castle Town)
+  - `(08/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:PT_TALK_TXT_21_20_x_x (Entered Three Way Gate)
+  - `(09/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS1_005
+    - `STT_PT_Talk`:PT_TALK_TXT_21_30_x_x (Collected the 3 Butterflies)
+    - `STT_PT_Talk`:PT_TALK_TXT_21_35_x_x (Speak with the gatekeepers)
+  - `(10/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS1_006
+    - `STT_PT_Talk`:PT_TALK_TXT_25_10_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_25_11_3_x (Upon entering Gran Zedora Castle Town)
 
 </details>
 
  ## Story of F. Melsandy Village [3 Butterflies - Silver] {Main Story}
  Cutscenes
-  - eventTextCsN22Client.win32
+  - `eventTextCsN22Client.win32`
 
  Dialog
-  - eventTextIeR3MelsTownfServer.win32 (F. Melsandy Village)
-  - STT_PT_InOut:STT_PT_INOUT_GUEST_MISHUA (Leaving Melsandy region)
+  - `eventTextIeR3MelsTownfServer.win32` (F. Melsandy Village)
+  - `STT_PT_InOut`:STT_PT_INOUT_GUEST_MISHUA (Leaving Melsandy region)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_001
-  - `(02/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_002
-    - STT_PT_Talk:PT_TALK_TXT_22_15_x_x
-  - `(03/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_003
-    - STT_PT_Talk:PT_TALK_TXT_22_20_x_x
-    - STT_PT_Talk:PT_TALK_TXT_22_23_x_x (Mishua joins the party!)
-  - `(04/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_005
-    - STT_PT_Talk:PT_TALK_TXT_22_30_x_x
-  - `(05/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_006
-  - `(06/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_008
-    - STT_PT_Talk:PT_TALK_TXT_22_50_x_x
-  - `(07/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_009
-    - STT_PT_Talk:PT_TALK_TXT_22_53_x_x
-  - `(08/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_010
-    - STT_PT_Talk:PT_TALK_TXT_22_60_x_x
-  - `(09/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_011
-    - STT_PT_Talk:PT_TALK_TXT_22_70_x_x
-  - `(10/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_014
-    - STT_PT_Talk:PT_TALK_TXT_22_80_x_x
-  - `(11/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS2_015
-    - STT_PT_Talk:PT_TALK_TXT_22_100_x_x
-    - STT_PT_Talk:PT_TALK_TXT_21_20_Clear1over_x_x
+  - `(01/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS2_001
+  - `(02/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS2_002
+    - `STT_PT_Talk`:PT_TALK_TXT_22_15_x_x
+  - `(03/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS2_003
+    - `STT_PT_Talk`:PT_TALK_TXT_22_20_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_22_23_x_x (Mishua joins the party!)
+  - `(04/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS2_005
+    - `STT_PT_Talk`:PT_TALK_TXT_22_30_x_x
+  - `(05/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS2_006
+  - `(06/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS2_008
+    - `STT_PT_Talk`:PT_TALK_TXT_22_50_x_x
+  - `(07/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS2_009
+    - `STT_PT_Talk`:PT_TALK_TXT_22_53_x_x
+  - `(08/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS2_010
+    - `STT_PT_Talk`:PT_TALK_TXT_22_60_x_x
+  - `(09/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS2_011
+    - `STT_PT_Talk`:PT_TALK_TXT_22_70_x_x
+  - `(10/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS2_014
+    - `STT_PT_Talk`:PT_TALK_TXT_22_80_x_x
+  - `(11/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS2_015
+    - `STT_PT_Talk`:PT_TALK_TXT_22_100_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_21_20_Clear1over_x_x
 
 </details>
 
  ## Story of F. Celed [3 Butterflies - Amber] {Main Story}
  Cutscenes
-  - eventTextCsN32Client.win32
+  - `eventTextCsN32Client.win32`
 
  Dialog
-  - eventTextIeR4CeleTownfServer.win32 (F. Celed)
-  - eventTextIeR4CeleCrchfServer.win32 (F. Celed - High Church)
-  - eventTextCsC22Client.win32 (Rinja Tower - Gate of Trials)
-  - eventTextIeR4RinjBossfServer.win32 (F. Rinja Tower - Forbidden Altar)
-  - eventTextIeR4DarmTmplfServer.win32 (F. Alltrades Abbey - Obtained the Amber Jewel)
+  - `eventTextIeR4CeleTownfServer.win32` (F. Celed)
+  - `eventTextIeR4CeleCrchfServer.win32` (F. Celed - High Church)
+  - `eventTextCsC22Client.win32` (Rinja Tower - Gate of Trials)
+  - `eventTextIeR4RinjBossfServer.win32` (F. Rinja Tower - Forbidden Altar)
+  - `eventTextIeR4DarmTmplfServer.win32` (F. Alltrades Abbey - Obtained the Amber Jewel)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_001
-  - `(02/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_002
-    - STT_PT_Talk:PT_TALK_TXT_23_11_x_x
-  - `(03/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_003
-    - STT_PT_Talk:PT_TALK_TXT_23_20_x_x (Spoke with Bosch, in front of High Church)
-  - `(04/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_004
-    - STT_PT_Talk:PT_TALK_TXT_23_30_x_x (Obtained the Dragon's Tail)
-  - `(05/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_005
-    - STT_PT_Talk:PT_TALK_TXT_23_33_x_x
-  - `(06/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_006
-    - STT_PT_Talk:PT_TALK_TXT_23_40_x_x
-  - `(07/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_007
-    - STT_PT_Talk:PT_TALK_TXT_23_50_x_x
-  - `(08/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_008
-    - STT_PT_Talk:PT_TALK_TXT_23_60_x_x
-  - `(09/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_009
-    - STT_PT_Talk:PT_TALK_TXT_23_70_x_x
-    - STT_PT_InOut:STT_PT_INOUT_GUEST_FIIRO (Leaving Celed region)
-  - `(10/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_011
-  - `(11/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_013
-    - STT_PT_Talk:PT_TALK_TXT_23_80_x_x
-  - `(12/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_014
-    - STT_PT_Talk:PT_TALK_TXT_23_83_x_x (Lose the battle with Genie Enrajah's Forces)
-  - `(13/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_016
-    - STT_PT_Talk:PT_TALK_TXT_23_90_x_x
-  - `(14/14)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS3_018
-    - STT_PT_Talk:PT_TALK_TXT_23_100_x_x
-    - STT_PT_Talk:PT_TALK_TXT_21_20_Clear1over_x_x
+  - `(01/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_001
+  - `(02/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_002
+    - `STT_PT_Talk`:PT_TALK_TXT_23_11_x_x
+  - `(03/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_003
+    - `STT_PT_Talk`:PT_TALK_TXT_23_20_x_x (Spoke with Bosch, in front of High Church)
+  - `(04/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_004
+    - `STT_PT_Talk`:PT_TALK_TXT_23_30_x_x (Obtained the Dragon's Tail)
+  - `(05/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_005
+    - `STT_PT_Talk`:PT_TALK_TXT_23_33_x_x
+  - `(06/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_006
+    - `STT_PT_Talk`:PT_TALK_TXT_23_40_x_x
+  - `(07/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_007
+    - `STT_PT_Talk`:PT_TALK_TXT_23_50_x_x
+  - `(08/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_008
+    - `STT_PT_Talk`:PT_TALK_TXT_23_60_x_x
+  - `(09/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_009
+    - `STT_PT_Talk`:PT_TALK_TXT_23_70_x_x
+    - `STT_PT_InOut`:STT_PT_INOUT_GUEST_FIIRO (Leaving Celed region)
+  - `(10/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_011
+  - `(11/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_013
+    - `STT_PT_Talk`:PT_TALK_TXT_23_80_x_x
+  - `(12/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_014
+    - `STT_PT_Talk`:PT_TALK_TXT_23_83_x_x (Lose the battle with Genie Enrajah's Forces)
+  - `(13/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_016
+    - `STT_PT_Talk`:PT_TALK_TXT_23_90_x_x
+  - `(14/14)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS3_018
+    - `STT_PT_Talk`:PT_TALK_TXT_23_100_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_21_20_Clear1over_x_x
 
 </details>
 
  ## Story of F. Arahaghiro Kingdom [3 Butterflies - Green] {Main Story}
  Cutscenes
-  - eventTextCsN42Client.win32
+  - `eventTextCsN42Client.win32`
 
  Dialog
-  - eventTextIeR5ArahTownfServer.win32 (F. Arahaghiro Kingdom)
-  - eventTextIeR5ArahColsfServer.win32 (F. Arahaghiro Kingdom - Monster Arena)
-  - eventTextIeR5MuruFldfServer.win32 (F. Murudo Moutain - Obtained the Papillion Bracelet)
-  - STT_PT_InOut:STT_PT_INOUT_GUEST_SERAFI (Leaving the Arahaghiro Region)
+  - `eventTextIeR5ArahTownfServer.win32` (F. Arahaghiro Kingdom)
+  - `eventTextIeR5ArahColsfServer.win32` (F. Arahaghiro Kingdom - Monster Arena)
+  - `eventTextIeR5MuruFldfServer.win32` (F. Murudo Moutain - Obtained the Papillion Bracelet)
+  - `STT_PT_InOut`:STT_PT_INOUT_GUEST_SERAFI (Leaving the Arahaghiro Region)
 
 <details><summary>The Story So Far</summary>
 
-  - `(01/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_001
-    - STT_PT_Talk:
-  - `(02/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_002
-    - STT_PT_Talk:PT_TALK_TXT_24_20_x_x
-  - `(03/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_004
-    - STT_PT_Talk:PT_TALK_TXT_24_30_x_x
-  - `(04/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_006
-    - STT_PT_Talk:PT_TALK_TXT_24_35_x_x
-  - `(05/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_007
-    - STT_PT_Talk:PT_TALK_TXT_24_40_x_x
-    - STT_PT_Talk:PT_TALK_TXT_24_45_x_x (Entered Jyra Jungle)
-  - `(06/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_010
-    - STT_PT_Talk:PT_TALK_TXT_24_50_x_x
-  - `(07/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_011
-    - STT_PT_Talk:PT_TALK_TXT_24_60_x_x
-  - `(08/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_012
-    - STT_PT_Talk:PT_TALK_TXT_24_65_x_x
-  - `(09/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_013
-    - STT_PT_Talk:PT_TALK_TXT_24_70_x_x
-    - STT_PT_Talk:PT_TALK_TXT_24_73_x_x (Lose the battle with Sin King Bermud)
-  - `(10/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_015
-    - STT_PT_Talk:PT_TALK_TXT_24_80_x_x
-  - `(11/11)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS4_016
-    - STT_PT_Talk:PT_TALK_TXT_24_100_x_x
-    - STT_PT_Talk:PT_TALK_TXT_21_20_Clear1over_x_x
+  - `(01/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS4_001
+    - `STT_PT_Talk`:
+  - `(02/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS4_002
+    - `STT_PT_Talk`:PT_TALK_TXT_24_20_x_x
+  - `(03/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS4_004
+    - `STT_PT_Talk`:PT_TALK_TXT_24_30_x_x
+  - `(04/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS4_006
+    - `STT_PT_Talk`:PT_TALK_TXT_24_35_x_x
+  - `(05/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS4_007
+    - `STT_PT_Talk`:PT_TALK_TXT_24_40_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_24_45_x_x (Entered Jyra Jungle)
+  - `(06/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS4_010
+    - `STT_PT_Talk`:PT_TALK_TXT_24_50_x_x
+  - `(07/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS4_011
+    - `STT_PT_Talk`:PT_TALK_TXT_24_60_x_x
+  - `(08/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS4_012
+    - `STT_PT_Talk`:PT_TALK_TXT_24_65_x_x
+  - `(09/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS4_013
+    - `STT_PT_Talk`:PT_TALK_TXT_24_70_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_24_73_x_x (Lose the battle with Sin King Bermud)
+  - `(10/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS4_015
+    - `STT_PT_Talk`:PT_TALK_TXT_24_80_x_x
+  - `(11/11)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS4_016
+    - `STT_PT_Talk`:PT_TALK_TXT_24_100_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_21_20_Clear1over_x_x
 
 </details>
 
  ## (01-29) Story of F. Gran Zedora [3 Butterflies - Anlucia's Memories] {Main Story}
  Cutscenes
-  - eventTextCsN52Client.win32 (Gran Zedora Castle Town)
-  - eventTextCsC22Client.win32 (Gate of Trials)
-  - eventTextCsN62Client.win32 (World of Mishua's Memories)
-  - eventTextCsN72Client.win32 (Anlucia Restored)
+  - `eventTextCsN52Client.win32` (Gran Zedora Castle Town)
+  - `eventTextCsC22Client.win32` (Gate of Trials)
+  - `eventTextCsN62Client.win32` (World of Mishua's Memories)
+  - `eventTextCsN72Client.win32` (Anlucia Restored)
 
  Dialog
-  - eventTextIeR2GranTownfServer.win32 (F. Gran Zedora Kingdom)
-  - eventTextIeR2GranBrigfServer.win32 (F. Gran Zedora Kingdom - Bridge)
-  - eventTextIeR2GranCastfServer.win32 (F. Gran Zedora Kingdom - Castle)
-  - eventTextIeR2GranTowfServer.win32  (F. Gran Zedora Kingdom - Castle - Western Tower 3F)
-  - eventTextIeR2ZedrDungfServer.win32 (F. Zedra Cave)
-  - eventTextIeR2GranTowlfServer.win32 (F. Gran Zedora Kingdom - Castle - Secret Underground B1F)
-  - eventTextIeR2GramTowr1Server.win32 (World of Mishua's memories - Mishua's Bedroom)
-  - eventTextIeR2GramCstr1Server.win32 (World of Mishua's memories - Gran Zedora Castle - Interior)
-  - eventTextIeR2GramBrgr1Server.win32 (World of Mishua's memories - Gran Zedora Castle - Exterior) 
-  - eventTextIeR6EtenTownfServer.win32 (F. Ethene Village - Teleportal Destination)
-  - eventTextIeR6HaguFldfServer.win32 (F. Nurturing Land)
-  - eventTextIeR6HaguFldrServer.win32 (T. Nurturing Land)
-  - eventTextIeR6JadoDungfServer.win32 (F. Creation Cave)
+  - `eventTextIeR2GranTownfServer.win32` (F. Gran Zedora Kingdom)
+  - `eventTextIeR2GranBrigfServer.win32` (F. Gran Zedora Kingdom - Bridge)
+  - `eventTextIeR2GranCastfServer.win32` (F. Gran Zedora Kingdom - Castle)
+  - `eventTextIeR2GranTowfServer.win32`  (F. Gran Zedora Kingdom - Castle - Western Tower 3F)
+  - `eventTextIeR2ZedrDungfServer.win32` (F. Zedra Cave)
+  - `eventTextIeR2GranTowlfServer.win32` (F. Gran Zedora Kingdom - Castle - Secret Underground B1F)
+  - `eventTextIeR2GramTowr1Server.win32` (World of Mishua's memories - Mishua's Bedroom)
+  - `eventTextIeR2GramCstr1Server.win32` (World of Mishua's memories - Gran Zedora Castle - Interior)
+  - `eventTextIeR2GramBrgr1Server.win32` (World of Mishua's memories - Gran Zedora Castle - Exterior) 
+  - `eventTextIeR6EtenTownfServer.win32` (F. Ethene Village - Teleportal Destination)
+  - `eventTextIeR6HaguFldfServer.win32` (F. Nurturing Land)
+  - `eventTextIeR6HaguFldrServer.win32` (T. Nurturing Land)
+  - `eventTextIeR6JadoDungfServer.win32` (F. Creation Cave)
 
 <details><summary>The Story So Far</summary>
 
-  - STT_PT_InOut:STT_PT_INOUT_GUEST_MISHUA
-  - `(01/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_001
-    - STT_PT_Talk:PT_TALK_TXT_25_10_x_x
-    - STT_PT_Talk:PT_TALK_TXT_25_11_3_x (Upon entering Gran Zedora Castle Town)
-  - `(02/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_002
-    - STT_PT_Talk:PT_TALK_TXT_25_15_x_x
-  - `(03/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_004
-    - STT_PT_Talk:PT_TALK_TXT_25_20_x_x
-  - `(04/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_005
-    - STT_PT_Talk:PT_TALK_TXT_25_30_x_x
-  - `(05/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_006
-  - `(06/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_007
-    - STT_PT_Talk:PT_TALK_TXT_25_40_X_X
-  - `(07/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_008
-    - STT_PT_Talk:PT_TALK_TXT_25_50_X_X
-    - STT_PT_Talk:PT_TALK_TXT_25_53_X_X (Mishua joins the party!)
-    - STT_PT_Talk:PT_TALK_TXT_25_57_X_X (Zedra Cave Entered)
-  - `(08/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_011
-    - STT_PT_Talk:PT_TALK_TXT_25_60_X_X
-  - `(09/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_012
-    - STT_PT_Talk:PT_TALK_TXT_25_70_X_X
-    - STT_PT_Talk:PT_TALK_TXT_25_73_X_X (Seabreeze Cave)
-  - `(10/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_015
-    - STT_PT_Talk:PT_TALK_TXT_25_75_X_X
-  - `(11/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_016
-    - STT_PT_Talk:PT_TALK_TXT_PT_TALK_TXT_25_77_X_X
-  - `(12/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_017
-  - `(13/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_018
-  - `(14/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_019
-  - `(15/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_020
-  - `(16/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_021
-  - `(17/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_022
-  - `(18/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_023
-  - `(19/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_024
-  - `(20/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_025
-  - `(21/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_026
-    - STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_027 (Statue of Despair Defeated)
-  - `(22/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_028
-    - STT_PT_Talk:PT_TALK_TXT_25_80_X_X
-  - `(23/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_029
-    - STT_PT_Talk:PT_TALK_TXT_25_90_X_X
-  - `(24/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_030
-    - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
-  - `(25/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_034
-    - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
-  - `(26/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_035
-    - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
-  - `(27/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_036
-    - STT_PT_Talk:PT_TALK_TXT_25_91_X_X
-  - `(28/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_037
-    - STT_PT_Talk:PT_TALK_TXT_25_130_X_X
-    - STT_Syougou:NAME_SYOUGOU_SCENARIO_2_04
-  - `(29/29)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_NIS5_39
+  - `STT_PT_InOut`:STT_PT_INOUT_GUEST_MISHUA
+  - `(01/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_001
+    - `STT_PT_Talk`:PT_TALK_TXT_25_10_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_25_11_3_x (Upon entering Gran Zedora Castle Town)
+  - `(02/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_002
+    - `STT_PT_Talk`:PT_TALK_TXT_25_15_x_x
+  - `(03/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_004
+    - `STT_PT_Talk`:PT_TALK_TXT_25_20_x_x
+  - `(04/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_005
+    - `STT_PT_Talk`:PT_TALK_TXT_25_30_x_x
+  - `(05/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_006
+  - `(06/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_007
+    - `STT_PT_Talk`:PT_TALK_TXT_25_40_X_X
+  - `(07/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_008
+    - `STT_PT_Talk`:PT_TALK_TXT_25_50_X_X
+    - `STT_PT_Talk`:PT_TALK_TXT_25_53_X_X (Mishua joins the party!)
+    - `STT_PT_Talk`:PT_TALK_TXT_25_57_X_X (Zedra Cave Entered)
+  - `(08/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_011
+    - `STT_PT_Talk`:PT_TALK_TXT_25_60_X_X
+  - `(09/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_012
+    - `STT_PT_Talk`:PT_TALK_TXT_25_70_X_X
+    - `STT_PT_Talk`:PT_TALK_TXT_25_73_X_X (Seabreeze Cave)
+  - `(10/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_015
+    - `STT_PT_Talk`:PT_TALK_TXT_25_75_X_X
+  - `(11/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_016
+    - `STT_PT_Talk`:PT_TALK_TXT_PT_TALK_TXT_25_77_X_X
+  - `(12/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_017
+  - `(13/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_018
+  - `(14/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_019
+  - `(15/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_020
+  - `(16/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_021
+  - `(17/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_022
+  - `(18/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_023
+  - `(19/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_024
+  - `(20/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_025
+  - `(21/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_026
+    - `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_027 (Statue of Despair Defeated)
+  - `(22/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_028
+    - `STT_PT_Talk`:PT_TALK_TXT_25_80_X_X
+  - `(23/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_029
+    - `STT_PT_Talk`:PT_TALK_TXT_25_90_X_X
+  - `(24/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_030
+    - `STT_PT_Talk`:PT_TALK_TXT_25_91_X_X
+  - `(25/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_034
+    - `STT_PT_Talk`:PT_TALK_TXT_25_91_X_X
+  - `(26/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_035
+    - `STT_PT_Talk`:PT_TALK_TXT_25_91_X_X
+  - `(27/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_036
+    - `STT_PT_Talk`:PT_TALK_TXT_25_91_X_X
+  - `(28/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_037
+    - `STT_PT_Talk`:PT_TALK_TXT_25_130_X_X
+    - `STT_Syougou`:NAME_SYOUGOU_SCENARIO_2_04
+  - `(29/29)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_NIS5_39
 
 </details>
 
  ## (01-) Story of the Land of Overlapping Fates [Pendulum of Fate] {Main Story}
  Cutscenes
-  - eventTextCsS12Client.win32 (T. Gran Zedora Castle)
+  - `eventTextCsS12Client.win32` (T. Gran Zedora Castle)
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32 (T. Gran Zedora - Castle)
-  - eventTextIeR2GranBrigrServer.win32 (T. Gran Zedora - Bridge)
-  - eventTextIeR2GranTownrServer.win32 (T. Gran Zedora - Castle Town)
+  - `eventTextIeR2GranCastrServer.win32` (T. Gran Zedora - Castle)
+  - `eventTextIeR2GranBrigrServer.win32` (T. Gran Zedora - Bridge)
+  - `eventTextIeR2GranTownrServer.win32` (T. Gran Zedora - Castle Town)
 
 <details><summary>The Story So Far</summary>
 
   - `(01/)` SYSTXT_CAREER_STORY_SIN1_001
-    - STT_PT_Talk:PT_TALK_TXT_27_10_x_x
+    - `STT_PT_Talk`:PT_TALK_TXT_27_10_x_x
   - `(02/)` SYSTXT_CAREER_STORY_SIN1_002
-    - STT_PT_Talk:PT_TALK_TXT_27_20
-      - STT_PT_Talk:PT_TALK_TXT_27_20_melsr
-      - STT_PT_Talk:PT_TALK_TXT_27_20_serer
+    - `STT_PT_Talk`:PT_TALK_TXT_27_20
+      - `STT_PT_Talk`:PT_TALK_TXT_27_20_melsr
+      - `STT_PT_Talk`:PT_TALK_TXT_27_20_serer
 
   - `(03/)` SYSTXT_CAREER_STORY_SIN1_
-    - STT_PT_Talk:PT_TALK_TXT_
+    - `STT_PT_Talk`:PT_TALK_TXT_
   - `(04/)` SYSTXT_CAREER_STORY_SIN1_
-    - STT_PT_Talk:PT_TALK_TXT_
+    - `STT_PT_Talk`:PT_TALK_TXT_
   - `(05/)` SYSTXT_CAREER_STORY_SIN1_
-    - STT_PT_Talk:PT_TALK_TXT_
+    - `STT_PT_Talk`:PT_TALK_TXT_
   - `(06/)` SYSTXT_CAREER_STORY_SIN1_
-    - STT_PT_Talk:PT_TALK_TXT_
+    - `STT_PT_Talk`:PT_TALK_TXT_
   - `(07/)` SYSTXT_CAREER_STORY_SIN1_
-    - STT_PT_Talk:PT_TALK_TXT_
+    - `STT_PT_Talk`:PT_TALK_TXT_
   - `(08/)` SYSTXT_CAREER_STORY_SIN1_
-    - STT_PT_Talk:PT_TALK_TXT_
+    - `STT_PT_Talk`:PT_TALK_TXT_
   - `(09/)` SYSTXT_CAREER_STORY_SIN1_
-    - STT_PT_Talk:PT_TALK_TXT_
+    - `STT_PT_Talk`:PT_TALK_TXT_
   - `(10/)` SYSTXT_CAREER_STORY_SIN1_
-    - STT_PT_Talk:PT_TALK_TXT_
+    - `STT_PT_Talk`:PT_TALK_TXT_
   - `(11/)` SYSTXT_CAREER_STORY_SIN1_
-    - STT_PT_Talk:PT_TALK_TXT_
+    - `STT_PT_Talk`:PT_TALK_TXT_
   - `(12/)` SYSTXT_CAREER_STORY_SIN1_
-    - STT_PT_Talk:PT_TALK_TXT_
+    - `STT_PT_Talk`:PT_TALK_TXT_
 
 </details>
 
@@ -876,83 +876,83 @@
 
 <details><summary>The Story So Far</summary>
 
-    - STT_PT_Talk:PT_TALK_TXT_27_20
-      - STT_PT_Talk:PT_TALK_TXT_27_20_melsr
-      - STT_PT_Talk:PT_TALK_TXT_27_20_serer
+    - `STT_PT_Talk`:PT_TALK_TXT_27_20
+      - `STT_PT_Talk`:PT_TALK_TXT_27_20_melsr
+      - `STT_PT_Talk`:PT_TALK_TXT_27_20_serer
 
   - `(03/)` SYSTXT_CAREER_STORY_SIN1_
-    - STT_PT_Talk:PT_TALK_TXT_
+    - `STT_PT_Talk`:PT_TALK_TXT_
 
 </details>
 
 
  ## (231-235) Story of T. Celed [When Life & Death Overlap] {Main Story}
  Cutscenes
-  - eventTextCsS32Client.win32 (Introduction to T. Celed)
-  - eventTextCsMq20021Client.win32
-  - eventTextCsMq2002hClient.win32
-  - eventTextCsMq20022Client.win32
-  - eventTextCsMq20023Client.win32
-  - eventTextCsMq20024Client.win32
-  - eventTextCsMq20025Client.win32
+  - `eventTextCsS32Client.win32` (Introduction to T. Celed)
+  - `eventTextCsMq20021Client.win32`
+  - `eventTextCsMq2002hClient.win32`
+  - `eventTextCsMq20022Client.win32`
+  - `eventTextCsMq20023Client.win32`
+  - `eventTextCsMq20024Client.win32`
+  - `eventTextCsMq20025Client.win32`
 
  Dialog
-  - eventTextIeR4CeleTownfServer.win32
-  - eventTextIeR4CeleTownrServer.win32
+  - `eventTextIeR4CeleTownfServer.win32`
+  - `eventTextIeR4CeleTownrServer.win32`
 
  ## Story of T. Arahaghiro (236-240; Dawn of Arahaghiro)
  Cutscenes
-  - eventTextCsMq20031Client.win32
-  - eventTextCsMq20032Client.win32
-  - eventTextCsMq20033Client.win32
-  - eventTextCsMq20034Client.win32
-  - eventTextCsMq20035Client.win32
+  - `eventTextCsMq20031Client.win32`
+  - `eventTextCsMq20032Client.win32`
+  - `eventTextCsMq20033Client.win32`
+  - `eventTextCsMq20034Client.win32`
+  - `eventTextCsMq20035Client.win32`
 
  Dialog
-  - eventTextIeR5NasmEvtrServer.win32
-  - eventTextIeR5ArahTownrServer.win32
-  - eventTextIeR5ArahTownfServer.win32
+  - `eventTextIeR5NasmEvtrServer.win32`
+  - `eventTextIeR5ArahTownrServer.win32`
+  - `eventTextIeR5ArahTownfServer.win32`
 
  ## Assignment From Lushenda (241)
  Cutscenes
-  - eventTextCsMq200511To*Client.win32
+  - `eventTextCsMq200511To*Client.win32`
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32
+  - `eventTextIeR2GranCastrServer.win32`
 
  ## Queen Julia's Wish (258)
  Cutscenes
-  - eventTextCsMq20081Client.win32
+  - `eventTextCsMq20081Client.win32`
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32
-  - eventTextIeR2GranTownrServer.win32
+  - `eventTextIeR2GranCastrServer.win32`
+  - `eventTextIeR2GranTownrServer.win32`
 
 <details><summary>The Story So Far</summary>
 
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_008
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_008
 
 </details>
 
  ## Creeping Dark Footsteps (259)
  Cutscenes
-  - eventTextCsMq20061Client.win32
+  - `eventTextCsMq20061Client.win32`
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32
-  - eventTextIeR3WaldFldfServer.win32
-  - eventTextIeR3RonuFldfServer.win32
-  - eventTextIeR5DefeFldfServer.win32
+  - `eventTextIeR2GranCastrServer.win32`
+  - `eventTextIeR3WaldFldfServer.win32`
+  - `eventTextIeR3RonuFldfServer.win32`
+  - `eventTextIeR5DefeFldfServer.win32`
 
  ## Where's Toma? (260)
  Cutscenes
-  - eventTextCsMq20091Client.win32
+  - `eventTextCsMq20091Client.win32`
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32
-  - eventTextIeR5ArahTownrServer.win32
-  - eventTextIeR5DefeFldrServer.win32
-  - STT_PT_Talk:PT_TALK_TXT_27_30_436_30_*
+  - `eventTextIeR2GranCastrServer.win32`
+  - `eventTextIeR5ArahTownrServer.win32`
+  - `eventTextIeR5DefeFldrServer.win32`
+  - `STT_PT_Talk`:PT_TALK_TXT_27_30_436_30_*
 
  ## Secret Hot Spring Flower (261)
  Cutscenes
@@ -988,12 +988,12 @@
 
 ## Hero & Witch Finale (242-244; Story of T. Melsandy Village Epilogue)
  Cutscenes
- - eventTextCsAq20161Client.win32
- - eventTextCsAq20162Client.win32
- - eventTextCsAq20163Client.win32
+ - `eventTextCsAq20161Client.win32`
+ - `eventTextCsAq20162Client.win32`
+ - `eventTextCsAq20163Client.win32`
  Dialog
- - eventTextIeR3MelsTownfServer.win32
- - eventTextIeR3MelsTownrServer.win32
+ - `eventTextIeR3MelsTownfServer.win32`
+ - `eventTextIeR3MelsTownrServer.win32`
 
 </details>
 
@@ -1007,55 +1007,55 @@
   - TBD
 
  The Story So Far
-  - `(0/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_PT_Talk:
-  - STT_QuestListName:
-    - STT_QuestListDetail:
-      - STT_DaijinamonoItem: (Item description)
-      - STT_UIDouguSys: (Item usage)
-      - STT_PT_Talk:
-      - STT_Quest_ItemGet:
+  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:
+  - `STT_QuestListName`:
+    - `STT_QuestListDetail`:
+      - `STT_DaijinamonoItem`: (Item description)
+      - `STT_UIDouguSys`: (Item usage)
+      - `STT_PT_Talk`:
+      - `STT_Quest_ItemGet`:
         - (Collected some items)
         - (Collected all items)
 
  ## (001) Love & Trust Depository {Super Useful}
  Dialog
-  - eventTextSysQuestsServer.win32
+  - `eventTextSysQuestsServer.win32`
     - 43979
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_001_1
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_001_1_10_2
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_001_1
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_001_1_10_2
 
  ## (002) Welcome to the Adventurers' Tavern! {Super Useful}
  Dialog
-  - eventTextSysQuestsServer.win32
+  - `eventTextSysQuestsServer.win32`
     - 61924
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_007
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_007
 
 ## (003) Travel Concierge {Super Useful}
  Dialog
-  - eventTextSysQuestsServer.win32
+  - `eventTextSysQuestsServer.win32`
     - 48565
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_005_1
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_005_1_10
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_005_1
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_005_1_10
 
 ## (004) Put Your Feelings Into Flowers {Sub Story}
  Dialog
-  - eventTextIeE2AzurTownServer.win32 (Windy City Azlan)
+  - `eventTextIeE2AzurTownServer.win32` (Windy City Azlan)
 
  The Story So Far
-  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_008_1
-    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_FQ_008_1_*
+  - ``STT_QuestListName``:SYSTEXT_QUESTLIST_NAME_FQ_008_1
+    - ``STT_QuestListDetail``:SYSTEXT_QUESTLIST_NAME_FQ_008_1_*
       - 000,005,
       - 010
-        - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_008_1_10
-        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_KAZAOTONOYURI (Item description)
-        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_KAZAOTONOYURI (Item usage)
+        - ``STT_Quest_ItemGet``:SYSTEXT_GetItemText_Comp_FQ_008_1_10
+        - ``STT_DaijinamonoItem``:*_ID_ITEM_DAIJINAMONO_KAZAOTONOYURI (Item description)
+        - ``STT_UIDouguSys``:ID_TEXT_DAIJINAMONO_KAZAOTONOYURI (Item usage)
       - 020,030,040,200
 
  ## (005) Herbal Warrior & Rich Soil {Sub Story}
@@ -1063,148 +1063,148 @@
   - TBD
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_009
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_009
 
  ## (006) Washed-Up Love Letter {Sub Story}
  Dialog
-  - eventTextIeW2JureTownServer.win32
-  - eventTextIeW2MuzeFldnServer.win32 (Kyurarana Coast)
+  - `eventTextIeW2JureTownServer.win32`
+  - `eventTextIeW2MuzeFldnServer.win32` (Kyurarana Coast)
 
  The Story So Far
-   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_010_1
-   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_FQ_010_1_10
+   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_010_1
+   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_010_1_10
 
  ## (007) An Immature Old Man's Big Trick {Sub Story}
  Dialog
-  - eventTextIeD2GataTownServer.win32 (Mount Gatara)
-  - eventTextIeD2GataFldServer.win32 (Gatara Fields)
+  - `eventTextIeD2GataTownServer.win32` (Mount Gatara)
+  - `eventTextIeD2GataFldServer.win32` (Gatara Fields)
 
  The Story So Far
-   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_011_1
+   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_011_1
 
 
  ## (010) Actress In A Rugged Town
  Dialog
-  - eventTextIeO2GlenTownServer.win32
+  - `eventTextIeO2GlenTownServer.win32`
 
  The Story So Far
-   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_033_1
+   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_033_1
 
  ## (011) Spellbound By Equipment Sets {Sub Story}
  Dialog
-  - eventTextIeW2JureTownServer.win32
+  - `eventTextIeW2JureTownServer.win32`
 
  The Story So Far
-   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_034_1
+   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_034_1
 
  ## (014) Stubborn Craftsman's Son [Rumored Item Bag Workshop] {Super Useful}
  Dialog
-  - eventTextIeW2JureIdo1Server.win32 (Julet - Well)
+  - `eventTextIeW2JureIdo1Server.win32` (Julet - Well)
 
  The Story So Far
-   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_002_1
-   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_002_1_10_1
-   - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_002_1_10_2
-   - STT_Quest_ItemGet:SYSTEXT_GetItemText_BattleFin_KQ_002_1_10
-   - STT_Quest_PerticularReward:TEXT_QUESTPARTICULARREWARD_KQ_002_1
+   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_002_1
+   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_002_1_10_1
+   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_002_1_10_2
+   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_BattleFin_KQ_002_1_10
+   - `STT_Quest_PerticularReward`:TEXT_QUESTPARTICULARREWARD_KQ_002_1
 
 ## (016) Pit-A-Pat Steam Incident {Useful}
 
  Dialog
-  - eventTextIeE2AzurTownServer.win32:48794
-  - eventTextSysQuestsServer.win32:48432
+  - `eventTextIeE2AzurTownServer.win32:48794
+  - `eventTextSysQuestsServer.win32:48432`
 
  The Story So Far
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_KQ_024_1_XXX
+  - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_KQ_024_1_XXX
 
 ## (017) Ride On, Dolboard! {Super Useful}
 
  Cutscenes
-  - eventTextCsKq10251Client.win32
+  - `eventTextCsKq10251Client.win32`
 
  Dialog
-  - eventTextIeD2GataTownServer.win32 (Mount Gatara)
-  - eventTextIeD2GataFldServer.win32 (Gatara Fields)
+  - `eventTextIeD2GataTownServer.win32` (Mount Gatara)
+  - `eventTextIeD2GataFldServer.win32` (Gatara Fields)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_025_1
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_025_1
 
  ## (019) Medal Owner's Remorse {Super Useful}
 
  Cutscenes
-  - eventTextCsY11Client.win32 (Introduction to Mini Medal Mansion Owner, Golek)
+  - `eventTextCsY11Client.win32` (Introduction to Mini Medal Mansion Owner, Golek)
 
  Dialog
-  - eventTextIeG1RackTownServer.win32 (Mini Medal Mansion)
-  - eventTextIeP3KiraCampServer.win32 (Glitter Windmill Tower)
+  - `eventTextIeG1RackTownServer.win32` (Mini Medal Mansion)
+  - `eventTextIeP3KiraCampServer.win32` (Glitter Windmill Tower)
 
  The Story So Far
-   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_006_1
+   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_006_1
 
  ## (020) Super Sorting Technique [Teach Me! Miracle Sorting Technique] {Super Useful}
 
  Dialog
-  - eventTextIeG1RackTownServer.win32 (Luckland Island)
-  - eventTextIeE3KamiKitaServer.win32 (Royal City Kamiharmui - North)
-  - eventTextIeP3MegiTownServer.win32 (Megistris City - Upper)
-  - eventTextIeD3DoruTownServer.win32 (Dolworm Kingdom)
-  - eventTextIeW3VeriTownServer.win32 (Verinard Castle Town)
-  - eventTextIeW3BonrFldServer.win32 (Booner Rainforest)
+  - `eventTextIeG1RackTownServer.win32` (Luckland Island)
+  - `eventTextIeE3KamiKitaServer.win32` (Royal City Kamiharmui - North)
+  - `eventTextIeP3MegiTownServer.win32` (Megistris City - Upper)
+  - `eventTextIeD3DoruTownServer.win32` (Dolworm Kingdom)
+  - `eventTextIeW3VeriTownServer.win32` (Verinard Castle Town)
+  - `eventTextIeW3BonrFldServer.win32` (Booner Rainforest)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_008_1
-  - eventTextSysQuestsServer.win32:48317
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_008_1_30
-  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_AKAIKOBIN (Red Phial - item info)
-  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_AKAIKOBIN (Red Phial - item use)
-  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_WAKUTINNOHUKURO (Vaccine Bag - item info)
-  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_WAKUTINNOHUKURO (Vaccine Bag - item use)
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_008_1
+  - `eventTextSysQuestsServer.win32:48317
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_008_1_30
+  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_AKAIKOBIN (Red Phial - item info)
+  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_AKAIKOBIN (Red Phial - item use)
+  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_WAKUTINNOHUKURO (Vaccine Bag - item info)
+  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_WAKUTINNOHUKURO (Vaccine Bag - item use)
 
  ## (021) The Master of Fishing [Faraway Fishing Path] {Sub Story}
 
  Dialog
-  - eventTextIeG1RendPortServer.win32 (South Port Lendor)
+  - `eventTextIeG1RendPortServer.win32` (South Port Lendor)
 
  The Story So Far
-   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_112_1
+   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_112_1
 
  ## (025) Cook Around The Clock {Sub Story}
 
  Dialog
-  - eventTextIeO3GartCastServer.win32 (Gartlant Castle)
-  - STT_FishingSys (Fishing Dialog)
+  - `eventTextIeO3GartCastServer.win32` (Gartlant Castle)
+  - `STT_FishingSys` (Fishing Dialog)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_014_1
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_FQ_014_1_10
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_014_1
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_014_1_10
 
  ## (028) In Search of True Beauty {Sub Story}
  Cutscenes
   - TBD
 
  Dialog
-  - eventTextIeE3KamiCastServer.win32 (Kamiharmui Castle - Tea Room)
+  - `eventTextIeE3KamiCastServer.win32` (Kamiharmui Castle - Tea Room)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_017_1
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_017_1
 
 ## (030) Keymaster's Box [Keymasters' Challenges] {Super Useful}
  Dialog
-  - eventTextIeP3MegiCastServer.win32
+  - `eventTextIeP3MegiCastServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_020
-  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_NAZONOKOBAKO_*
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_020
+  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_NAZONOKOBAKO_*
 
  ## (033) I Love To Cook ♪
  Cutscenes
   - TBD
 
  Dialog
-  - eventTextIeE3KamiCastServer.win32 (Kamiharmui Castle - Kitchen)
+  - `eventTextIeE3KamiCastServer.win32` (Kamiharmui Castle - Kitchen)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_022_1
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_022_1
 
  ## (046) Oath Of The Red Sun {Useful}
  Cutscenes
@@ -1214,660 +1214,672 @@
   - TBD
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_043_1
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_043_1_10
-  - STT_Quest_PerticularReward:TEXT_QUESTPARTICULARREWARD_KQ_043_1
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_043_1
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_043_1_10
+  - `STT_Quest_PerticularReward`:TEXT_QUESTPARTICULARREWARD_KQ_043_1
 
  ## (050) Wandering Monster [Spirit Swordsman's Sorrow] {Sub Story}
  Cutscenes
-  - eventTextCsAq10111Client.win32
+  - `eventTextCsAq10111Client.win32`
 
  Dialog
-  - eventTextIeO2GlenCastServer.win32
+  - `eventTextIeO2GlenCastServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_1
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_011_1
 
  ## (051) The Past Revealed [Spirit Swordsman's Sorrow] {Sub Story}
  Cutscenes
-  - eventTextCsAq10112Client.win32
+  - `eventTextCsAq10112Client.win32`
 
  Dialog
-  - eventTextIeO2GlenCastServer.win32
-  - eventTextSysBookshelfsServer.win32 (Forgotten Library)
+  - `eventTextIeO2GlenCastServer.win32`
+  - `eventTextSysBookshelfsServer.win32` (Forgotten Library)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_2
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_011_2
 
  ## (052) Awakened Swordsman [Spirit Swordsman's Sorrow] {Sub Story}
  Cutscenes
-  - eventTextCsAq10113Client.win32
+  - `eventTextCsAq10113Client.win32`
 
  Dialog
-  - eventTextIeO2GlenCastServer.win32
+  - `eventTextIeO2GlenCastServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_3
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_AQ_011_3_10
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_011_3
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_AQ_011_3_10
 
  ## (053) The Standing Guardian [Spirit Swordsman's Sorrow] {Sub Story}
  Cutscenes
-  - eventTextCsAq10114Client.win32
+  - `eventTextCsAq10114Client.win32`
 
  Dialog
-  - eventTextIeO2GlenCastServer.win32
+  - `eventTextIeO2GlenCastServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_4
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_011_4
 
  ## (054) Passed-Down Proof [Spirit Swordsman's Sorrow] {Sub Story}
  Cutscenes
-  - eventTextCsAq10115Client.win32
+  - `eventTextCsAq10115Client.win32`
 
  Dialog
-  - eventTextIeO2GlenCastServer.win32
+  - `eventTextIeO2GlenCastServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_011_5
-  - STT_Syougou:NAME_SYOUGOU_QUEST_STORY_11
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_011_5
+  - `STT_Syougou`:NAME_SYOUGOU_QUEST_STORY_11
 
  ## (060) Cat Burglary Is No Good Meow [I Want To Forgive Meow] {Sub Story}
  Cutscenes
-  - eventTextCsAq10051Client.win32
+  - `eventTextCsAq10051Client.win32`
 
  Dialog
-  - eventTextIeW2JureTownServer.win32 (Julet)
-  - eventTextIeW2MuzeFldsServer.win32 (Muse Coast - Peddler Eban's wagon)
+  - `eventTextIeW2JureTownServer.win32` (Julet)
+  - `eventTextIeW2MuzeFldsServer.win32` (Muse Coast - Peddler Eban's wagon)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_005_1
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_005_1
 
  ## (076) Father & Son [Rumored Item Bag Workshop] {Super Useful}
 
  Dialog
-  - eventTextIeW2JureIdo1Server.win32 (Julet - Bolter's Bag Workshop)
-  - eventTextIeO3BadoFldServer.win32 (Budley Rock Zone - Cabin)
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_002_3_30 (Item obtained)
-  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_KODAIJYUUNOKAWA (Item description)
-  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_KODAIJYUUNOKAWA (Item usage)
+  - `eventTextIeW2JureIdo1Server.win32` (Julet - Bolter's Bag Workshop)
+  - `eventTextIeO3BadoFldServer.win32` (Budley Rock Zone - Cabin)
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_002_3_30 (Item obtained)
+  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_KODAIJYUUNOKAWA (Item description)
+  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_KODAIJYUUNOKAWA (Item usage)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_002_3
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_002_3
 
 ## (078) Floriography of Asters {Sub Story}
  Dialog
-  - eventTextIeW3VeriCastServer.win32 (Verinard Castle)
-  - eventTextIeW3VeriFldeServer.win32 (Verinard South - Daybreak Coast)
+  - `eventTextIeW3VeriCastServer.win32` (Verinard Castle)
+  - `eventTextIeW3VeriFldeServer.win32` (Verinard South - Daybreak Coast)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_021_1
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_FQ_021_1_10
-  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_SIONNOHANA
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_021_1
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_021_1_10
+  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_SIONNOHANA
 
 ## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
  Cutscenes
-  - eventTextCsAq10041Client.win32
+  - `eventTextCsAq10041Client.win32`
 
  Dialog
-  - eventTextIeW1LeenTownServer.win32
+  - `eventTextIeW1LeenTownServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_1
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_AQ_004_1_10
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_004_1
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_AQ_004_1_10
 
 ## (085) Forbidden Lullaby [Girl Detective Rubecca] {Sub Story}
  Cutscenes
-  - eventTextCsAq10042Client.win32
+  - `eventTextCsAq10042Client.win32`
 
  Dialog
-  - eventTextIeW1LeenTownServer.win32
-  - eventTextIeW2JureTownServer.win32
+  - `eventTextIeW1LeenTownServer.win32`
+  - `eventTextIeW2JureTownServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_2
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_004_2
 
 ## (086) A Girl Who Invokes Death [Girl Detective Rubecca] {Sub Story}
  Cutscenes
-  - eventTextCsAq10043Client.win32
+  - `eventTextCsAq10043Client.win32`
 
  Dialog
-  - eventTextIeW1LeenTownServer.win32
+  - `eventTextIeW1LeenTownServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_3
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_004_3
 
 ## (087) The End's Voice [Girl Detective Rubecca] {Sub Story}
  Cutscenes
-  - eventTextCsAq10044Client.win32
+  - `eventTextCsAq10044Client.win32`
 
  Dialog
-  - eventTextIeW1LeenTownServer.win32
-  - eventTextIeW1LaidFldServer.win32 (Prayer Inn)
+  - `eventTextIeW1LeenTownServer.win32`
+  - `eventTextIeW1LaidFldServer.win32` (Prayer Inn)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_4
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_AQ_004_4_30
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_004_4
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_AQ_004_4_30
 
 ## (088) Rubecca & Fiya [Girl Detective Rubecca] {Sub Story}
  Cutscenes
-  - eventTextCsAq10045Client.win32
+  - `eventTextCsAq10045Client.win32`
 
  Dialog
-  - eventTextIeW1LeenTownServer.win32
+  - `eventTextIeW1LeenTownServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_004_5
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_004_5
 
  ## (089) Snowy Mountain Search [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - eventTextCsAq10101Client.win32
+  - `eventTextCsAq10101Client.win32`
 
  Dialog
-  - eventTextIeO1RangTownServer.win32
+  - `eventTextIeO1RangTownServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_1
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_010_1
 
  ## (090) Village Sanctum [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - eventTextCsAq10102Client.win32
+  - `eventTextCsAq10102Client.win32`
 
  Dialog
-  - eventTextIeO1RangTownServer.win32
-  - eventTextIeD2EzslFldServer.win32 (Salt Miner's Hut)
+  - `eventTextIeO1RangTownServer.win32`
+  - `eventTextIeD2EzslFldServer.win32` (Salt Miner's Hut)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_2
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_010_2
 
  ## (091) Village King's Decision [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - eventTextCsAq10103Client.win32
+  - `eventTextCsAq10103Client.win32`
 
  Dialog
-  - eventTextIeO1RangTownServer.win32
-  - eventTextIeO1DazuBossServer.win32 (Daz Cavern - Large Cave)
+  - `eventTextIeO1RangTownServer.win32`
+  - `eventTextIeO1DazuBossServer.win32` (Daz Cavern - Large Cave)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_3
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_010_3
 
  ## (092) Battle's Curse [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - eventTextCsAq10104Client.win32
+  - `eventTextCsAq10104Client.win32`
 
  Dialog
-  - eventTextIeO1RangTownServer.win32
+  - `eventTextIeO1RangTownServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_4
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_010_4
 
  ## (093) Reaper's Judgment [Champion of Rangao Village] {Sub Story}
  Cutscenes
-  - eventTextCsAq10105Client.win32
+  - `eventTextCsAq10105Client.win32`
 
  Dialog
-  - eventTextIeO1RangTownServer.win32
+  - `eventTextIeO1RangTownServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_010_5
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_010_5
 
  ## (104) To Purchase A Plushie {Sub Story}
  Cutscenes
-  - eventTextCsFq10011Client.win32
+  - `eventTextCsFq10011Client.win32`
 
  Dialog
-  - eventTextIeO3GartCastServer.win32 (Gartlant Castle)
-  - eventTextIeP2OlfeFldeServer.win32 (Orphea Region East - Pipi's Inn)
+  - `eventTextIeO3GartCastServer.win32` (Gartlant Castle)
+  - `eventTextIeP2OlfeFldeServer.win32` (Orphea Region East - Pipi's Inn)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_001_1
-  - STT_DaijinamonoItem:NAME_ID_ITEM_DAIJINAMONO_TYOKOSINNUIGURUMI
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_001_1
+  - `STT_DaijinamonoItem`:NAME_ID_ITEM_DAIJINAMONO_TYOKOSINNUIGURUMI
 
  ## (106) King's Hunting [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - eventTextCsAq10121Client.win32
+  - `eventTextCsAq10121Client.win32`
 
  Dialog
-  - eventTextIeO3GartCastServer.win32
-  - eventTextIeO2ZamaFldServer.win32 (Zama Pass)
+  - `eventTextIeO3GartCastServer.win32`
+  - `eventTextIeO2ZamaFldServer.win32` (Zama Pass)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_1
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_AQ_012_1_20
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_012_1
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_AQ_012_1_20
 
  ## (107) Move Out! Rescue Party [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - eventTextCsAq10122Client.win32
+  - `eventTextCsAq10122Client.win32`
 
  Dialog
-  - eventTextIeO3GartCastServer.win32
+  - `eventTextIeO3GartCastServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_2
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_012_2
 
  ## (108) Who's The Traitor!? [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - eventTextCsAq10123Client.win32
+  - `eventTextCsAq10123Client.win32`
 
  Dialog
-  - eventTextIeO3GartCastServer.win32
+  - `eventTextIeO3GartCastServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_3
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_012_3
 
  ## (109) The Sword's Successor [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - eventTextCsAq10124Client.win32
+  - `eventTextCsAq10124Client.win32`
 
  Dialog
-  - eventTextIeO3GartCastServer.win32
-  - eventTextIeO3KigaFldServer.win32 (Gilzad Region - Pirate's Hideout - Entrance)
+  - `eventTextIeO3GartCastServer.win32`
+  - `eventTextIeO3KigaFldServer.win32` (Gilzad Region - Pirate's Hideout - Entrance)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_4
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_012_4
 
  ## (110) Princess, Fang, And Plushie [Gazbaran's Fang] {Sub Story}
  Cutscenes
-  - eventTextCsAq10125Client.win32
+  - `eventTextCsAq10125Client.win32`
 
  Dialog
-  - eventTextIeO3GartCastServer.win32
+  - `eventTextIeO3GartCastServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_AQ_012_5
-  - STT_Syougou:NAME_SYOUGOU_QUEST_STORY_12
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_012_5
+  - `STT_Syougou`:NAME_SYOUGOU_QUEST_STORY_12
 
  ## (134) An Old Ascetic's Trial [Warriors' Gate] {Job Quests}
  Cutscenes
-  - eventTextCsJq10011Client.win32
+  - `eventTextCsJq10011Client.win32`
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32
-  - eventTextIeO2BecoDungServer.win32
+  - `eventTextIeO2GlenTownServer.win32`
+  - `eventTextIeO2BecoDungServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_001
 
 ## (135) The Road To Carnage [Warriors' Gate] {Job Quests}
  Cutscenes
-  - eventTextCsJq10012Client.win32
+  - `eventTextCsJq10012Client.win32`
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32
-  - eventTextIeO2ViorGateServer.win32
+  - `eventTextIeO2GlenTownServer.win32`
+  - `eventTextIeO2ViorGateServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_001
 
 ## (136) Dark Boundaries [Warriors' Gate] {Job Quests}
  Cutscenes
-  - eventTextCsJq10013Client.win32
+  - `eventTextCsJq10013Client.win32`
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32
-  - eventTextIeO1NagaDungServer.win32
+  - `eventTextIeO2GlenTownServer.win32`
+  - `eventTextIeO1NagaDungServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_001
 
 ## (137) Strength's End [Warriors' Gate] {Job Quests}
  Cutscenes
-  - eventTextCsJq10014Client.win32
+  - `eventTextCsJq10014Client.win32`
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32
+  - `eventTextIeO2GlenTownServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_001
 
 ## (138) True Enemy [Warriors' Gate] {Job Quests}
  Cutscenes
-  - eventTextCsJq10015Client.win32
+  - `eventTextCsJq10015Client.win32`
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32
+  - `eventTextIeO2GlenTownServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_001
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_001
+
+## (139) An Incense Maker's Request [High Priest's Pick] {Job Quest}
+ Cutscenes
+  - `eventTextCsJq10021Client.win32`
+
+ Dialog
+  - `eventTextIeE2AzurTownServer.win32` (Windy City Azlan - Church)
+  - `eventTextSysBookshelfsServer.win32`:30077 (Windy City Azlan - Church - Bookshelf)
+  - `eventTextIeE2SuizFldServer.win32` (Suizen Marsh - Lamplight Tree)
+
+ The Story So Far
+  - ``STT_QuestListName``:SYSTEXT_QUESTLIST_NAME_JQ_002_1
 
  ## (164) Busyworking Battle Master! [Masked Battle Master] {Job Quest}
 
  Dialog
-  - eventTextIeG1RackColoServer.win32 (Luckland Island - Colosseum B1F)
+  - `eventTextIeG1RackColoServer.win32` (Luckland Island - Colosseum B1F)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_TQ_001_1
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_TQ_001_1_10
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_TQ_001_1
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_TQ_001_1_10
 
  ## (170) The Paladins' Principles [A True Paladin Is...] {Job Quest}
  Cutscenes
-  - eventTextCsTq10021Client.win32
+  - `eventTextCsTq10021Client.win32`
 
  Dialog
-  - eventTextIeO3GartCastServer.win32 (Gartlant Castle - Holy Knights' Office)
-  - eventTextSysWldogrcServer.win32 (Zama Pass - Love Statues - Sign)
+  - `eventTextIeO3GartCastServer.win32` (Gartlant Castle - Holy Knights' Office)
+  - `eventTextSysWldogrcServer.win32` (Zama Pass - Love Statues - Sign)
     - 26841
-  - eventTextIeO2ZamaFldServer.win32 (Zama Pass - After praying to Love Statues)
+  - `eventTextIeO2ZamaFldServer.win32` (Zama Pass - After praying to Love Statues)
     - 40536
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_TQ_002_1
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_TQ_002_1_10
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_TQ_002_1
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_TQ_002_1_10
 
  ## (188) The Gateway To Success For Sages [Sage & Fool] {Job Quest}
  Cutscenes
-  - eventTextCsTq10051Client.win32
+  - `eventTextCsTq10051Client.win32`
 
  Dialog
-  - eventTextIeD3DoruCastServer.win32 (Dolworm Crystal Palace 3F - Guardroom)
+  - `eventTextIeD3DoruCastServer.win32` (Dolworm Crystal Palace 3F - Guardroom)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_TQ_005_1
-  - STT_Quest_ItemGet:
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_TQ_005_1
+  - `STT_Quest_ItemGet`:
     - SYSTEXT_GetItemText_Mid_TQ_005_1_20 (Defeated some Fightgeists)
     - SYSTEXT_GetItemText_Comp_TQ_005_1_20 (Defeated all Fightgeists)
 
  ## (189) Zam ★ Lessons [Sage & Fool] {Job Quest}
  Cutscenes
-  - eventTextCsJq10111Client.win32
+  - `eventTextCsJq10111Client.win32`
 
  Dialog
-  - eventTextIeD3DoruCastServer.win32 (Dolworm Crystal Palace 2F - Laboratory)
+  - `eventTextIeD3DoruCastServer.win32` (Dolworm Crystal Palace 2F - Laboratory)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_011_1
-  - STT_Quest_ItemGet:
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_011_1
+  - `STT_Quest_ItemGet`:
     - SYSTEXT_GetItemText_Mid_JQ_011_1_10 (Defeated some Pickeerers)
     - SYSTEXT_GetItemText_Comp_JQ_011_1_10 (Defeated all Pickeerers)
 
  ## (190) A Friend's Future [Sage & Fool] {Job Quest}
  Cutscenes
-  - eventTextCsJq10112Client.win32
+  - `eventTextCsJq10112Client.win32`
 
  Dialog
-  - eventTextIeD3DoruCastServer.win32 (Dolworm Crystal Palace 2F - Laboratory)
+  - `eventTextIeD3DoruCastServer.win32` (Dolworm Crystal Palace 2F - Laboratory)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_011_2
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_011_2
 
  ## (191) A Friend's Future [Sage & Fool] {Job Quest}
  Cutscenes
-  - eventTextCsJq10113Client.win32
+  - `eventTextCsJq10113Client.win32`
 
  Dialog
-  - eventTextIeD3DoruCastServer.win32 (Dolworm Crystal Palace 2F - Laboratory)
+  - `eventTextIeD3DoruCastServer.win32` (Dolworm Crystal Palace 2F - Laboratory)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_JQ_011_3
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_011_3
 
  ## (200) Dancer's Desideration [Legendary Dancer's Revival] {Job Quest}
  Cutscenes
-  - eventTextCsTq30091Client.win32
+  - `eventTextCsTq30091Client.win32`
 
  Dialog
-  - eventTextIeO1LionGateServer.win32 (Lionsgate)
+  - `eventTextIeO1LionGateServer.win32` (Lionsgate)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_TQ_009_1
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_TQ_009_1_10
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_TQ_009_1
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_TQ_009_1_10
 
  ## (212) Goddess Will & Liberation [Level Cap Increase] {Super Useful}
  Cutscenes
-  - eventTextCsKq10223Client.win32 (Tsusukul Field)
-  - eventTextCsKq10224Client.win32 (Orphea)
+  - `eventTextCsKq10223Client.win32` (Tsusukul Field)
+  - `eventTextCsKq10224Client.win32` (Orphea)
 
  Dialog
-  - eventTextIeE1TuskFldServer.win32 (Tsusukul Field)
-  - eventTextIeP2OlfeTownServer.win32 (Orphea)
+  - `eventTextIeE1TuskFldServer.win32` (Tsusukul Field)
+  - `eventTextIeP2OlfeTownServer.win32` (Orphea)
 
  The Story So Far
-   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_HQ_001_1
+   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_HQ_001_1
 
 ## (213) Titus' Compass {Main Story}
 
  Dialog
-  - eventTextSysQuestsServer.win32 (Travel Concierge)
+  - `eventTextSysQuestsServer.win32` (Travel Concierge)
     - 74737-74751
 
  The Story So Far
-  - STT_CareerStoryVer2:SYSTXT_CAREER_STORY_xxxx_xxx
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_100_1
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_FQ_100_1_10
-  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_MUGENNOZIRYOKUSEKI
-  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_MUGENNOZIRYOKUSEKI
+  - `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_xxxx_xxx
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_100_1
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_100_1_10
+  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_MUGENNOZIRYOKUSEKI
+  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_MUGENNOZIRYOKUSEKI
 
 ## (216) Denny's Hat {Sub Story}
  Dialog
-  - eventTextIeR3MelsTownfServer.win32
-  - eventTextIeR3RonuFldfServer.win32 (F. Rhone Forest Belt)
-  - eventTextSysQuestsServer.win32:71980
+  - `eventTextIeR3MelsTownfServer.win32`
+  - `eventTextIeR3RonuFldfServer.win32` (F. Rhone Forest Belt)
+  - `eventTextSysQuestsServer.win32:71980
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_101
-  - STT_DaijinamonoItem:NAME_ID_ITEM_DAIJINAMONO_HINAIRIBOUSI
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_101
+  - `STT_DaijinamonoItem`:NAME_ID_ITEM_DAIJINAMONO_HINAIRIBOUSI
 
 ## (217) I Wanna Go To The Flower Field! {Sub Story}
 
  Dialog
-  - eventTextIeR4CeleCrchfServer.win32 (F. Celed - High Church)
-  - eventTextIeR4CeleFldfServer.win32 (F. Celedot Mountain Pass)
+  - `eventTextIeR4CeleCrchfServer.win32` (F. Celed - High Church)
+  - `eventTextIeR4CeleFldfServer.win32` (F. Celedot Mountain Pass)
 
  The Story So Far
 
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_102_1
-    - STT_QuestListDetail:
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_102_1
+    - `STT_QuestListDetail`:
       - SYSTEXT_QUESTLIST_NAME_FQ_102_1_000
       - SYSTEXT_QUESTLIST_NAME_FQ_102_1_005
       - SYSTEXT_QUESTLIST_NAME_FQ_102_1_010
       - SYSTEXT_QUESTLIST_NAME_FQ_102_1_020
-        - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_UWASANOMAMONONOSYASIN (Item description)
-        - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_UWASANOMAMONONOSYASIN (Item usage)
+        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_UWASANOMAMONONOSYASIN (Item description)
+        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_UWASANOMAMONONOSYASIN (Item usage)
       - SYSTEXT_QUESTLIST_NAME_FQ_102_1_200
 
  ## (219) Eat My Cuisine {Sub Story}
 
  Dialog
-  - eventTextIeR2GranCastfServer.win32 (F. Gran Zedora Castle - Kitchen)
-  - eventTextIeR2RovsFldfServer.win32 (F. Rovos Highlands - Salt Crystal Cave)
+  - `eventTextIeR2GranCastfServer.win32` (F. Gran Zedora Castle - Kitchen)
+  - `eventTextIeR2RovsFldfServer.win32` (F. Rovos Highlands - Salt Crystal Cave)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_104_1
-  - STT_Quest_ItemGet:
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_104_1
+  - `STT_Quest_ItemGet`:
     - SYSTEXT_GetItemText_Mid_FQ_104_1_10 (Collected some Sorcery Souls)
     - SYSTEXT_GetItemText_Comp_FQ_104_1_10 (Collected all Sorcery Souls)
-  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON (Item description)
-  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_MARYOKUNORENKON (Item usage)
-  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_SORUTOKWOTU (Item description)
-  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_SORUTOKWOTU (Item usage)
+  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON (Item description)
+  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_MARYOKUNORENKON (Item usage)
+  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_SORUTOKWOTU (Item description)
+  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_SORUTOKWOTU (Item usage)
 
 ## (220) A Friend's Request {Sub Story}
 
  Dialog
-  - eventTextIeR4CeleCrchfServer.win32 (F. Celed - High Church (2F))
-  - eventTextIeE3KamiKitaServer.win32 (Royal City Kamiharmui North - Woodworking Guild (3F))
+  - `eventTextIeR4CeleCrchfServer.win32` (F. Celed - High Church (2F))
+  - `eventTextIeE3KamiKitaServer.win32` (Royal City Kamiharmui North - Woodworking Guild (3F))
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_106_1
-    - STT_QuestListDetail:
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_106_1
+    - `STT_QuestListDetail`:
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_000
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_005
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_010
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_020
-        - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_FQ_106_1_10 (Collected Friend Fern)
-        - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_TOMOGARANONAE (Item description)
-        - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_TOMOGARANONAE (Item usage)
-        - STT_CommonItem:*_ID_ITEM_MATERIAL_UMANOFUN (Item description)
-        - STT_UIDouguSys:ID_TEXT_DOUGUBUKURO_USEABLE_USI_UMANOHUN_1 (Item usage)
-        - STT_UIDouguSys:ID_TEXT_DOUGUBUKURO_USEABLE_USI_UMANOHUN_2 (Item usage, cont'd)
+        - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_106_1_10 (Collected Friend Fern)
+        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_TOMOGARANONAE (Item description)
+        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_TOMOGARANONAE (Item usage)
+        - `STT_CommonItem`:*_ID_ITEM_MATERIAL_UMANOFUN (Item description)
+        - `STT_UIDouguSys`:ID_TEXT_DOUGUBUKURO_USEABLE_USI_UMANOHUN_1 (Item usage)
+        - `STT_UIDouguSys`:ID_TEXT_DOUGUBUKURO_USEABLE_USI_UMANOHUN_2 (Item usage, cont'd)
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_030
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_040
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_050
-        - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_KODOMOMUKENOMOKKOKYOHON (Item description)
-        - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_KODOMOMUKENOMOKKOKYOHON (Item usage)
+        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_KODOMOMUKENOMOKKOKYOHON (Item description)
+        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_KODOMOMUKENOMOKKOKYOHON (Item usage)
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_200
 
 ## (222) Woven Wish {Sub Story}
  Dialog
-  - eventTextIeR2GranBrigfServer.win32
-  - eventTextSysQuestsServer.win32:78525
+  - `eventTextIeR2GranBrigfServer.win32`
+  - `eventTextSysQuestsServer.win32:78525
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_FQ_108
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_108
 
 ## (226) At Fairy-Tale Town [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
-  - eventTextCsMq2001hClient.win32
-  - eventTextCsMq20011Client.win32
+  - `eventTextCsMq2001hClient.win32`
+  - `eventTextCsMq20011Client.win32`
 
  Dialog
-  - eventTextIeR3MelsTownrServer.win32
-  - eventTextIeR3SuisFldrServer.win32 (Melan Waterwheel)
+  - `eventTextIeR3MelsTownrServer.win32`
+  - `eventTextIeR3SuisFldrServer.win32` (Melan Waterwheel)
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_1
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Mid_MQ_001_1_10
-  - STT_PT_Talk:PT_TALK_TXT_27_20_392_x_x_x
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_001_1
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Mid_MQ_001_1_10
+  - `STT_PT_Talk`:PT_TALK_TXT_27_20_392_x_x_x
 
 ## (227) Chasing Rabbits [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
-  - eventTextCsMq20012Client.win32
-  - eventTextCsC22Client.win32 (Gate of Trials)
-  - eventTextIeR3GuruFldrServer.win32 (Rabbani Hole)
+  - `eventTextCsMq20012Client.win32`
+  - `eventTextCsC22Client.win32` (Gate of Trials)
+  - `eventTextIeR3GuruFldrServer.win32` (Rabbani Hole)
 
  Dialog
-  - eventTextIeR3MelsTownrServer.win32
+  - `eventTextIeR3MelsTownrServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_2
-  - STT_PT_Talk:PT_TALK_TXT_27_20_393_x_x_x
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_001_2
+  - `STT_PT_Talk`:PT_TALK_TXT_27_20_393_x_x_x
 
 ## (228) Sinful Hero [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
-  - eventTextCsMq20013Client.win32
+  - `eventTextCsMq20013Client.win32`
 
  Dialog
-  - eventTextIeR3MelsTownrServer.win32
+  - `eventTextIeR3MelsTownrServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_3
-  - STT_PT_Talk:PT_TALK_TXT_27_20_394_x_x_x
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_001_3
+  - `STT_PT_Talk`:PT_TALK_TXT_27_20_394_x_x_x
 
 ## (229) Witches & Chickens [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
-  - eventTextCsMq20014Client.win32
+  - `eventTextCsMq20014Client.win32`
 
  Dialog
-  - eventTextIeR3MelsTownrServer.win32
-  - eventTextIeR3RonuFldrServer.win32
+  - `eventTextIeR3MelsTownrServer.win32`
+  - `eventTextIeR3RonuFldrServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_4
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_001_4
 
 ## (230) Little Hero Zankrone [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
-  - eventTextCsMq20015Client.win32
+  - `eventTextCsMq20015Client.win32`
 
  Dialog
-  - eventTextIeR3MelsTownrServer.win32
+  - `eventTextIeR3MelsTownrServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_001_5
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_001_5
 
 ## (231) Words Buried In The Rubble [When Life & Death Overlap] {Main Story}
  Cutscenes
-  - eventTextCsS32Client.win32
-  - eventTextCsMq20021Client.win32 (T. Celed - Mayor's House)
+  - `eventTextCsS32Client.win32`
+  - `eventTextCsMq20021Client.win32` (T. Celed - Mayor's House)
 
  Dialog
-  - eventTextIeR4CeleTownrServer.win32
+  - `eventTextIeR4CeleTownrServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_1
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_MQ_002_1_10
-  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_KIRAKIRASITAHON (Item description)
-  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_KIRAKIRASITAHON (Item usage)
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_002_1
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_MQ_002_1_10
+  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_KIRAKIRASITAHON (Item description)
+  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_KIRAKIRASITAHON (Item usage)
 
 ## (232) Letter To Heaven [When Life & Death Overlap] {Main Story}
  Cutscenes
-  - eventTextCsMq2002hClient.win32 (Accepted quest, went downstairs)
-  - eventTextCsMq20022Client.win32
+  - `eventTextCsMq2002hClient.win32` (Accepted quest, went downstairs)
+  - `eventTextCsMq20022Client.win32`
 
  Dialog
-  - eventTextIeR4CeleTownrServer.win32
+  - `eventTextIeR4CeleTownrServer.win32`
 
 <details><summary>The Story So Far</summary>
 
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_2_000
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_2_005
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_2_010
-    - STT_PT_Talk:PT_TALK_TXT_27_20_398_10_*_*
-  - STT_DaijinamonoItem:*_ID_ITEM_DAIJINAMONO_RUKORIANOTEGAMI (Item description)
-  - STT_UIDouguSys:ID_TEXT_DAIJINAMONO_RUKORIANOTEGAMI (Item usage)
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_2_015
-    - STT_PT_Talk:
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_2_020
-    - STT_PT_Talk:
-  - STT_QuestListDetail:SYSTEXT_QUESTLIST_NAME_MQ_002_2_200
-    - STT_PT_Talk:
+  - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_000
+  - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_005
+  - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_010
+    - `STT_PT_Talk`:PT_TALK_TXT_27_20_398_10_*_*
+  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_RUKORIANOTEGAMI (Item description)
+  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_RUKORIANOTEGAMI (Item usage)
+  - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_015
+    - `STT_PT_Talk`:
+  - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_020
+    - `STT_PT_Talk`:
+  - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_200
+    - `STT_PT_Talk`:
 
 </details>
 
 ## (233) Glimpse Of The Scenery [When Life & Death Overlap] {Main Story}
  Cutscenes
-  - eventTextCsMq20023Client.win32
+  - `eventTextCsMq20023Client.win32`
 
  Dialog
-  - eventTextIeR4CeleTownrServer.win32
+  - `eventTextIeR4CeleTownrServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_3
-  - STT_QuestListDetail:
-    - STT_PT_Talk:
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_002_3
+  - `STT_QuestListDetail`:
+    - `STT_PT_Talk`:
 
 ## (234) Seeking Peace [When Life & Death Overlap] {Main Story}
  Cutscenes
-  - eventTextCsMq20024Client.win32
+  - `eventTextCsMq20024Client.win32`
 
  Dialog
-  - eventTextIeR4CeleTownrServer.win32
+  - `eventTextIeR4CeleTownrServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_4
-  - STT_QuestListDetail:
-    - STT_PT_Talk:
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_002_4
+  - `STT_QuestListDetail`:
+    - `STT_PT_Talk`:
 
 ## (235) Sole Connection [When Life & Death Overlap] {Main Story}
  Cutscenes
-  - eventTextCsMq20025Client.win32
+  - `eventTextCsMq20025Client.win32`
 
  Dialog
-  - eventTextIeR4CeleTownrServer.win32
+  - `eventTextIeR4CeleTownrServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_002_5
-  - STT_QuestListDetail:
-    - STT_PT_Talk:
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_002_5
+  - `STT_QuestListDetail`:
+    - `STT_PT_Talk`:
 
 ## (236) Mysterious Black Lump [Dawn of Arahaghiro] {Main Story}
  Cutscenes
-  - eventTextCsMq20031Client.win32
+  - `eventTextCsMq20031Client.win32`
 
  Dialog
-  - eventTextIeR5ArahTownrServer.win32
-  - eventTextIeR5NasmEvtrServer.win32
+  - `eventTextIeR5ArahTownrServer.win32`
+  - `eventTextIeR5NasmEvtrServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_003_1
-  - STT_PT_Talk:PT_TALK_TXT_27_20_402_x_x_x
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_003_1
+  - `STT_PT_Talk`:PT_TALK_TXT_27_20_402_x_x_x
 
 ## (242-244) Hero & Witch Finale [Story of T. Melsandy Village Epilogue]
  Cutscenes
-  - eventTextCsAq20161Client.win32
-  - eventTextCsAq20162Client.win32
-  - eventTextCsAq20163Client.win32
+  - `eventTextCsAq20161Client.win32`
+  - `eventTextCsAq20162Client.win32`
+  - `eventTextCsAq20163Client.win32`
 
  Dialog
-  - eventTextIeR3MelsTownfServer.win32
-  - eventTextIeR3MelsTownrServer.win32
+  - `eventTextIeR3MelsTownfServer.win32`
+  - `eventTextIeR3MelsTownrServer.win32`
 
  ## (248) The Frozen People [Desert Thirst Quencher]
  Cutscenes
@@ -1877,101 +1889,101 @@
   - TBD
 
  The Story So Far
-  - `(0/)` STT_CareerStoryVer2:SYSTXT_CAREER_STORY_
-    - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_xQ_xxx
-    - STT_PT_Talk:PT_TALK_TXT_
+  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_xQ_xxx
+    - `STT_PT_Talk`:PT_TALK_TXT_
 
 ## (256) Forbidden Box [Keymasters' Challenges] {Super Useful}
  Dialog
-  - eventTextIeP3MegiCastServer.win32
-  - eventTextIeR5ArahTownrServer.win32
+  - `eventTextIeP3MegiCastServer.win32`
+  - `eventTextIeR5ArahTownrServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_020
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_020
 
 ## (257) Wish For Legendary Armor {Super Useful}
  Dialog
-  - eventTextIeR2GranTownrServer.win32
-  - eventTextIeR5ArahTownrServer.win32
+  - `eventTextIeR2GranTownrServer.win32`
+  - `eventTextIeR5ArahTownrServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_KQ_139
-  - STT_Quest_ItemGet:SYSTEXT_GetItemText_Comp_KQ_139_1_20
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_139
+  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_139_1_20
 
 ## (258) Queen Julia's Wish {Main Story}
  Cutscenes
-  - eventTextCsMq20081Client.win32
+  - `eventTextCsMq20081Client.win32`
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32
-  - eventTextIeR2GranTownrServer.win32
+  - `eventTextIeR2GranCastrServer.win32`
+  - `eventTextIeR2GranTownrServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_008
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_008
 
 ## (259) Creeping Dark Footsteps {Main Story}
  Cutscenes
-  - eventTextCsMq20061Client.win32
+  - `eventTextCsMq20061Client.win32`
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32
-  - eventTextIeR3WaldFldfServer.win32
-  - eventTextIeR3RonuFldfServer.win32
-  - eventTextIeR5DefeFldfServer.win32
+  - `eventTextIeR2GranCastrServer.win32`
+  - `eventTextIeR3WaldFldfServer.win32`
+  - `eventTextIeR3RonuFldfServer.win32`
+  - `eventTextIeR5DefeFldfServer.win32`
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_006
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_006
 
 ## (260) Where's Toma? {Main Story}
  Cutscenes
-  - eventTextCsMq20091Client.win32
+  - `eventTextCsMq20091Client.win32`
 
  Dialog
-  - eventTextIeR2GranCastrServer.win32
-  - eventTextIeR5ArahTownrServer.win32
-  - eventTextIeR5DefeFldrServer.win32
-  - STT_PT_Talk:PT_TALK_TXT_27_30_436_30_*
+  - `eventTextIeR2GranCastrServer.win32`
+  - `eventTextIeR5ArahTownrServer.win32`
+  - `eventTextIeR5DefeFldrServer.win32`
+  - `STT_PT_Talk`:PT_TALK_TXT_27_30_436_30_*
 
  The Story So Far
-  - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_MQ_009
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_009
 
  ## (286) Like A Guiding Light [Level Cap Increase] {Super Useful}
  Cutscenes
   - TBD
 
  Dialog
-  - eventTextIeW3BonrFldServer.win32
+  - `eventTextIeW3BonrFldServer.win32`
 
  The Story So Far
-   - STT_QuestListName:SYSTEXT_QUESTLIST_NAME_HQ_001_2
+   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_HQ_001_2
 
 </details>
 
  ## Level Cap Increases
  Cutscenes
-  - eventTextCsKq10221Client.win32
-  - eventTextCsKq10222Client.win32
-  - eventTextCsKq10223Client.win32
-  - eventTextCsKq10224Client.win32
-  - eventTextCsKq10225Client.win32
+  - `eventTextCsKq10221Client.win32`
+  - `eventTextCsKq10222Client.win32`
+  - `eventTextCsKq10223Client.win32`
+  - `eventTextCsKq10224Client.win32`
+  - `eventTextCsKq10225Client.win32`
 
  Dialog
-  - eventTextIeE1TuskFldServer.win32
-  - eventTextIeP3LmonIdo1Server.win32
+  - `eventTextIeE1TuskFldServer.win32`
+  - `eventTextIeP3LmonIdo1Server.win32`
 
 <details><summary>Vocations</summary>
 
  ## Warrior (134-138; Warrior's Gate)
  Cutscenes
-  - eventTextCsJq10011Client.win32
-  - eventTextCsJq10012Client.win32
-  - eventTextCsJq10013Client.win32
-  - eventTextCsJq10014Client.win32
-  - eventTextCsJq10015Client.win32
+  - `eventTextCsJq10011Client.win32`
+  - `eventTextCsJq10012Client.win32`
+  - `eventTextCsJq10013Client.win32`
+  - `eventTextCsJq10014Client.win32`
+  - `eventTextCsJq10015Client.win32`
 
  Dialog
-  - eventTextIeO2GlenTownServer.win32
-  - eventTextIeO2BecoDungServer.win32
+  - `eventTextIeO2GlenTownServer.win32`
+  - `eventTextIeO2BecoDungServer.win32`
 
  ## Martial Artist (149-; Mighty Martial Artist's Footsteps)
   Cutscenes
@@ -1980,14 +1992,14 @@
 
  ## Battle Master (164-169; Mask of the Battle Master)
   Cutscenes
-   - eventTextCsJq10071Client.win32
-   - eventTextCsJq10072Client.win32
-   - eventTextCsJq10073Client.win32
-   - eventTextCsJq10074Client.win32
-   - eventTextCsJq10075Client.win32
+   - `eventTextCsJq10071Client.win32`
+   - `eventTextCsJq10072Client.win32`
+   - `eventTextCsJq10073Client.win32`
+   - `eventTextCsJq10074Client.win32`
+   - `eventTextCsJq10075Client.win32`
 
   Dialog
-   - eventTextIeG1RackColoServer.win32
+   - `eventTextIeG1RackColoServer.win32`
 
 </details>
 
@@ -2025,7 +2037,7 @@
     - Bottom = `B`
     - Left = `Y`
 
- ## STT_PT_Talk
+ ## `STT_PT_Talk`
   - PT_TALK_TXT_\*_**#**_\*
     - 1 = Maiyu
     - 2 = Hyuza
