@@ -64,11 +64,11 @@
 |062|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 61</sub>|<sub></sub>|<sub></sub>|
 |063|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 62</sub>|<sub></sub>|<sub></sub>|
 |064|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 63</sub>|<sub></sub>|<sub></sub>|
-|065|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|066|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|067|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|068|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|069|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
+|065|<sub>ニーベルの指輪を探せ！</sub>|<sub>Find Nibel's Ring!</sub>|<sub>Nibel</sub>|<sub>Windy City Azlan</sub>|<sub>Obtained the Green Key Emblem</sub>|<sub>(1) Butterfly Wing<br>(4) Green Eyes</sub>|<details><sub>1) At the Bird Monster Nest in Kirika Steppe, defeat Bird Monster Kuwatto, to obtain Nibel's Ring and Warrior Sigurd.<br>2) Give Nibel her ring.<br>3) Visit Fuura's room in the Lord's Mansion.</sub></details>|
+|066|<sub>ヴァルハラの戦士たち</sub>|<sub>Warriors Of Valhalla</sub>|<sub>Warrior Sigurd</sub>|<sub>Windy City Azlan<br>Lord's Mansion<br>Fuura's room</sub>|<sub>Cleared 065</sub>|<sub>(5) Eltona Daffodils<br>(4) Equable Emeralds</sub>|<details><sub>1) On Luckland Island, speak with Ada.<br>2) Give Ada a steel sword, to obtain Sage Thor.<br>3) Return to Fuura's room in the Lord's Mansion.</sub></details>|
+|067|<sub>復活の三賢人</sub>|<sub>3 Wise Men's Revival</sub>|<sub>Warrior Sigurd</sub>|<sub>Windy City Azlan<br>Lord's Mansion<br>Fuura's room</sub>|<sub>Cleared 066</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .<br>4) .</sub>|
+|068|<sub>ニブルヘイム・サガ</sub>|<sub>Nibelheim Saga</sub>|<sub>Warrior Sigurd</sub>|<sub>Windy City Azlan<br>Lord's Mansion<br>Fuura's room</sub>|<sub>Cleared 067</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .<br>4) .</sub>|
+|069|<sub>神々の黄昏</sub>|<sub>Twilight Of The Gods</sub>|<sub>Warrior Sigurd</sub>|<sub>Windy City Azlan<br>Lord's Mansion<br>Fuura's room</sub>|<sub>Cleared 068</sub>|<sub></sub>|<sub>1) .<br>2) .</sub>|
 |070|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |071|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
 |072|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
