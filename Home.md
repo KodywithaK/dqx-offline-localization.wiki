@@ -1011,12 +1011,12 @@
     - `STT_PT_Talk`:
   - `STT_QuestListName`:
     - `STT_QuestListDetail`:
-      - `STT_DaijinamonoItem`: (Item description)
-      - `STT_UIDouguSys`: (Item usage)
-      - `STT_PT_Talk`:
-      - `STT_Quest_ItemGet`:
-        - (Collected some items)
-        - (Collected all items)
+        - `STT_DaijinamonoItem`: (Item description)
+        - `STT_UIDouguSys`: (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
 
  ## (001) Love & Trust Depository {Super Useful}
  Dialog
@@ -1060,10 +1060,17 @@
 
  ## (005) Herbal Warrior & Rich Soil {Sub Story}
  Dialog
-  - TBD
+  - eventTextIeO2GlenTownServer.win32
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_009
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_FQ_009_1_000
+      - 005, 010
+      - 020
+        - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_009_1_10 (Collected item)
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_MADOHANDORO (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_MADOHANDORO (Item usage)
+      - 200
 
  ## (006) Washed-Up Love Letter {Sub Story}
  Dialog
@@ -1096,6 +1103,18 @@
 
  The Story So Far
    - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_034_1
+
+## (013) Show Me A Nostalgic Title! {Sub Story}
+ Dialog
+  - eventTextIeP2OlfeTownServer.win32
+
+ The Story So Far
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_036_1
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_FQ_036_1_*
+      - 000, 005
+      - 010
+        - `STT_Syougou`:NAME_SYOUGOU_ITEM_COUNT_03
+      - 200
 
  ## (014) Stubborn Craftsman's Son [Rumored Item Bag Workshop] {Super Useful}
  Dialog
@@ -1381,8 +1400,8 @@
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_004_5
-    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_AQ_004_5_000
-      - 005, 010
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_AQ_004_5_*
+      - 000, 005, 010
       - 020
         - `STT_EventMonsterName`:AQ_WED1_5
       - 030, 200
