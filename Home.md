@@ -1358,12 +1358,19 @@
   - `eventTextCsAq10044Client.win32`
 
  Dialog
-  - `eventTextIeW1LeenTownServer.win32`
+  - `eventTextIeW1LeenTownServer.win32` (Leen Village)
   - `eventTextIeW1LaidFldServer.win32` (Prayer Inn)
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_004_4
-  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_AQ_004_4_30
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_AQ_004_4_*
+      - 000, 005, 010, 020, 030
+      - 040
+        - `STT_BattleMonsterName`:ID_MONSTER_NAME_06801
+        - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_AQ_004_4_30
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_SINKANNOKAGITABA (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SINKANNOKAGITABA (Item usage)
+      - 200
 
 ## (088) Rubecca & Fiya [Girl Detective Rubecca] {Sub Story}
  Cutscenes
@@ -1374,6 +1381,11 @@
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_004_5
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_AQ_004_5_000
+      - 005, 010
+      - 020
+        - `STT_EventMonsterName`:AQ_WED1_5
+      - 030, 200
 
 ## (089) Snowy Mountain Search [Champion of Rangao Village] {Sub Story}
  Cutscenes
