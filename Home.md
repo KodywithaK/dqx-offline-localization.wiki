@@ -1729,6 +1729,21 @@
         - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_UWASANOMAMONONOSYASIN (Item usage)
       - SYSTEXT_QUESTLIST_NAME_FQ_102_1_200
 
+## (218) Desert People Like Meat? {Sub Story}
+ Dialog
+  - eventTextIeR5ArahTownfServer.win32 (F. Arahaghiro Kingdom (2F) - Dining Room)
+  - eventTextIeR3MelsTownfServer.win32 (F. Melsandy Village - Chief's House)
+
+ The Story So Far
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_103_1
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_FQ_103_1_*
+      - 000, 005, 010
+      - 020
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KOPENOHUWAHUWAPAN (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KOPENOHUWAHUWAPAN (Item usage)
+        - `STT_SystemQuest`:SYSTXT_QUEST_030[2-7]0 (Choose which Bronze Knife to give)
+      - 030, 200
+
  ## (219) Eat My Cuisine {Sub Story}
 
  Dialog
@@ -1770,6 +1785,21 @@
         - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_KODOMOMUKENOMOKKOKYOHON (Item description)
         - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_KODOMOMUKENOMOKKOKYOHON (Item usage)
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_200
+
+## (221) Fun-Famished Desert Dwellers {Sub Story}
+ Dialog
+  - eventTextIeR5ArahTownfServer.win32 (F. Arahaghiro Kingdom)
+  - eventTextIeL3CasiEntrServer.win32 (Luckland Island - Casino)
+
+ The Story So Far
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_107_1
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_FQ_107_1_*
+      - 000, 005, 010, 020
+      - 030
+        - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_107_1_30 (Collected the item)
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_MANEKINOREITEKI (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_MANEKINOREITEKI (Item usage)
+      - 040, 200
 
 ## (222) Woven Wish {Sub Story}
  Dialog
