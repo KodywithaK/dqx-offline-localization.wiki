@@ -236,26 +236,26 @@
 |234|<sub>安らぎを求めて</sub>|<sub>Seeking Peace</sub>|<sub>Mayor Burat</sub>|<sub>T. Celed</sub>|<sub>Cleared 233</sub>|<sub>Iridescent Orb</sub>|<sub>1) .<br>2) .<br>3) .</sub>|
 |235|<sub>たったひとつの絆</sub>|<sub>Sole Connection</sub>|<sub>Lucolia</sub>|<sub>T. Celed</sub>|<sub>Cleared 234</sub>|<sub>(5) Darkonium</sub>|<sub>1) In T. Celed's tavern, speak with Matal.<br>2) .<br>3) In T. Celed's Meeting Place, defeat ???.<br>4) Go to Alltrade Abbey's Chapel.</sub>|
 |236|<sub>ナゾの黒いかたまり</sub>|<sub>Mysterious Black Lump</sub>|<sub>???</sub>|<sub>T. Sunshade Cave,<br>T. Arahaghiro Kingdom</sub>|<sub>Reached T. Arahaghiro Kingdom</sub>|<sub>(1) Seed of Deftness</sub>|<details><sub>1) In T. Sunshade Cave, examine the pot and accept the quest.<br>2) In Arahaghiro Kingdom, in front of the Monster Arena, examine the pool to obtain the Oasis Water.<br>3) In T. Sunshade Cave, examine the pot and pour in the Oasis Water.</sub></details>|
-|237|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 236</sub>|<sub></sub>|<sub></sub>|
-|238|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 237</sub>|<sub></sub>|<sub></sub>|
-|239|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 238</sub>|<sub></sub>|<sub></sub>|
-|240|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 239</sub>|<sub></sub>|<sub></sub>|
-|241|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 230, 235, 240</sub>|<sub></sub>|<sub></sub>|
-|242|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 230</sub>|<sub></sub>|<sub></sub>|
-|243|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 242</sub>|<sub></sub>|<sub></sub>|
-|244|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 243</sub>|<sub></sub>|<sub></sub>|
-|245|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 220, 235</sub>|<sub></sub>|<sub></sub>|
-|246|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 245</sub>|<sub></sub>|<sub></sub>|
-|247|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 246</sub>|<sub></sub>|<sub></sub>|
+|237|<sub>わかめ国王のなげき</sub>|<sub>Kelp King's Grief</sub>|<sub>Minister Caboose</sub>|<sub>T. Arahaghiro Kingdom</sub>|<sub>Cleared 236</sub>|<sub>(1) Pretty Betsy</sub>|<details><sub>1) In T. Arahaghiro Kingdom's (2F) Council Room, speak with Minister Caboose.<br>2) In T. Monster Arena (B1F) holding cells, accept the King Kelp's request.<br>3) In T. Arahaghiro Region, defeat Hippo Kings to obtain the Golden Scepter.<br>4) Return the T. Monster Arena (B1F) holding cells, and give the King Kelp the Golden Scepter.<br>5) Go to T. Arahaghiro Kingdom's throne room.</sub></details>|
+|238|<sub>早く人間になりたいのぅ</sub>|<sub>I Can't Wait To Be Human</sub>|<sub>King Moonis</sub>|<sub>T. Arahaghiro Kingdom</sub>|<sub>Cleared 237</sub>|<sub>(1) Seed of Agility</sub>|<details><sub>1) In T. Jyra Jungle, go to Kudus Spring.<br>2) Report back to King Moonis.</sub></details>|
+|239|<sub>カレヴァン捜索願い</sub>|<sub>Missing Person: Kalevan</sub>|<sub>King Moonis</sub>|<sub>T. Arahaghiro Kingdom</sub>|<sub>Cleared 238</sub>|<sub>(3) Yellow Orbs</sub>|<sub>1) Go to T. Arahaghiro Kingdom's throne room.<br>2) At F. Murudo Mountain, speak with Seraphy.<br>3) .<br>4) .<br>5) Go to T. Arahaghiro Kingdom's throne room.</sub>|
+|240|<sub>家族のもとへ</sub>|<sub>Return To Your Family</sub>|<sub>King Moonis</sub>|<sub>T. Arahaghiro Kingdom</sub>|<sub>Cleared 239</sub>|<sub>(5) Faerie Fluff</sub>|<sub>1) At F. Murudo Mountain, speak with Seraphy.<br>2) .<br>3) Report back to King Moonis.</sub>|
+|241|<sub>ルシェンダからの課題</sub>|<sub>Assignment From Lushenda</sub>|<sub>Sage Lushenda</sub>|<sub>T. Gran Zedora Castle</sub>|<sub>Cleared 230, 235, 240</sub>|<sub>(1) Seed of Sorcery</sub>|<sub>1) .<br>2) .<br>3) .<br>4) Give Sage Lushenda the _.</sub>|
+|242|<sub>物語は動きだす</sub>|<sub>The Story Gets Going</sub>|<sub>Panino</sub>|<sub>F. Melsandy Village</sub>|<sub>Cleared 230</sub>|<sub>(1) Seed of Agility</sub>|<sub>1) .<br>2) Report back to Panino.</sub>|
+|243|<sub>魔女は高らかに笑う</sub>|<sub>The Witch Laughs Loudly</sub>|<sub>Panino</sub>|<sub>F. Melsandy Village</sub>|<sub>Cleared 242</sub>|<sub>(1) Pretty Betsy</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) Report back to Panino.</sub>|
+|244|<sub>英雄はすべてを救う</sub>|<sub>A Hero Saves All</sub>|<sub>Panino</sub>|<sub>F. Melsandy Village</sub>|<sub>Cleared 243</sub>|<sub>(1) Skill Panel - Silver</sub>|<details><sub>1) In T. Melsandy Village, give Airi Panpanino's Notebook.<br>2) Speak with Panino.<br>3) In F. Banquet Hall, defeat Witch Gretzel.<br>4) Speak with Panino.<br>5) Speak with Airi.<br>6) Report back to Panino.</sub></details>|
+|245|<sub>あやかしの調べ</sub>|<sub>Shipwrecked Soul's Sound</sub>|<sub>Liselotte</sub>|<sub>F. Celed</sub>|<sub>Cleared 220, 235</sub>|<sub>(1) Seed of Life</sub>|<sub>1) At night in Rinjahar Coast, obtain the _.<br>2) Give Liselotte the _.<br>3) In F. Celedot Mountain Pass, enter Beryl Den.<br>4) In F. Celed's High Church, speak with Liselotte.</sub>|
+|246|<sub>途切れた旋律</sub>|<sub>Broken Melody</sub>|<sub>Liselotte</sub>|<sub>F. Celed</sub>|<sub>Cleared 245</sub>|<sub>(2) Blue Orbs</sub>|<sub>1) In F. Celed's High Church, speak with Liselotte.<br>2) .<br>3) .<br>4) .<br>5) In F. Celed's High Church, speak with Liselotte.</sub>|
+|247|<sub>明日へのコーダ</sub>|<sub>Coda To Tomorrow</sub>|<sub>Liselotte</sub>|<sub>F. Celed</sub>|<sub>Cleared 246</sub>|<sub>(1) Skill Panel - Silver</sub>|<sub>1) .<br>2) .<br>3) .<br>4) Speak with Liselotte.<br>5) .</sub>|
 |248|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 240</sub>|<sub></sub>|<sub></sub>|
 |249|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 248</sub>|<sub></sub>|<sub></sub>|
 |250|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 249</sub>|<sub></sub>|<sub></sub>|
 |251|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 241</sub>|<sub></sub>|<sub></sub>|
-|252|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Job LVL≥50,<br>Reached T. Alltrades Abbey</sub>|<sub></sub>|<sub></sub>|
-|253|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Job LVL≥60,<br>Cleared 252</sub>|<sub></sub>|<sub></sub>|
-|254|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Job LVL≥70,<br>Cleared 253</sub>|<sub></sub>|<sub></sub>|
-|255|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Job LVL≥80,<br>Cleared 254</sub>|<sub></sub>|<sub></sub>|
-|256|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 030,<br>Reached T. Arahaghiro Kingdom</sub>|<sub></sub>|<sub></sub>|
+|252|<sub>マスターの特別レッスン</sub>|<sub>Master's Special Lesson</sub>|<sub>Skill Master</sub>|<sub>T. Alltrades Abbey</sub>|<sub>Reached lvl50+ in any job,<br>Reached T. Alltrades Abbey</sub>|<sub></sub>|<sub>1) Speak with _, to defeat the _.<br>2) Report back to the Skill Master.</sub>|
+|253|<sub>マスターの悩みの種</sub>|<sub>Master's Source Of Worry</sub>|<sub>Skill Master</sub>|<sub>T. Alltrades Abbey</sub>|<sub>Reached lvl60+ in any job,<br>Cleared 252</sub>|<sub></sub>|<sub>1) Speak with _, to defeat the _.<br>2) Report back to the Skill Master.</sub>|
+|254|<sub>マスターの一番弟子</sub>|<sub>Master's Top Disciple</sub>|<sub>Skill Master</sub>|<sub>T. Alltrades Abbey</sub>|<sub>Reached lvl70+ in any job,<br>Cleared 253</sub>|<sub></sub>|<sub>1) Speak with _, to defeat the _.<br>2) Report back to the Skill Master.</sub>|
+|255|<sub>マスターからの最終試練</sub>|<sub>Master's Final Trial</sub>|<sub>Skill Master</sub>|<sub>T. Alltrades Abbey</sub>|<sub>Reached lvl80+ in any job,<br>Cleared 254</sub>|<sub></sub>|<sub>1) Speak with _, to defeat the _.<br>2) .<br>3) Report back to the Skill Master.</sub>|
+|256|<sub>開かずの小箱</sub>|<sub>Forbidden Box</sub>|<sub>Grane</sub>|<sub>T. Arahaghiro Kingdom</sub>|<sub>Cleared 030,<br>Reached T. Arahaghiro Kingdom</sub>|<sub>Great Thief's Key</sub>|<sub>1) In Megistris Castle (3F), speak with Nejiro.<br>2) In T. Jyra Jungle, defeat _.<br>3) Speak with Nejiro.<br>4) Report back to Grane.</sub>|
 |257|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 256,<br>Reached T. Gran Zedora Kingdom</sub>|<sub></sub>|<sub></sub>|
 |258|<sub>ユリア妃の願い</sub>|<sub>Queen Julia's Wish</sub>|<sub>Queen Julia</sub>|<sub>T. Gran Zedora Castle</sub>|<sub>Cleared 241</sub>|<sub>(5) Faerie Fluff<br>Brave Gift White {Anlucia's Outfit}</sub>|<details><sub>1) In T. Gran Zedora Kingdom, go to the armor shop and talk to Renken.<br>2) Obtain 10 Golden Moonlight Threads by defeating Hellbound Hair-Raisers.<br>3) Give Renken the Golden Moonlight Thread.<br>4) Report to Queen Julia.<br>5) Go to the Royal Tomb in T. Reviewle Highway North.<br>6) Report to Queen Julia.</sub></details>|
 |259|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 258</sub>|<sub></sub>|<sub></sub>|
@@ -271,19 +271,19 @@
 |269|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 252, 268</sub>|<sub></sub>|<sub>1) .<br>2) .</sub>|
 |270|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 261, 263, 264, 265, 268</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .</sub>|
 |271|<sub>弟への贈り物</sub>|<sub>Gift For A Little Brother</sub>|<sub>Mishua</sub>|<sub>F. Melsandy Village</sub>|<sub>Cleared 270</sub>|<sub>(1) Dragon Charm<br>Mishua's Clothes Set {Anlucia's Outfit}</sub>|<details><sub>1) In F. Wald Headwaters, obtain 10 Soft Clays by defeating Mud Mannequins.<br>2) Give Mishua the Soft Clay.<br>3) Talk to Raska.<br>4) In T. Gran Zedora Castle (3F), enter the Western Tower Bedroom and obtain a photo of Anlucia.<br>5) Give Raska the photo of Anlucia.<br>6) Report to Mishua.</sub></details>|
-|272|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 270</sub>|<sub></sub>|<sub></sub>|
-|273|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 272</sub>|<sub></sub>|<sub></sub>|
-|274|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 272</sub>|<sub></sub>|<sub></sub>|
-|275|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 272</sub>|<sub></sub>|<sub></sub>|
-|276|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 274</sub>|<sub></sub>|<sub></sub>|
-|277|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 275</sub>|<sub></sub>|<sub></sub>|
-|278|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 273</sub>|<sub></sub>|<sub></sub>|
-|279|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|
-|280|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>In T. Ethene Village Underground, meet with Galapagod.</sub>|<sub>(2) Green Orb</sub>|<sub>1) .<br>2) .</sub>|
-|281|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 280</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .</sub>|
-|282|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 281</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .<br>4) .</sub>|
-|283|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 219, 282</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .</sub>|
-|284|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 283</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .</sub>|
-|285|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 284</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .<br>4) .</sub>|
-|286|<sub></sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 212</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .<br>7) .</sub>|
+|272|<sub>集結！　叡智の冠</sub>|<sub>Gathering! Wisdom Crown</sub>|<sub></sub>|<sub></sub>|<sub>Cleared 270</sub>|<sub></sub>|<sub></sub>|
+|273|<sub>真偽</sub>|<sub>True Or False</sub>|<sub></sub>|<sub></sub>|<sub>Cleared 272</sub>|<sub></sub>|<sub></sub>|
+|274|<sub>守護</sub>|<sub>Safeguard</sub>|<sub></sub>|<sub></sub>|<sub>Cleared 272</sub>|<sub></sub>|<sub></sub>|
+|275|<sub>闘志</sub>|<sub>Fighting Spirit</sub>|<sub></sub>|<sub></sub>|<sub>Cleared 272</sub>|<sub></sub>|<sub></sub>|
+|276|<sub>砂漠の秘宝</sub>|<sub>Desert Treasure</sub>|<sub>King Moonis</sub>|<sub>T. Arahaghiro Kingdom</sub>|<sub>Cleared 274</sub>|<sub>(5) Spellbound Boughs</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .<br>7) Report back to King Moonis.</sub>|
+|277|<sub>死闘！　山奥の秘湯</sub>|<sub>Life Or Death! Mountain Hot Springs</sub>|<sub></sub>|<sub>T. Melan Waterwheel</sub>|<sub>Cleared 275</sub>|<sub>(1) Seed of Defense</sub>|<sub>1) .<br>2) .<br>3) At T. Melan Waterwheel, enter to the cabin.</sub>|
+|278|<sub>祈りの時は来たりて</sub>|<sub>Time For Prayer Has Come</sub>|<sub></sub>|<sub>T. Alltrades Abbey</sub>|<sub>Cleared 273</sub>|<sub></sub>|<sub></sub>|
+|279|<sub>飛竜の巣へ</sub>|<sub>To Dragon Nest</sub>|<sub>Sage Lushenda</sub>|<sub>T. Gran Zedora Castle</sub>|<sub></sub>|<sub>(1) Iridescent Orb</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .<br>7) .</sub>|
+|280|<sub>迷惑料を払いやがれ！</sub>|<sub>Pay Me For My Trouble!</sub>|<sub></sub>|<sub></sub>|<sub>In T. Ethene Village Underground, meet with Galapagod.</sub>|<sub>(2) Green Orb</sub>|<sub>1) .<br>2) .</sub>|
+|281|<sub>リリオルを探せ！</sub>|<sub>Find Lyriol!</sub>|<sub></sub>|<sub></sub>|<sub>Cleared 280</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .</sub>|
+|282|<sub>過去からの贈り物</sub>|<sub>Gift From The Past</sub>|<sub></sub>|<sub></sub>|<sub>Cleared 281</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .<br>4) .</sub>|
+|283|<sub>生きていた男</sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 219, 282</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .</sub>|
+|284|<sub>希望となった男</sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 283</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .</sub>|
+|285|<sub>真実に気づいた男</sub>|<sub></sub>|<sub></sub>|<sub></sub>|<sub>Cleared 284</sub>|<sub></sub>|<sub>1) .<br>2) .<br>3) .<br>4) .</sub>|
+|286|<sub>光導くがごとく</sub>|<sub>Like A Guiding Light</sub>|<sub></sub>|<sub>Booner Rainforest<br>Jungle Camp<br>Wena Islands</sub>|<sub>Cleared 212,<br>Visited F. Cocolata Beach,<br>Reached lvl65+ in any job</sub>|<sub>Maximum job level increases to lvl99.</sub>|<sub>1) .<br>2) .<br>3) .<br>4) .<br>5) .<br>6) .<br>7) .</sub>|
 |287|<sub>当選！夢のルーラストーン</sub>|<sub>Winner! Dream Zoomstone</sub>|<sub>Lynx</sub>|<sub>T. Gran Zedora Kingdom</sub>|<sub>Version 2 Post-Game</sub>|<sub>Zoom Booster</sub>|<details><sub>1) In Celedot Mountain Pass at night, obtain the Lunar Zoombloom.<br>2) Give Lynx the Lunar Zoombloom.<br>3) Defeat the Big Bang Boulder that appears upon usage.</sub></details>|
