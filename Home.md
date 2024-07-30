@@ -1948,12 +1948,107 @@
   - `eventTextCsMq20031Client.win32`
 
  Dialog
-  - `eventTextIeR5ArahTownrServer.win32`
-  - `eventTextIeR5NasmEvtrServer.win32`
+  - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
+  - `eventTextIeR5NasmEvtrServer.win32` (T. Naseem Cave)
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_003_1
   - `STT_PT_Talk`:PT_TALK_TXT_27_20_402_x_x_x
+
+## (237) Kelp King's Grief [Dawn of Arahaghiro] {Main Story}
+ Cutscenes
+  - `eventTextCsMq20032Client.win32`
+
+ Dialog
+  - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
+
+ The Story So Far
+  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:
+  - `STT_QuestListName`:
+    - `STT_QuestListDetail`:
+        - `STT_DaijinamonoItem`: (Item description)
+        - `STT_UIDouguSys`: (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
+
+## (238) I Can't Wait To Be Human [Dawn of Arahaghiro] {Main Story}
+ Cutscenes
+  - `eventTextCsMq20033Client.win32`
+
+ Dialog
+  - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
+
+ The Story So Far
+  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:
+  - `STT_QuestListName`:
+    - `STT_QuestListDetail`:
+        - `STT_DaijinamonoItem`: (Item description)
+        - `STT_UIDouguSys`: (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
+
+## (239) Missing Person: Kalevan [Dawn of Arahaghiro] {Main Story}
+ Cutscenes
+  - `eventTextCsMq20034Client.win32`
+
+ Dialog
+  - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
+
+ The Story So Far
+  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:
+  - `STT_QuestListName`:
+    - `STT_QuestListDetail`:
+        - `STT_DaijinamonoItem`: (Item description)
+        - `STT_UIDouguSys`: (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
+
+## (240) Return To Your Family [Dawn of Arahaghiro] {Main Story}
+ Cutscenes
+  - `eventTextCsMq20035Client.win32`
+
+ Dialog
+  - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
+
+ The Story So Far
+  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:
+  - `STT_QuestListName`:
+    - `STT_QuestListDetail`:
+        - `STT_DaijinamonoItem`: (Item description)
+        - `STT_UIDouguSys`: (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
+
+## (241) Template
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+ The Story So Far
+  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+    - `STT_PT_Talk`:
+  - `STT_QuestListName`:
+    - `STT_QuestListDetail`:
+        - `STT_DaijinamonoItem`: (Item description)
+        - `STT_UIDouguSys`: (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
 
 ## (242-244) Hero & Witch Finale [Story of T. Melsandy Village Epilogue]
  Cutscenes
