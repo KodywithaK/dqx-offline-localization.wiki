@@ -1820,8 +1820,30 @@
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_001_1
-  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Mid_MQ_001_1_10
-  - `STT_PT_Talk`:PT_TALK_TXT_27_20_392_x_x_x
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_001_1_*
+      - 000, 005
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_x_x_melsr
+      - 010
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_392_10_x_x
+        - `STT_Quest_ItemGet`:
+          - SYSTEXT_GetItemText_Mid_MQ_001_1_10 (Collected some items)
+          - SYSTEXT_GetItemText_Comp_MQ_001_1_10 (Collected all items)
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_MERUSANKOMUGI (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_MERUSANKOMUGI (Item usage)
+      - 020
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_392_20_x_x
+      - 030
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_392_30_x_x
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_MERUSANKOMUGIKO (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_MERUSANKOMUGIKO (Item usage)
+      - 040
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_392_40_x_x
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_PANNOKAGO (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_PANNOKAGO (Item usage)
+      - 050
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_392_50_x_x
+      - 200
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_392_200_x_x
 
 ## (227) Chasing Rabbits [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
