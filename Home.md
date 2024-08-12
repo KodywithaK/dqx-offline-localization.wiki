@@ -1856,7 +1856,18 @@
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_001_2
-  - `STT_PT_Talk`:PT_TALK_TXT_27_20_393_x_x_x
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_001_2_*
+      - 000, 005
+      - 010
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_393_10_x_x
+      - 013
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_393_13_x_x
+      - 020
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_393_20_x_x
+      - 030
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_393_30_x_x
+      - 200
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_393_200_x_x
 
 ## (228) Sinful Hero [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
