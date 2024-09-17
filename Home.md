@@ -1994,18 +1994,22 @@
 
  Dialog
   - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
+  - `eventTextIeR5ArahColsrServer.win32` (T. Monster Arena - B1F)
 
  The Story So Far
-  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
-    - `STT_PT_Talk`:
-  - `STT_QuestListName`:
-    - `STT_QuestListDetail`:
-        - `STT_DaijinamonoItem`: (Item description)
-        - `STT_UIDouguSys`: (Item usage)
-        - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`:
-          - (Collected some items)
-          - (Collected all items)
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_003_2
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_003_2_*
+      - 000,005,010
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_403_10_x_x
+        - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_MQ_003_2_10
+        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_OUGONNOOUSYAKU (Item description)
+        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_OUGONNOOUSYAKU (Item usage)
+      - 020
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_403_20_x_x
+      - 030
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_403_30_x_x
+      - 200
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_403_200_x_x
 
 ## (238) I Can't Wait To Be Human [Dawn of Arahaghiro] {Main Story}
  Cutscenes
