@@ -2019,16 +2019,16 @@
   - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
 
  The Story So Far
-  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
-    - `STT_PT_Talk`:
-  - `STT_QuestListName`:
-    - `STT_QuestListDetail`:
-        - `STT_DaijinamonoItem`: (Item description)
-        - `STT_UIDouguSys`: (Item usage)
-        - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`:
-          - (Collected some items)
-          - (Collected all items)
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_003_2
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_003_3_*
+      - 000, 005, 010
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_404_10_x_x
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_21_x (King Moonis)
+        - `STT_PT_InOut`:STT_PT_INOUT_GUEST_MUNISU_KING (Leaving Arahaghiro Region)
+      - 020
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_404_20_x_x
+      - 200
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_404_200_x_x
 
 ## (239) Missing Person: Kalevan [Dawn of Arahaghiro] {Main Story}
  Cutscenes
@@ -2261,6 +2261,7 @@
     - 4 = Duston
     - 5 = Raguas
     - 6 = Anlucia
+    - 21 = King Moonis
 
 > [!NOTE]
 > Special Event Placeholders
