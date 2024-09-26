@@ -2036,18 +2036,23 @@
 
  Dialog
   - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
+  - `eventTextSysWldrencServer.win32`:76385 (F. Naseem Cave)
 
  The Story So Far
-  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
-    - `STT_PT_Talk`:
-  - `STT_QuestListName`:
-    - `STT_QuestListDetail`:
-        - `STT_DaijinamonoItem`: (Item description)
-        - `STT_UIDouguSys`: (Item usage)
-        - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`:
-          - (Collected some items)
-          - (Collected all items)
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_003_4
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_003_4_*
+      - 000, 005, 010
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_405_10_x_x
+      - 020
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_405_20_x_x
+      - 030
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_405_30_x_x
+      - 040
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_405_40_x_x
+        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_GINNOKAMEO (Item description)
+        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_GINNOKAMEO (Item usage)
+      - 200
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_405_200_x_x
 
 ## (240) Return To Your Family [Dawn of Arahaghiro] {Main Story}
  Cutscenes
