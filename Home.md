@@ -2104,17 +2104,27 @@
   - `eventTextIeR3MelsTownfServer.win32`
   - `eventTextIeR3MelsTownrServer.win32`
 
- ## (248) Frozen Folk [Desert Thirst Quencher]
+## (248) Frozen Folk [Desert Thirst Quencher]
  Cutscenes
-  - TBD
+  - `eventTextCsAq20181Client.win32`
 
  Dialog
-  - TBD
+  - `eventTextIeR5ArahTownfServer.win32` (F. Arahaghiro Kingdom)
+  - `eventTextIeR3RonuFldfServer.win32` (F. Rhone Forest)
 
  The Story So Far
-  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
-    - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_xQ_xxx
-    - `STT_PT_Talk`:PT_TALK_TXT_
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_018_1
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_AQ_018_1_*
+      - 000, 005, 010
+      - 020
+        - `STT_Quest_ItemGet`:
+          - SYSTEXT_GetItemText_Comp_AQ_018_1_10 (Collected some items)
+          - SYSTEXT_GetItemText_BattleFin_AQ_018_1_10 (Collected all items)
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_RONUNINZIN (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_RONUNINZIN (Item usage)
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_SARYUUKOTU (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SARYUUKOTU (Item usage)
+      - 200
 
 ## (256) Forbidden Box [Keymasters' Challenges] {Super Useful}
  Dialog
