@@ -2062,16 +2062,18 @@
   - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
 
  The Story So Far
-  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
-    - `STT_PT_Talk`:
-  - `STT_QuestListName`:
-    - `STT_QuestListDetail`:
-        - `STT_DaijinamonoItem`: (Item description)
-        - `STT_UIDouguSys`: (Item usage)
-        - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`:
-          - (Collected some items)
-          - (Collected all items)
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_003_5
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_003_5_*
+      - 000, 005, 010
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_406_10_x_x
+      - 020
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_406_20_x_x
+      - 030
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_406_30_x_x
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_SERAFINOTEGAMI (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SERAFINOTEGAMI (Item usage)
+      - 200
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_406_200_x_x
 
 ## (241) Template
  Cutscenes
@@ -2102,7 +2104,7 @@
   - `eventTextIeR3MelsTownfServer.win32`
   - `eventTextIeR3MelsTownrServer.win32`
 
- ## (248) The Frozen People [Desert Thirst Quencher]
+ ## (248) Frozen Folk [Desert Thirst Quencher]
  Cutscenes
   - TBD
 
