@@ -2104,7 +2104,7 @@
   - `eventTextIeR3MelsTownfServer.win32`
   - `eventTextIeR3MelsTownrServer.win32`
 
-## (248) Frozen Folk [Desert Thirst Quencher]
+## (248) Frozen Folk [Desert Thirst Quencher] {Sub Story}
  Cutscenes
   - `eventTextCsAq20181Client.win32`
 
@@ -2125,6 +2125,18 @@
         - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_SARYUUKOTU (Item description)
         - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SARYUUKOTU (Item usage)
       - 200
+
+## (249) The Vengeful Spirit's Identity [Desert Thirst Quencher] {Sub Story}
+ Cutscenes
+  - `eventTextCsAq20182Client.win32`
+
+ Dialog
+  - `eventTextIeR5ArahTownfServer.win32` (F. Arahaghiro Kingdom)
+
+ The Story So Far
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_018_2
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_AQ_018_2_*
+      - 000, 005, 010, 020, 030, 040, 200
 
 ## (256) Forbidden Box [Keymasters' Challenges] {Super Useful}
  Dialog
