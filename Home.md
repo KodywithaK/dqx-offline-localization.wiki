@@ -2104,7 +2104,7 @@
   - `eventTextIeR3MelsTownfServer.win32`
   - `eventTextIeR3MelsTownrServer.win32`
 
-## (248) Frozen Folk [Desert Thirst Quencher] {Sub Story}
+## (248) Frozen Folk [Desert Thirst Quenchers] {Sub Story}
  Cutscenes
   - `eventTextCsAq20181Client.win32`
 
@@ -2126,7 +2126,7 @@
         - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SARYUUKOTU (Item usage)
       - 200
 
-## (249) The Vengeful Spirit's Identity [Desert Thirst Quencher] {Sub Story}
+## (249) The Vengeful Spirit's Identity [Desert Thirst Quenchers] {Sub Story}
  Cutscenes
   - `eventTextCsAq20182Client.win32`
 
@@ -2137,6 +2137,30 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_018_2
     - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_AQ_018_2_*
       - 000, 005, 010, 020, 030, 040, 200
+
+## (250) The Monsters' Elegy [Desert Thirst Quenchers] {Sub Story}
+ Cutscenes
+  - `eventTextCsAq20183Client.win32`
+
+ Dialog
+  - `eventTextIeR5ArahTownfServer.win32` (F. Arahaghiro Kingdom)
+  - `eventTextIeR5ArahColsfServer.win32` (F. Monster Arena - B1F)
+
+ The Story So Far
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_018_3
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_AQ_018_3_*
+      - 000, 005, 010
+      - 020
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_GUSYOUNOREIHAI (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_GUSYOUNOREIHAI (Item usage)
+        - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_*
+          - Mid_AQ_018_3_10
+          - Comp_AQ_018_3_10
+      - 030
+        - `STT_BattleMonsterName`: ID_MONSTER_NAME_14403
+        - `STT_NpcInfo`: NAME_NPC_02242
+      - 200
+        - `STT_Syougou`: NAME_SYOUGOU_QUEST_STORY_18
 
 ## (256) Forbidden Box [Keymasters' Challenges] {Super Useful}
  Dialog
