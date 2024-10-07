@@ -2164,11 +2164,24 @@
 
 ## (256) Forbidden Box [Keymasters' Challenges] {Super Useful}
  Dialog
-  - `eventTextIeP3MegiCastServer.win32`
-  - `eventTextIeR5ArahTownrServer.win32`
+  - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
+  - `eventTextIeP3MegiCastServer.win32` (Megistris Castle)
 
  The Story So Far
-  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_020
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_020_2
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_KQ_020_2_*
+      - 000, 005, 010
+      - 020
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_AKAZUNOKOBAKO (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_AKAZUNOKOBAKO_0(1-2) (Item usage)
+        - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_Comp_KQ_020_2_20_(1-2)
+      - 030
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_AKAZUNOKOBAKO (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_AKAZUNOKOBAKO_03 (Item usage)
+      - 040
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_AKAZUNOKOBAKO (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_AKAZUNOKOBAKO_04 (Item usage)
+      - 200
 
 ## (257) Wish For Legendary Armor {Super Useful}
  Dialog
