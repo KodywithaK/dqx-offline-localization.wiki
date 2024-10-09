@@ -1892,30 +1892,30 @@
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_394_200_x_x
 
-## (229) Witches & Chickens [Tale Of A Hero & A Girl] {Main Story}
+## (229) Witch and Chicken [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
   - `eventTextCsMq20014Client.win32`
+  - `eventTextCsMq2001hClient.win32` (Epilogue)
 
  Dialog
   - `eventTextIeR3MelsTownrServer.win32` (T. Melsandy Village)
-  - `eventTextIeR3RonuFldrServer.win32` (T. Rhone Forest)
+  - `eventTextIeR3RonuFldrServer.win32` (T. Rhone Forest - Autumn Leaf Shop)
 
  The Story So Far
   - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_001_4
     - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_001_4_*
-    - 000, 005, 010
+    - 000, 005, 010, 020
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_395_10_x_x
-    - 020
     - 023
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_PIYOPIYOMAME (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_PIYOPIYOMAME (Item usage)
     - 030
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KOKKETYAN (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KOKKETYAN (Item usage)
     - 040
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_395_40_x_x
     - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_395_200_x_x
-
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
-
 
 ## (230) Little Hero Zankrone [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
