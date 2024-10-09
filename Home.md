@@ -1922,10 +1922,21 @@
   - `eventTextCsMq20015Client.win32`
 
  Dialog
-  - `eventTextIeR3MelsTownrServer.win32`
+  - `eventTextIeR3MelsTownrServer.win32` (T. Melsandy Village)
 
  The Story So Far
-  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_001_5
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_001_5
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_001_5_*
+      - 000, 005, 010
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_396_10_x_x
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_GURENNODAIHOUSEKI (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_GURENNODAIHOUSEKI (Item usage)
+      - 020
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_396_20_x_x
+      - 030
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_396_30_x_x
+      - 200
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_396_200_x_x
 
 ## (231) Words Buried In The Rubble [When Life & Death Overlap] {Main Story}
  Cutscenes
