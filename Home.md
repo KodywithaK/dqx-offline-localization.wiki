@@ -1874,22 +1874,48 @@
   - `eventTextCsMq20013Client.win32`
 
  Dialog
-  - `eventTextIeR3MelsTownrServer.win32`
+  - `eventTextIeR3MelsTownrServer.win32` (T. Melsandy Village)
 
  The Story So Far
-  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_001_3
-  - `STT_PT_Talk`:PT_TALK_TXT_27_20_394_x_x_x
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_001_3
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_001_3_*
+      - 000, 005, 010
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_394_10_x_x
+      - 020
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KURENAIJYAMU (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KURENAIJYAMU (Item usage)
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_SIRAYUKIBATA (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SIRAYUKIBATA (Item usage)
+        - `STT_EventMonsterName_2nd`: MQ_001_3(_BATTLENAME)
+      - 030
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_394_30_x_x
+      - 200
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_394_200_x_x
 
 ## (229) Witches & Chickens [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
   - `eventTextCsMq20014Client.win32`
 
  Dialog
-  - `eventTextIeR3MelsTownrServer.win32`
-  - `eventTextIeR3RonuFldrServer.win32`
+  - `eventTextIeR3MelsTownrServer.win32` (T. Melsandy Village)
+  - `eventTextIeR3RonuFldrServer.win32` (T. Rhone Forest)
 
  The Story So Far
-  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_001_4
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_001_4
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_001_4_*
+    - 000, 005, 010
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_395_10_x_x
+    - 020
+    - 023
+    - 030
+    - 040
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_395_40_x_x
+    - 200
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_395_200_x_x
+
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
+
 
 ## (230) Little Hero Zankrone [Tale Of A Hero & A Girl] {Main Story}
  Cutscenes
