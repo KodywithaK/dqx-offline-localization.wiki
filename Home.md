@@ -1947,10 +1947,20 @@
   - `eventTextIeR4CeleTownrServer.win32`
 
  The Story So Far
-  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_002_1
-  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_MQ_002_1_10
-  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_KIRAKIRASITAHON (Item description)
-  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_KIRAKIRASITAHON (Item usage)
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_002_1
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_002_1_*
+      - 000, 005, 010
+      - 020
+      - 030
+      - 040
+      - 200
+
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KIRAKIRASITAHON (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KIRAKIRASITAHON (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - SYSTEXT_GetItemText_Comp_MQ_002_1_10 (Collected all items)
 
 ## (232) Letter To Heaven [When Life & Death Overlap] {Main Story}
  Cutscenes
@@ -1958,24 +1968,21 @@
   - `eventTextCsMq20022Client.win32`
 
  Dialog
-  - `eventTextIeR4CeleTownrServer.win32`
+  - `eventTextIeR4CeleTownrServer.win32` (T. Celed)
+  - `eventTextIeR4CeleTownfServer.win32` (F. Celed)
 
-<details><summary>The Story So Far</summary>
-
-  - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_000
-  - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_005
-  - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_010
-    - `STT_PT_Talk`:PT_TALK_TXT_27_20_398_10_*_*
-  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_RUKORIANOTEGAMI (Item description)
-  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_RUKORIANOTEGAMI (Item usage)
-  - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_015
-    - `STT_PT_Talk`:
-  - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_020
-    - `STT_PT_Talk`:
-  - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_200
-    - `STT_PT_Talk`:
-
-</details>
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_002_1
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_*
+      - 000, 005, 010
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_398_10_*_*
+        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_RUKORIANOTEGAMI (Item description)
+        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_RUKORIANOTEGAMI (Item usage)
+      - 015
+      - 020
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_398_20_x_x
+      - 200
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_398_200_x_x
 
 ## (233) Glimpse Of The Scenery [When Life & Death Overlap] {Main Story}
  Cutscenes
@@ -1985,9 +1992,21 @@
   - `eventTextIeR4CeleTownrServer.win32`
 
  The Story So Far
-  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_002_3
-  - `STT_QuestListDetail`:
-    - `STT_PT_Talk`:
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_002_3
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_002_3_*
+      - 000, 005, 010
+      - 020
+      - 030
+      - 040
+      - 050
+      - 200
+
+        - `STT_DaijinamonoItem`: (Item description)
+        - `STT_UIDouguSys`: (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
 
 ## (234) Seeking Peace [When Life & Death Overlap] {Main Story}
  Cutscenes
@@ -1998,8 +2017,19 @@
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_002_4
-  - `STT_QuestListDetail`:
-    - `STT_PT_Talk`:
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_002_4_*
+      - 000, 005, 010
+        - `STT_PT_Talk`:
+      - 020
+      - 023
+      - 200
+
+        - `STT_DaijinamonoItem`: (Item description)
+        - `STT_UIDouguSys`: (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
 
 ## (235) Sole Connection [When Life & Death Overlap] {Main Story}
  Cutscenes
@@ -2010,8 +2040,20 @@
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_002_5
-  - `STT_QuestListDetail`:
-    - `STT_PT_Talk`:
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_002_5_*
+      - 000, 005, 010
+        - `STT_PT_Talk`:
+      - 020
+      - 030
+      - 040
+      - 200
+
+        - `STT_DaijinamonoItem`: (Item description)
+        - `STT_UIDouguSys`: (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
 
 ## (236) Mysterious Black Lump [Dawn of Arahaghiro] {Main Story}
  Cutscenes
