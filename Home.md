@@ -1995,18 +1995,21 @@
   - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_002_3
     - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_002_3_*
       - 000, 005, 010
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_399_10_x_x
+        - `STT_Quest_ItemGet`:
+          - SYSTEXT_GetItemText_Mid_MQ_002_3_10 (Collected some items)
+          - SYSTEXT_GetItemText_Comp_MQ_002_3_10 (Collected all items)
       - 020
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_HUWAHUWAURU (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_HUWAHUWAURU (Item usage)
       - 030
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KIREINATUTUMI (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KIREINATUTUMI (Item usage)
       - 040
       - 050
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_399_50_x_x
       - 200
-
-        - `STT_DaijinamonoItem`: (Item description)
-        - `STT_UIDouguSys`: (Item usage)
-        - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`:
-          - (Collected some items)
-          - (Collected all items)
+        - `STT_PT_Talk`:PT_TALK_TXT_27_20_399_200_x_x
 
 ## (234) Seeking Peace [When Life & Death Overlap] {Main Story}
  Cutscenes
