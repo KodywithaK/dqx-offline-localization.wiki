@@ -2022,17 +2022,16 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_002_4
     - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_002_4_*
       - 000, 005, 010
-        - `STT_PT_Talk`:
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_400_10_x_x
       - 020
+        - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_Comp_MQ_002_4_10 (Collected item)
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_YASURAGINOKOU (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_YASURAGINOKOU (Item usage)
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_400_20_flag10043off_x_x
       - 023
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_400_20_flag10043on_x_x (Read the memo on the mayor's door)
       - 200
-
-        - `STT_DaijinamonoItem`: (Item description)
-        - `STT_UIDouguSys`: (Item usage)
-        - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`:
-          - (Collected some items)
-          - (Collected all items)
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_400_200_x_x
 
 ## (235) Sole Connection [When Life & Death Overlap] {Main Story}
  Cutscenes
