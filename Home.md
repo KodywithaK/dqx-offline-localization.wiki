@@ -1989,7 +1989,7 @@
   - `eventTextCsMq20023Client.win32`
 
  Dialog
-  - `eventTextIeR4CeleTownrServer.win32`
+  - `eventTextIeR4CeleTownrServer.win32` (T. Celed)
 
  The Story So Far
   - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_002_3
@@ -2016,7 +2016,7 @@
   - `eventTextCsMq20024Client.win32`
 
  Dialog
-  - `eventTextIeR4CeleTownrServer.win32`
+  - `eventTextIeR4CeleTownrServer.win32` (T. Celed)
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_002_4
@@ -2038,24 +2038,23 @@
   - `eventTextCsMq20025Client.win32`
 
  Dialog
-  - `eventTextIeR4CeleTownrServer.win32`
+  - `eventTextIeR4CeleTownrServer.win32` (T. Celed)
+  - `eventTextIeR4RinjDungrServer.win32` (T. Rinja Tower)
+  - `eventTextIeR4RinjBossrServer.win32` (T. Rinja Tower - Forbidden Altar)
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_002_5
     - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_002_5_*
       - 000, 005, 010
-        - `STT_PT_Talk`:
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_401_10_x_x
       - 020
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_401_20_x_x
       - 030
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_401_30_x_x
       - 040
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_401_40_x_x
       - 200
-
-        - `STT_DaijinamonoItem`: (Item description)
-        - `STT_UIDouguSys`: (Item usage)
-        - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`:
-          - (Collected some items)
-          - (Collected all items)
+        - `STT_PT_Talk`: PT_TALK_TXT_27_20_401_200_x_x
 
 ## (236) Mysterious Black Lump [Dawn of Arahaghiro] {Main Story}
  Cutscenes
