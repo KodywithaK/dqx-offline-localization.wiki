@@ -2155,24 +2155,36 @@
       - 200
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_406_200_x_x
 
-## (241) Template
+## (241) Lushenda's Assignment {Main Story}
  Cutscenes
-  - TBD
+  - `eventTextCsMq200511To*Client.win32` (Ride the Ark of the Earth, part 1)
+  - `eventTextCsMq200512To*Client.win32` (Ride the Ark of the Earth, part 2)
+  - `eventTextCsMq20051Client.win32`
+  - `eventTextCsMq2005hClient.win32` (Epilogue)
 
  Dialog
-  - TBD
+  - `eventTextIeR2GranCastrServer.win32` (T. Gran Zedora Castle)
 
  The Story So Far
-  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
-    - `STT_PT_Talk`:
-  - `STT_QuestListName`:
-    - `STT_QuestListDetail`:
-        - `STT_DaijinamonoItem`: (Item description)
-        - `STT_UIDouguSys`: (Item usage)
-        - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`:
-          - (Collected some items)
-          - (Collected all items)
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_005_1
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_005_1_*
+      - 000, 005, 010
+        - `STT_PT_Talk`: PT_TALK_TXT_27_23_x_x (Complete the 3 Regions' strange phenomena investigations)
+        - `STT_PT_Talk`: PT_TALK_TXT_27_23_408_10_x_x (Accept the quest)
+      - 020
+        - `STT_PT_Talk`: PT_TALK_TXT_27_23_408_20_x_x
+        - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_Mid_MQ_005_1_20 (Collected some items)
+      - 030
+        - `STT_PT_Talk`: PT_TALK_TXT_27_23_408_30_x_x
+        - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_Comp_MQ_005_1_20 (Collected all items)
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_JYOUKANOHABU (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_JYOUKANOHABU (Item usage)
+      - 040
+        - `STT_PT_Talk`: PT_TALK_TXT_27_23_408_40_x_x
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_HORONOKENKYUUSEIKA (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_HORONOKENKYUUSEIKA (Item usage)
+      - 200
+        - `STT_PT_Talk`: PT_TALK_TXT_27_23_408_200_x_x
 
 ## (242-244) Hero & Witch Finale [Story of T. Melsandy Village Epilogue]
  Cutscenes
