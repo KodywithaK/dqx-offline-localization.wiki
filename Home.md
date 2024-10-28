@@ -2281,8 +2281,20 @@
   - `eventTextIeR5ArahTownrServer.win32`
 
  The Story So Far
-  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_139
-  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_139_1_20
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_KQ_139
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_KQ_139_1_*
+      - 000, 005, 010
+      - 020
+        - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_Comp_KQ_139_1_20 (Collected all items)
+      - 030
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_SYAKUNETUNOKAKERA (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SYAKUNETUNOKAKERA (Item usage)
+      - 040
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_TETSUNOKINKONOKAGI (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_TETSUNOKINKONOKAGI (Item usage)
+      - 200
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_TETSUNOKINKONO (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_TETSUNOKINKONO (Item usage)
 
 ## (258) Queen Julia's Wish {Main Story}
  Cutscenes
