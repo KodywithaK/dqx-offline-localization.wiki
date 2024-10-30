@@ -1011,8 +1011,8 @@
     - `STT_PT_Talk`:
   - `STT_QuestListName`:
     - `STT_QuestListDetail`:
-        - `STT_DaijinamonoItem`: (Item description)
-        - `STT_UIDouguSys`: (Item usage)
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
         - `STT_PT_Talk`:
         - `STT_Quest_ItemGet`:
           - (Collected some items)
@@ -2299,13 +2299,36 @@
 ## (258) Queen Julia's Wish {Main Story}
  Cutscenes
   - `eventTextCsMq20081Client.win32`
+  - `eventTextCsC22Client.win32` (Pendulum of Fate)
 
  Dialog
-  - `eventTextIeR2GranCastrServer.win32`
-  - `eventTextIeR2GranTownrServer.win32`
+  - `eventTextIeR2GranCastrServer.win32` (T. Gran Zedora Castle)
+  - `eventTextIeR2GranTownrServer.win32` (T. Gran Zedora Kingdom)
+  - `eventTextIeR2OukeHakarServer.win32` (T. Royal Tomb)
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_008
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_008_1_*
+      - 000, 005, 010
+        - `eventTextIeR2GranTowrServer.win32`: 88585 (Fortune Teller Maid Pixy's divination)
+        - `STT_PT_Talk`: PT_TALK_TXT_27_23_411_10_x_x
+      - 020
+        - `STT_PT_Talk`: PT_TALK_TXT_27_23_411_20_x_x
+        - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_*
+          - Mid_MQ_008_1_20 (Collected some items)
+          - Comp_MQ_008_1_20 (Collected all items)
+      - 030
+        - `STT_PT_Talk`: PT_TALK_TXT_27_23_411_30_x_x
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_GEKKOUNOKINSI (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_GEKKOUNOKINSI (Item usage)
+      - 040
+        - `STT_PT_Talk`: PT_TALK_TXT_27_23_411_40_x_x
+      - 050
+        - `STT_PT_Talk`: PT_TALK_TXT_27_23_411_50_x_x
+      - 060
+        - `STT_PT_Talk`: PT_TALK_TXT_27_23_411_60_x_x
+      - 200
+        - `STT_PT_Talk`: PT_TALK_TXT_27_23_411_200_x_x
 
 ## (259) Creeping Dark Footsteps {Main Story}
  Cutscenes
@@ -2318,7 +2341,14 @@
   - `eventTextIeR5DefeFldfServer.win32`
 
  The Story So Far
-  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_006
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_006
+    - `STT_QuestListDetail`:
+
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
 
 ## (260) Where's Toma? {Main Story}
  Cutscenes
