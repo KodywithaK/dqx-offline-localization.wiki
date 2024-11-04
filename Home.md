@@ -2335,20 +2335,35 @@
   - `eventTextCsMq20061Client.win32`
 
  Dialog
-  - `eventTextIeR2GranCastrServer.win32`
-  - `eventTextIeR3WaldFldfServer.win32`
-  - `eventTextIeR3RonuFldfServer.win32`
-  - `eventTextIeR5DefeFldfServer.win32`
+  - `eventTextIeR2GranCastrServer.win32` (T. Gran Zedora Castle)
+  - `eventTextIeR3WaldFldfServer.win32` (F. Wald Headwaters)
+  - `eventTextIeR3RonuFldfServer.win32` (F. Rhone Forest)
+  - `eventTextIeR5DefeFldfServer.win32` (F. Defel Wasteland)
 
  The Story So Far
+  - `(03/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_SIN1_003
   - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_006
-    - `STT_QuestListDetail`:
-
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
-        - `STT_Quest_ItemGet`:
-          - (Collected some items)
-          - (Collected all items)
+    - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_006_1_*
+      - 000, 005, 010
+        - `STT_PT_Talk`: PT_TALK_TXT_27_25_409_10_x_x
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_* (Item description)
+          - WARUDOSUIGENNOMIZU
+          - RONUJYURINTAINOKUSA
+          - DEFERUKOUYANOISI
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_* (Item usage)
+          - WARUDOSUIGENNOMIZU
+          - RONUJYURINTAINOKUSA
+          - DEFERUKOUYANOISI
+      - 020
+        - `STT_PT_Talk`: PT_TALK_TXT_27_25_409_20_x_x
+      - 030
+        - `STT_PT_Talk`: PT_TALK_TXT_27_25_409_30_x_x
+        - `STT_EventMonsterName_2nd`: GK_009_BATTLENAME
+        - `STT_EventMonsterName_2nd`: MQ_006_1_BATTLENAME
+      - 040
+        - `STT_PT_Talk`: PT_TALK_TXT_27_25_409_40_x_x
+      - 200
+        - `STT_PT_Talk`: PT_TALK_TXT_27_25_409_200_x_x
 
 ## (260) Where's Toma? {Main Story}
  Cutscenes
