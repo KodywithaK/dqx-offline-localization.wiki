@@ -1676,17 +1676,30 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_TQ_009_1
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_TQ_009_1_10
 
- ## (212) Goddess Will & Liberation [Level Cap Increase] {Super Useful}
+ ## (212) The Goddess' Will: Time of Liberation [Level Cap Increase] {Sub Story}
  Cutscenes
+  - `eventTextCsKq10221Client.win32` (Sunset Meadow)
+  - `eventTextCsKq10222Client.win32` (Lionsgate)
   - `eventTextCsKq10223Client.win32` (Tsusukul Field)
   - `eventTextCsKq10224Client.win32` (Orphea)
+  - `eventTextCsKq10224Client.win32` (Windmill Hill - Well)
 
  Dialog
+  - `eventTextIeE3OhorFldServer.win32` (Sunset Meadow)
+  - `eventTextIeO1LionGateServer.win32` (Lionsgate)
   - `eventTextIeE1TuskFldServer.win32` (Tsusukul Field)
   - `eventTextIeP2OlfeTownServer.win32` (Orphea)
+  - `eventTextIeP3LmonIdo1Server.win32` (Windmill Hill - Well)
+  - `eventTextIeO3BadoFldServer.win32` (Budley Stone Zone - Cabin)
 
  The Story So Far
-   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_HQ_001_1
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_HQ_001_1
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_HQ_001_1_*
+      - 000, 005, 010, 020, 030, 040, 050, 060
+      - 200
+        - `STT_CommonItem`: *_ID_ITEM_RECIPE_BLACKSMITH_SEIOUNOHEKIGA (Item description)
+        - `STT_WeaponItem`: *_ID_ITEM_EQUIP_*_SEIOUNO* (Weapon descriptions)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SEIOUNOHEKIGA (Item usage)
 
 ## (213) Titus' Compass {Main Story}
 
@@ -2383,10 +2396,28 @@
   - TBD
 
  Dialog
-  - `eventTextIeW3BonrFldServer.win32`
+  - `eventTextIeW3BonrFldServer.win32` (Booner Rainforest - Jungle Camp)
 
  The Story So Far
-   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_HQ_001_2
+  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_HQ_001_2
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_HQ_001_2_*
+      - 000, 005, 010
+      - 020
+      - 030
+      - 040
+      - 050
+      - 060
+      - 070
+      - 080
+      - 090
+      - 200
+
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
 
 </details>
 
