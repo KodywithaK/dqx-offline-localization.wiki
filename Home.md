@@ -2393,31 +2393,33 @@
 
  ## (286) Like A Guiding Light [Level Cap Increase] {Super Useful}
  Cutscenes
-  - TBD
+  - `eventTextCsKq21101Client.win32` (Booner Rainforest - Jungle Camp)
+  - `eventTextCsKq31102Client.win32` (Orphea Region East - Pipi's Inn)
+  - `eventTextCsKq31103Client.win32` (Mogarim Highway - Mogare Camp)
+  - `eventTextCsKq31105Client.win32` (Dolworm Kingdom - Southern Well - part 1)
+  - `eventTextCsKq31105Client.win32` (Dolworm Kingdom - Southern Well - part 2)
 
  Dialog
   - `eventTextIeW3BonrFldServer.win32` (Booner Rainforest - Jungle Camp)
+  - `eventTextIeP2OlfeFldeServer.win32` (Orphea Region East - Pipi's Inn)
+  - `eventTextIeD2MogaFldServer.win32` (Mogarim Highway - Mogare Camp)
+  - `eventTextIeD3DoruTownServer.win32` (Dolworm Kingdom - Southern Well - Exterior)
+  - `eventTextIeD3DoruIdo1Server.win32` (Dolworm Kingdom - Southern Well - Interior)
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_HQ_001_2
     - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_HQ_001_2_*
-      - 000, 005, 010
-      - 020
-      - 030
-      - 040
+      - 000, 005, 010, 020, 030, 040
       - 050
-      - 060
-      - 070
+        - `STT_EventMonsterName_2nd`: HQ_001_2_1
+      - 060, 070
       - 080
-      - 090
-      - 200
-
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
-        - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`:
-          - (Collected some items)
-          - (Collected all items)
+        - `STT_BattleMonsterName`: ID_MONSTER_NAME_\*
+          - 09810 & 09811
+          - 10808
+          - 09310
+          - 07909
+      - 090, 200
 
 </details>
 
