@@ -1011,6 +1011,7 @@
     - `STT_PT_Talk`:
   - `STT_QuestListName`:
     - `STT_QuestListDetail`:
+
         - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
         - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
         - `STT_PT_Talk`:
@@ -2199,14 +2200,27 @@
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_23_408_200_x_x
 
-## (242-244) Hero & Witch Finale [Story of T. Melsandy Village Epilogue]
+
+## (242) The Story Gets Going [Hero & Witch Finale] {Sub Story}
  Cutscenes
   - `eventTextCsAq20161Client.win32`
+
+ Dialog
+  - `eventTextIeR3MelsTownfServer.win32` (F. Melsandy Village)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_AQ_016_1
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_AQ_016_1_\*
+      - 000, 005
+      - 010
+        - `STT_EventMonsterName_2nd`: AQ_016_1
+      - 020, 200
+
+## (242-244) Hero & Witch Finale [Story of T. Melsandy Village Epilogue]
+ Cutscenes
   - `eventTextCsAq20162Client.win32`
   - `eventTextCsAq20163Client.win32`
 
- Dialog
-  - `eventTextIeR3MelsTownfServer.win32`
   - `eventTextIeR3MelsTownrServer.win32`
 
 ## (248) Frozen Folk [Desert Thirst Quenchers] {Sub Story}
