@@ -2251,19 +2251,9 @@
   - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_AQ_016_3
     - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_AQ_016_3_*
       - 000, 005, 010
-      - 020
-      - 030
-      - 040
-      - 050
-      - 060
-      - 200
-
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
-        - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`:
-          - (Collected some items)
-          - (Collected all items)
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_PANPANININOTO (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_PANPANININOTO (Item usage)
+      - 020, 030, 040, 050, 060, 200
 
 ## (248) Frozen Folk [Desert Thirst Quenchers] {Sub Story}
  Cutscenes
