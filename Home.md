@@ -2216,12 +2216,54 @@
         - `STT_EventMonsterName_2nd`: AQ_016_1
       - 020, 200
 
-## (242-244) Hero & Witch Finale [Story of T. Melsandy Village Epilogue]
+## (243) The Witch Laughs Loudly [Hero & Witch Finale] {Sub Story}
  Cutscenes
   - `eventTextCsAq20162Client.win32`
+
+ Dialog
+  - `eventTextIeR3MelsTownfServer.win32` (F. Melsandy Village)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_AQ_016_2
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_AQ_016_2_*
+      - 000, 005, 010
+        - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_*
+          - Comp_AQ_016_2_10 (Collected some items)
+          - BattleFin_AQ_016_2_10 (Collected all items)
+      - 020
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KAENHABANERO (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KAENHABANERO (Item usage)
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KINNOTAMAGO (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KINNOTAMAGO (Item usage)
+      - 030
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ZANKURONEPAN (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ZANKURONEPAN (Item usage)
+      - 040, 200
+
+## (244) A Hero Saves All [Hero & Witch Finale] {Sub Story}
+ Cutscenes
   - `eventTextCsAq20163Client.win32`
 
-  - `eventTextIeR3MelsTownrServer.win32`
+ Dialog
+  - `eventTextIeR3MelsTownfServer.win32` (F. Melsandy Village)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_AQ_016_3
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_AQ_016_3_*
+      - 000, 005, 010
+      - 020
+      - 030
+      - 040
+      - 050
+      - 060
+      - 200
+
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
 
 ## (248) Frozen Folk [Desert Thirst Quenchers] {Sub Story}
  Cutscenes
