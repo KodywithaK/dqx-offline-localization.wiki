@@ -954,13 +954,6 @@
   - `eventTextIeR5DefeFldrServer.win32`
   - `STT_PT_Talk`:PT_TALK_TXT_27_30_436_30_*
 
- ## Secret Hot Spring Flower (261)
- Cutscenes
-  - TBD
-
- Dialog
-  - TBD
-
  ## Voice On The Waves (262)
  Cutscenes
   - TBD
@@ -2525,6 +2518,36 @@
         - `STT_EventMonsterName_2nd`: MQ_009_1
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_30_436_200_\*_\*
+
+ ## (261) Secret Hot Spring Flower {Main Story}
+ Cutscenes
+  - n/a
+
+ Dialog
+  - `eventTextIeR3SuisFldrServer.win32` (T. Melun Watermill)
+  - `eventTextIeR2CocoTownrServer.win32` (T. Cocolata Beach)
+  - `eventTextIeR2MonsFldrServer.win32` (T. Monsero Hot Spring Ravine)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_011_1
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_011_1_\*
+      - 000, 005, 010
+        - `STT_PT_Talk`: PT_TALK_TXT_27_30_438_10_\*_\*
+        - `STT_DaijinamonoItem`: \*_ID_ITEM_DAIJINAMONO_USUBENINOTAKARAGAI (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_USUBENINOTAKARAGAI (Item usage)
+        - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_\*
+          - Comp_MQ_011_1_10 (Collected some items)
+          - BattleFin_MQ_011_1_10 (Collected all items)
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_HAKUBAINOEDA (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_HAKUBAINOEDA (Item usage)
+      - 020
+        - `STT_PT_Talk`: PT_TALK_TXT_27_30_438_20_\*_\*
+      - 030
+        - `STT_PT_Talk`: PT_TALK_TXT_27_30_438_30_\*_\*
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_MONSERONOYUNOHANA (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_MONSERONOYUNOHANA (Item usage)
+      - 200
+        - `STT_PT_Talk`: PT_TALK_TXT_27_30_438_200_\*_\*
 
 ## (266) Juaro & Zodera [Career Change & Calling] {Main Story}
  Cutscenes
