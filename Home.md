@@ -1001,10 +1001,10 @@
 
 ## (XXX) Template
  Cutscenes
-  - TBD
+  - `TBD`
 
  Dialog
-  - TBD
+  - `TBD`
 
  The Story So Far
   - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
@@ -1530,6 +1530,64 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_012_5
   - `STT_Syougou`:NAME_SYOUGOU_QUEST_STORY_12
+
+## (131) The Way of the Bag Craftsman [Rumored Item Bag Workshop] {Super Useful}
+ Cutscenes
+  - n/a
+
+ Dialog
+  - `eventTextIeW2JureIdo1Server.win32` (Julet - Bolter's Bag Workshop)
+  - `eventTextIeO3GartMonsServer.win32` (Gartlant Castle Town - Monster Tavern)
+  - `eventTextIeO2GlenMonsServer.win32` (Glen Castle Town - Monster Tavern)
+
+ The Story So Far
+  - `STT_QuestListName`:
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_KQ_002_4_\*
+      - 000, 005, 010
+      - 020
+      - 030
+        - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_Comp_KQ_002_4_30 (Collected all items)
+      - 040
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ADAMASUREZA (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ADAMASUREZA (Item usage)
+      - 050
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_GANIPPONOKABAN (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_GANIPPONOKABAN (Item usage)
+      - 060
+      - 070
+      - 080
+        - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_Comp_KQ_002_4_80 (Collected all items)
+      - 090
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_RENGOKUNOUMOU (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_RENGOKUNOUMOU (Item usage)
+      - 100
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_MOMOYONOKABAN (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_MOMOYONOKABAN (Item usage)
+      - 110
+      - 200
+
+## (132) Difficult Order [Rumored Item Bag Workshop] {Super Useful}
+ Cutscenes
+  - `TBD`
+
+ Dialog
+  - `eventTextIeW2JureIdo1Server.win32` (Julet - Bolter's Bag Workshop)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_KQ_002_5
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_KQ_002_5_\*
+      - 000, 005, 010
+      - 020
+      - 030
+      - 040
+      - 050
+      - 200
+
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
 
  ## (134) An Old Ascetic's Trial [Warriors' Gate] {Job Quests}
  Cutscenes
@@ -2313,6 +2371,27 @@
       - 200
         - `STT_Syougou`: NAME_SYOUGOU_QUEST_STORY_18
 
+## (252) The Master's Special Lesson [Teach of All Things] {Super Useful}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_KQ_111_1
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_KQ_111_1_\*
+      - 000, 005, 010
+      - 020
+      - 200
+
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
+
 ## (256) Forbidden Box [Keymasters' Challenges] {Super Useful}
  Dialog
   - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
@@ -2429,13 +2508,48 @@
   - `eventTextCsMq20091Client.win32`
 
  Dialog
-  - `eventTextIeR2GranCastrServer.win32`
-  - `eventTextIeR5ArahTownrServer.win32`
-  - `eventTextIeR5DefeFldrServer.win32`
-  - `STT_PT_Talk`:PT_TALK_TXT_27_30_436_30_*
+  - `eventTextIeR2GranCastrServer.win32` (T. Gran Zedora Castle)
+  - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
+  - `eventTextIeR5DefeFldrServer.win32` (T. Defel Wilderness)
 
  The Story So Far
-  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_009
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_009_1
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_009_1_\*
+      - 000, 005, 010
+        - `STT_PT_Talk`: PT_TALK_TXT_27_30_436_10_\*_\*
+      - 020
+        - `STT_PT_Talk`: PT_TALK_TXT_27_30_436_20_\*_\*
+      - 023
+      - 030
+        - `STT_PT_Talk`: PT_TALK_TXT_27_30_436_30_\*_\*
+        - `STT_EventMonsterName_2nd`: MQ_009_1
+      - 200
+        - `STT_PT_Talk`: PT_TALK_TXT_27_30_436_200_\*_\*
+
+## (266) Juaro & Zodera [Career Change & Calling] {Main Story}
+ Cutscenes
+  - TBD
+
+ Dialog
+  - TBD
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_MQ_012_1
+    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_012_1_\*
+      - 000, 005, 010
+      - 020
+      - 030
+      - 040
+      - 050
+      - 060
+      - 200
+
+        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
+        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
 
  ## (286) Like A Guiding Light [Level Cap Increase] {Super Useful}
  Cutscenes
