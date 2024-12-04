@@ -1000,13 +1000,13 @@
   - `TBD`
 
  The Story So Far
-  - `(0/)` `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_
+  - `(0/)` `STT_CareerStoryVer2`: SYSTXT\_CAREER\_STORY\_
     - `STT_PT_Talk`:
   - `STT_QuestListName`:
     - `STT_QuestListDetail`:
 
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
         - `STT_PT_Talk`:
         - `STT_Quest_ItemGet`:
           - (Collected some items)
@@ -1048,8 +1048,8 @@
       - 000,005,
       - 010
         - ``STT_Quest_ItemGet``:SYSTEXT_GetItemText_Comp_FQ_008_1_10
-        - ``STT_DaijinamonoItem``:*_ID_ITEM_DAIJINAMONO_KAZAOTONOYURI (Item description)
-        - ``STT_UIDouguSys``:ID_TEXT_DAIJINAMONO_KAZAOTONOYURI (Item usage)
+        - ``STT_DaijinamonoItem``:\*\_ID\_ITEM\_DAIJINAMONO\_KAZAOTONOYURI (Item description)
+        - ``STT_UIDouguSys``:ID\_TEXT\_DAIJINAMONO\_KAZAOTONOYURI (Item usage)
       - 020,030,040,200
 
  ## (005) Herbal Warrior & Rich Soil {Sub Story}
@@ -1062,8 +1062,8 @@
       - 005, 010
       - 020
         - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_009_1_10 (Collected item)
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_MADOHANDORO (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_MADOHANDORO (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_MADOHANDORO (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_MADOHANDORO (Item usage)
       - 200
 
  ## (006) Washed-Up Love Letter {Sub Story}
@@ -1168,10 +1168,10 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_008_1
   - `eventTextSysQuestsServer.win32:48317
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_008_1_30
-  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_AKAIKOBIN (Red Phial - item info)
-  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_AKAIKOBIN (Red Phial - item use)
-  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_WAKUTINNOHUKURO (Vaccine Bag - item info)
-  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_WAKUTINNOHUKURO (Vaccine Bag - item use)
+  - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_AKAIKOBIN (Red Phial - item info)
+  - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_AKAIKOBIN (Red Phial - item use)
+  - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_WAKUTINNOHUKURO (Vaccine Bag - item info)
+  - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_WAKUTINNOHUKURO (Vaccine Bag - item use)
 
  ## (021) The Master of Fishing [Faraway Fishing Path] {Sub Story}
 
@@ -1207,7 +1207,7 @@
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_020
-  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_NAZONOKOBAKO_*
+  - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_NAZONOKOBAKO_*
 
  ## (033) I Love To Cook ♪
  Cutscenes
@@ -1308,8 +1308,8 @@
       - 000, 005, 010
       - 020
         - `STT_EventMonsterName`:AQ_ELF2_1
-        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_SENSISIGURUDO (Item description)
-        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_SENSISIGURUDO (Item usage)
+        - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_SENSISIGURUDO (Item description)
+        - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_SENSISIGURUDO (Item usage)
       - 030, 200
 
  ## (076) Father & Son [Rumored Item Bag Workshop] {Super Useful}
@@ -1318,8 +1318,8 @@
   - `eventTextIeW2JureIdo1Server.win32` (Julet - Bolter's Bag Workshop)
   - `eventTextIeO3BadoFldServer.win32` (Budley Rock Zone - Cabin)
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_002_3_30 (Item obtained)
-  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_KODAIJYUUNOKAWA (Item description)
-  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_KODAIJYUUNOKAWA (Item usage)
+  - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_KODAIJYUUNOKAWA (Item description)
+  - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_KODAIJYUUNOKAWA (Item usage)
 
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_002_3
@@ -1332,7 +1332,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_021_1
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_021_1_10
-  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_SIONNOHANA
+  - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_SIONNOHANA
 
 ## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
  Cutscenes
@@ -1381,8 +1381,8 @@
       - 040
         - `STT_BattleMonsterName`:ID_MONSTER_NAME_06801
         - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_AQ_004_4_30
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_SINKANNOKAGITABA (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SINKANNOKAGITABA (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_SINKANNOKAGITABA (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_SINKANNOKAGITABA (Item usage)
       - 200
 
 ## (088) Rubecca & Fiya [Girl Detective Rubecca] {Sub Story}
@@ -1412,8 +1412,8 @@
     - SYSTEXT_QUESTLIST_NAME_AQ_010_1_*
       - 000, 005,
       - 010,
-        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_NUKUSOU (Item description)
-        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_NUKUSOU (Item usage)
+        - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_NUKUSOU (Item description)
+        - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_NUKUSOU (Item usage)
       - 020, 200
 
  ## (090) Village Sanctum [Champion of Rangao Village] {Sub Story}
@@ -1541,21 +1541,21 @@
       - 030
         - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_Comp_KQ_002_4_30 (Collected all items)
       - 040
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ADAMASUREZA (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ADAMASUREZA (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ADAMASUREZA (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ADAMASUREZA (Item usage)
       - 050
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_GANIPPONOKABAN (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_GANIPPONOKABAN (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_GANIPPONOKABAN (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_GANIPPONOKABAN (Item usage)
       - 060
       - 070
       - 080
         - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_Comp_KQ_002_4_80 (Collected all items)
       - 090
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_RENGOKUNOUMOU (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_RENGOKUNOUMOU (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_RENGOKUNOUMOU (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_RENGOKUNOUMOU (Item usage)
       - 100
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_MOMOYONOKABAN (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_MOMOYONOKABAN (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_MOMOYONOKABAN (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_MOMOYONOKABAN (Item usage)
       - 110
       - 200
 
@@ -1576,8 +1576,8 @@
       - 050
       - 200
 
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
         - `STT_Quest_ItemGet`:
           - (Collected some items)
           - (Collected all items)
@@ -1751,7 +1751,7 @@
       - 200
         - `STT_CommonItem`: *_ID_ITEM_RECIPE_BLACKSMITH_SEIOUNOHEKIGA (Item description)
         - `STT_WeaponItem`: *_ID_ITEM_EQUIP_*_SEIOUNO* (Weapon descriptions)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SEIOUNOHEKIGA (Item usage)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_SEIOUNOHEKIGA (Item usage)
 
 ## (213) Titus' Compass {Main Story}
 
@@ -1763,8 +1763,8 @@
   - `STT_CareerStoryVer2`:SYSTXT_CAREER_STORY_xxxx_xxx
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_100_1
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_100_1_10
-  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_MUGENNOZIRYOKUSEKI
-  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_MUGENNOZIRYOKUSEKI
+  - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_MUGENNOZIRYOKUSEKI
+  - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_MUGENNOZIRYOKUSEKI
 
 ## (216) Denny's Hat {Sub Story}
  Dialog
@@ -1790,8 +1790,8 @@
       - SYSTEXT_QUESTLIST_NAME_FQ_102_1_005
       - SYSTEXT_QUESTLIST_NAME_FQ_102_1_010
       - SYSTEXT_QUESTLIST_NAME_FQ_102_1_020
-        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_UWASANOMAMONONOSYASIN (Item description)
-        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_UWASANOMAMONONOSYASIN (Item usage)
+        - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_UWASANOMAMONONOSYASIN (Item description)
+        - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_UWASANOMAMONONOSYASIN (Item usage)
       - SYSTEXT_QUESTLIST_NAME_FQ_102_1_200
 
 ## (218) Desert People Like Meat? {Sub Story}
@@ -1804,8 +1804,8 @@
     - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_FQ_103_1_*
       - 000, 005, 010
       - 020
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KOPENOHUWAHUWAPAN (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KOPENOHUWAHUWAPAN (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_KOPENOHUWAHUWAPAN (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_KOPENOHUWAHUWAPAN (Item usage)
         - `STT_SystemQuest`:SYSTXT_QUEST_030[2-7]0 (Choose which Bronze Knife to give)
       - 030, 200
 
@@ -1820,10 +1820,10 @@
   - `STT_Quest_ItemGet`:
     - SYSTEXT_GetItemText_Mid_FQ_104_1_10 (Collected some Sorcery Souls)
     - SYSTEXT_GetItemText_Comp_FQ_104_1_10 (Collected all Sorcery Souls)
-  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_MARYOKUNORENKON (Item description)
-  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_MARYOKUNORENKON (Item usage)
-  - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_SORUTOKWOTU (Item description)
-  - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_SORUTOKWOTU (Item usage)
+  - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_MARYOKUNORENKON (Item description)
+  - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_MARYOKUNORENKON (Item usage)
+  - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_SORUTOKWOTU (Item description)
+  - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_SORUTOKWOTU (Item usage)
 
 ## (220) A Friend's Request {Sub Story}
 
@@ -1839,16 +1839,16 @@
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_010
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_020
         - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_106_1_10 (Collected Friend Fern)
-        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_TOMOGARANONAE (Item description)
-        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_TOMOGARANONAE (Item usage)
+        - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_TOMOGARANONAE (Item description)
+        - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_TOMOGARANONAE (Item usage)
         - `STT_CommonItem`:*_ID_ITEM_MATERIAL_UMANOFUN (Item description)
         - `STT_UIDouguSys`:ID_TEXT_DOUGUBUKURO_USEABLE_USI_UMANOHUN_1 (Item usage)
         - `STT_UIDouguSys`:ID_TEXT_DOUGUBUKURO_USEABLE_USI_UMANOHUN_2 (Item usage, cont'd)
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_030
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_040
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_050
-        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_KODOMOMUKENOMOKKOKYOHON (Item description)
-        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_KODOMOMUKENOMOKKOKYOHON (Item usage)
+        - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_KODOMOMUKENOMOKKOKYOHON (Item description)
+        - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_KODOMOMUKENOMOKKOKYOHON (Item usage)
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_200
 
 ## (221) Fun-Famished Desert Dwellers {Sub Story}
@@ -1862,8 +1862,8 @@
       - 000, 005, 010, 020
       - 030
         - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_107_1_30 (Collected the item)
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_MANEKINOREITEKI (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_MANEKINOREITEKI (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_MANEKINOREITEKI (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_MANEKINOREITEKI (Item usage)
       - 040, 200
 
 ## (222) Woven Wish {Sub Story}
@@ -1893,18 +1893,18 @@
         - `STT_Quest_ItemGet`:
           - SYSTEXT_GetItemText_Mid_MQ_001_1_10 (Collected some items)
           - SYSTEXT_GetItemText_Comp_MQ_001_1_10 (Collected all items)
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_MERUSANKOMUGI (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_MERUSANKOMUGI (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_MERUSANKOMUGI (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_MERUSANKOMUGI (Item usage)
       - 020
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_392_20_x_x
       - 030
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_392_30_x_x
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_MERUSANKOMUGIKO (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_MERUSANKOMUGIKO (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_MERUSANKOMUGIKO (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_MERUSANKOMUGIKO (Item usage)
       - 040
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_392_40_x_x
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_PANNOKAGO (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_PANNOKAGO (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_PANNOKAGO (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_PANNOKAGO (Item usage)
       - 050
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_392_50_x_x
       - 200
@@ -1947,10 +1947,10 @@
       - 000, 005, 010
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_394_10_x_x
       - 020
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KURENAIJYAMU (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KURENAIJYAMU (Item usage)
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_SIRAYUKIBATA (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SIRAYUKIBATA (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_KURENAIJYAMU (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_KURENAIJYAMU (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_SIRAYUKIBATA (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_SIRAYUKIBATA (Item usage)
         - `STT_EventMonsterName_2nd`: MQ_001_3(_BATTLENAME)
       - 030
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_394_30_x_x
@@ -1972,11 +1972,11 @@
     - 000, 005, 010, 020
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_395_10_x_x
     - 023
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_PIYOPIYOMAME (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_PIYOPIYOMAME (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_PIYOPIYOMAME (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_PIYOPIYOMAME (Item usage)
     - 030
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KOKKETYAN (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KOKKETYAN (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_KOKKETYAN (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_KOKKETYAN (Item usage)
     - 040
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_395_40_x_x
     - 200
@@ -1994,8 +1994,8 @@
     - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_001_5_*
       - 000, 005, 010
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_396_10_x_x
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_GURENNODAIHOUSEKI (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_GURENNODAIHOUSEKI (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_GURENNODAIHOUSEKI (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_GURENNODAIHOUSEKI (Item usage)
       - 020
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_396_20_x_x
       - 030
@@ -2020,8 +2020,8 @@
       - 040
       - 200
 
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KIRAKIRASITAHON (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KIRAKIRASITAHON (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_KIRAKIRASITAHON (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_KIRAKIRASITAHON (Item usage)
         - `STT_PT_Talk`:
         - `STT_Quest_ItemGet`:
           - (Collected some items)
@@ -2041,8 +2041,8 @@
     - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_002_2_*
       - 000, 005, 010
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_398_10_*_*
-        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_RUKORIANOTEGAMI (Item description)
-        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_RUKORIANOTEGAMI (Item usage)
+        - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_RUKORIANOTEGAMI (Item description)
+        - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_RUKORIANOTEGAMI (Item usage)
       - 015
       - 020
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_398_20_x_x
@@ -2065,11 +2065,11 @@
           - SYSTEXT_GetItemText_Mid_MQ_002_3_10 (Collected some items)
           - SYSTEXT_GetItemText_Comp_MQ_002_3_10 (Collected all items)
       - 020
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_HUWAHUWAURU (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_HUWAHUWAURU (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_HUWAHUWAURU (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_HUWAHUWAURU (Item usage)
       - 030
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KIREINATUTUMI (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KIREINATUTUMI (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_KIREINATUTUMI (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_KIREINATUTUMI (Item usage)
       - 040
       - 050
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_399_50_x_x
@@ -2090,8 +2090,8 @@
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_400_10_x_x
       - 020
         - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_Comp_MQ_002_4_10 (Collected item)
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_YASURAGINOKOU (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_YASURAGINOKOU (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_YASURAGINOKOU (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_YASURAGINOKOU (Item usage)
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_400_20_flag10043off_x_x
       - 023
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_400_20_flag10043on_x_x (Read the memo on the mayor's door)
@@ -2147,8 +2147,8 @@
       - 000,005,010
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_403_10_x_x
         - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_MQ_003_2_10
-        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_OUGONNOOUSYAKU (Item description)
-        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_OUGONNOOUSYAKU (Item usage)
+        - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_OUGONNOOUSYAKU (Item description)
+        - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_OUGONNOOUSYAKU (Item usage)
       - 020
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_403_20_x_x
       - 030
@@ -2194,8 +2194,8 @@
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_405_30_x_x
       - 040
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_405_40_x_x
-        - `STT_DaijinamonoItem`:*_ID_ITEM_DAIJINAMONO_GINNOKAMEO (Item description)
-        - `STT_UIDouguSys`:ID_TEXT_DAIJINAMONO_GINNOKAMEO (Item usage)
+        - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_GINNOKAMEO (Item description)
+        - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_GINNOKAMEO (Item usage)
       - 200
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_405_200_x_x
 
@@ -2215,8 +2215,8 @@
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_406_20_x_x
       - 030
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_406_30_x_x
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_SERAFINOTEGAMI (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SERAFINOTEGAMI (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_SERAFINOTEGAMI (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_SERAFINOTEGAMI (Item usage)
       - 200
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_406_200_x_x
 
@@ -2242,12 +2242,12 @@
       - 030
         - `STT_PT_Talk`: PT_TALK_TXT_27_23_408_30_x_x
         - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_Comp_MQ_005_1_20 (Collected all items)
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_JYOUKANOHABU (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_JYOUKANOHABU (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_JYOUKANOHABU (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_JYOUKANOHABU (Item usage)
       - 040
         - `STT_PT_Talk`: PT_TALK_TXT_27_23_408_40_x_x
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_HORONOKENKYUUSEIKA (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_HORONOKENKYUUSEIKA (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_HORONOKENKYUUSEIKA (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_HORONOKENKYUUSEIKA (Item usage)
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_23_408_200_x_x
 
@@ -2282,13 +2282,13 @@
           - Comp_AQ_016_2_10 (Collected some items)
           - BattleFin_AQ_016_2_10 (Collected all items)
       - 020
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KAENHABANERO (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KAENHABANERO (Item usage)
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_KINNOTAMAGO (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_KINNOTAMAGO (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_KAENHABANERO (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_KAENHABANERO (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_KINNOTAMAGO (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_KINNOTAMAGO (Item usage)
       - 030
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ZANKURONEPAN (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ZANKURONEPAN (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ZANKURONEPAN (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ZANKURONEPAN (Item usage)
       - 040, 200
 
 ## (244) A Hero Saves All [Hero & Witch Finale] {Sub Story}
@@ -2302,8 +2302,8 @@
   - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_AQ_016_3
     - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_AQ_016_3_*
       - 000, 005, 010
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_PANPANININOTO (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_PANPANININOTO (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_PANPANININOTO (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_PANPANININOTO (Item usage)
       - 020, 030, 040, 050, 060, 200
 
 ## (248) Frozen Folk [Desert Thirst Quenchers] {Sub Story}
@@ -2322,10 +2322,10 @@
         - `STT_Quest_ItemGet`:
           - SYSTEXT_GetItemText_Comp_AQ_018_1_10 (Collected some items)
           - SYSTEXT_GetItemText_BattleFin_AQ_018_1_10 (Collected all items)
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_RONUNINZIN (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_RONUNINZIN (Item usage)
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_SARYUUKOTU (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SARYUUKOTU (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_RONUNINZIN (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_RONUNINZIN (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_SARYUUKOTU (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_SARYUUKOTU (Item usage)
       - 200
 
 ## (249) The Vengeful Spirit's Identity [Desert Thirst Quenchers] {Sub Story}
@@ -2353,8 +2353,8 @@
     - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_AQ_018_3_*
       - 000, 005, 010
       - 020
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_GUSYOUNOREIHAI (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_GUSYOUNOREIHAI (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_GUSYOUNOREIHAI (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_GUSYOUNOREIHAI (Item usage)
         - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_*
           - Mid_AQ_018_3_10
           - Comp_AQ_018_3_10
@@ -2364,26 +2364,65 @@
       - 200
         - `STT_Syougou`: NAME_SYOUGOU_QUEST_STORY_18
 
-## (252) The Master's Special Lesson [Teach of All Things] {Super Useful}
+## (252) The Master's Special Lesson [Teacher of All Things] {Super Useful}
  Cutscenes
-  - TBD
+  - `eventTextCsKq21111Client.win32`
 
  Dialog
-  - TBD
+  - `eventTextIeR4DarmTmplrServer.win32` (T. Alltrades Abbey)
 
  The Story So Far
-  - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_KQ_111_1
-    - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_KQ_111_1_\*
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_111\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_111\_1\_\*
       - 000, 005, 010
       - 020
+        - `STT_EventMonsterName_2nd`: KQ\_111\_1
       - 200
 
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
-        - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`:
-          - (Collected some items)
-          - (Collected all items)
+## (253) The Master's Source of Worry [Teacher of All Things] {Super Useful}
+ Cutscenes
+  - `eventTextCsKq21112Client.win32`
+
+ Dialog
+  - `eventTextIeR4DarmTmplrServer.win32` (T. Alltrades Abbey)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_111\_2
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_111\_1\_\*
+      - 000, 005, 010
+      - 020
+        - `STT_EventMonsterName_2nd`: KQ\_111\_2
+      - 200
+
+## (254) The Master's Top Disciple [Teacher of All Things] {Super Useful}
+ Cutscenes
+  - `eventTextCsKq21113Client.win32`
+
+ Dialog
+  - `eventTextIeR4DarmTmplrServer.win32` (T. Alltrades Abbey)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_111\_3
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_111\_3\_\*
+      - 000, 005, 010
+      - 020
+        - `STT_EventMonsterName_2nd`: KQ\_111\_3
+      - 200
+
+## (255) [Teacher of All Things] {Super Useful}
+ Cutscenes
+  - `eventTextCsKq21113Client.win32`
+
+ Dialog
+  - `eventTextIeR4DarmTmplrServer.win32` (T. Alltrades Abbey)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_111\_4
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_111\_4\_\*
+      - 000, 005, 010
+      - 020
+        - `STT_EventMonsterName_2nd`: KQ\_111\_4
+      - 200
 
 ## (256) Forbidden Box [Keymasters' Challenges] {Super Useful}
  Dialog
@@ -2395,15 +2434,15 @@
     - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_KQ_020_2_*
       - 000, 005, 010
       - 020
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_AKAZUNOKOBAKO (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_AKAZUNOKOBAKO_0(1-2) (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_AKAZUNOKOBAKO (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_AKAZUNOKOBAKO_0(1-2) (Item usage)
         - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_Comp_KQ_020_2_20_(1-2)
       - 030
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_AKAZUNOKOBAKO (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_AKAZUNOKOBAKO_03 (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_AKAZUNOKOBAKO (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_AKAZUNOKOBAKO_03 (Item usage)
       - 040
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_AKAZUNOKOBAKO (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_AKAZUNOKOBAKO_04 (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_AKAZUNOKOBAKO (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_AKAZUNOKOBAKO_04 (Item usage)
       - 200
 
 ## (257) Wish For Legendary Armor {Super Useful}
@@ -2418,14 +2457,14 @@
       - 020
         - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_Comp_KQ_139_1_20 (Collected all items)
       - 030
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_SYAKUNETUNOKAKERA (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_SYAKUNETUNOKAKERA (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_SYAKUNETUNOKAKERA (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_SYAKUNETUNOKAKERA (Item usage)
       - 040
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_TETSUNOKINKONOKAGI (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_TETSUNOKINKONOKAGI (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_TETSUNOKINKONOKAGI (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_TETSUNOKINKONOKAGI (Item usage)
       - 200
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_TETSUNOKINKONO (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_TETSUNOKINKONO (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_TETSUNOKINKONO (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_TETSUNOKINKONO (Item usage)
 
 ## (258) Queen Julia's Wish {Main Story}
  Cutscenes
@@ -2450,8 +2489,8 @@
           - Comp_MQ_008_1_20 (Collected all items)
       - 030
         - `STT_PT_Talk`: PT_TALK_TXT_27_23_411_30_x_x
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_GEKKOUNOKINSI (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_GEKKOUNOKINSI (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_GEKKOUNOKINSI (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_GEKKOUNOKINSI (Item usage)
       - 040
         - `STT_PT_Talk`: PT_TALK_TXT_27_23_411_40_x_x
       - 050
@@ -2477,11 +2516,11 @@
     - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_MQ_006_1_*
       - 000, 005, 010
         - `STT_PT_Talk`: PT_TALK_TXT_27_25_409_10_x_x
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_* (Item description)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_* (Item description)
           - WARUDOSUIGENNOMIZU
           - RONUJYURINTAINOKUSA
           - DEFERUKOUYANOISI
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_* (Item usage)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_* (Item usage)
           - WARUDOSUIGENNOMIZU
           - RONUJYURINTAINOKUSA
           - DEFERUKOUYANOISI
@@ -2533,19 +2572,19 @@
     - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_MQ_011_1_\*
       - 000, 005, 010
         - `STT_PT_Talk`: PT_TALK_TXT_27_30_438_10_\*_\*
-        - `STT_DaijinamonoItem`: \*_ID_ITEM_DAIJINAMONO_USUBENINOTAKARAGAI (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_USUBENINOTAKARAGAI (Item usage)
+        - `STT_DaijinamonoItem`: \\*\_ID\_ITEM\_DAIJINAMONO\_USUBENINOTAKARAGAI (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_USUBENINOTAKARAGAI (Item usage)
         - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_\*
           - Comp_MQ_011_1_10 (Collected some items)
           - BattleFin_MQ_011_1_10 (Collected all items)
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_HAKUBAINOEDA (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_HAKUBAINOEDA (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_HAKUBAINOEDA (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_HAKUBAINOEDA (Item usage)
       - 020
         - `STT_PT_Talk`: PT_TALK_TXT_27_30_438_20_\*_\*
       - 030
         - `STT_PT_Talk`: PT_TALK_TXT_27_30_438_30_\*_\*
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_MONSERONOYUNOHANA (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_MONSERONOYUNOHANA (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_MONSERONOYUNOHANA (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_MONSERONOYUNOHANA (Item usage)
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_30_438_200_\*_\*
 
@@ -2567,8 +2606,8 @@
       - 060
       - 200
 
-        - `STT_DaijinamonoItem`: *_ID_ITEM_DAIJINAMONO_ (Item description)
-        - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO_ (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
         - `STT_PT_Talk`:
         - `STT_Quest_ItemGet`:
           - (Collected some items)
