@@ -2588,6 +2588,47 @@
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_30_438_200_\*_\*
 
+## (262) Singing On The Waves {Main Story}
+ Cutscenes
+  - n/a
+
+ Dialog
+  - `eventTextIeR2CocoTownrServer.win32` (T. Cocolata Beach - Log Cabin)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_013\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_013\_1\_\*
+      - 000, 005, 010
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_30\_372\_10\_\*
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_Comp\_MQ\_013\_1\_10 (Collected all items)
+      - 015
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_30\_372\_15\_\*
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ZIGOKUNOYASURI (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ZIGOKUNOYASURI (Item usage)
+      - 200
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_30\_372\_200\_\*
+
+## (263) The Troubled Instrument Maker {Main Story}
+ Cutscenes
+  - ``
+
+ Dialog
+  - `eventTextIeR2CocoTownrServer.win32` (T. Cocolata Beach - Log Cabin)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_018\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_018\_1\_\*
+      - 000, 005, 010
+      - 020
+      - 200
+
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`:
+          - (Collected some items)
+          - (Collected all items)
+
 ## (266) Juaro & Zodera [Career Change & Calling] {Main Story}
  Cutscenes
   - TBD
