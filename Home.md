@@ -1324,6 +1324,27 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_002_3
 
+## (077) Super Secret Sorting Technique [Teach Me! Miracle Sorting Technique] {Super Useful}
+ Cutscenes
+  - n/a
+
+ Dialog
+  - `eventTextIeG1RackTownServer.win32` (Medal Owner's Mansion - Luckland Island)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_008\_2
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_008\_2\_\*
+      - 000, 005, 010
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_*
+          - Comp_KQ_008_2_10 (Collected some items)
+          - BattleFin_KQ_008_2_10 (Collected all items)
+      - 020
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_NIZIIROBANENOSIKIRI (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_NIZIIROBANENOSIKIRI (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_UMIKAZENOKOWAKEBUKURO (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_UMIKAZENOKOWAKEBUKURO (Item usage)
+      - 030, 040, 200
+
 ## (078) Floriography of Asters {Sub Story}
  Dialog
   - `eventTextIeW3VeriCastServer.win32` (Verinard Castle)
