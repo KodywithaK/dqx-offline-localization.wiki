@@ -1002,13 +1002,13 @@
  The Story So Far
   - `(0/)` `STT_CareerStoryVer2`: SYSTXT\_CAREER\_STORY\_
     - `STT_PT_Talk`:
-  - `STT_QuestListName`:
-    - `STT_QuestListDetail`:
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
 
         - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
         - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`:
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
           - (Collected some items)
           - (Collected all items)
 
@@ -2674,6 +2674,32 @@
         - `STT_Quest_ItemGet`:
           - (Collected some items)
           - (Collected all items)
+
+## (272) Gathering! Crown of Wisdom {Main Story}
+ Cutscenes
+  - `eventTextCsMq20191Client.win32`
+
+ Dialog
+  - `eventTextIeR2GranCastrServer.win32` (T. Gran Zedora Castle)
+  - `eventTextIeR2GranScrtrServer.win32` (T. Gran Zedora Castle - Secret Meeting Room)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_019\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_019\_1\_\*
+      - 000
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_447\_0\_\*\_\*
+      - 005
+      - 010
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_447\_10\_\*\_\*
+      - 020
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_447\_20\_\*\_\*
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_Comp\_MQ\_019\_1\_20 (Collected all items)
+      - 030
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_447\_30\_\*\_\*
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_MAKOURENZU (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_MAKOURENZU (Item usage)
+      - 200
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_447\_200\_\*\_\*
 
  ## (286) Like A Guiding Light [Level Cap Increase] {Super Useful}
  Cutscenes
