@@ -977,22 +977,54 @@
 
 </details>
 
-<details><summary>Sub Story</summary>
-
-## Hero & Witch Finale (242-244; Story of T. Melsandy Village Epilogue)
- Cutscenes
- - `eventTextCsAq20161Client.win32`
- - `eventTextCsAq20162Client.win32`
- - `eventTextCsAq20163Client.win32`
- Dialog
- - `eventTextIeR3MelsTownfServer.win32`
- - `eventTextIeR3MelsTownrServer.win32`
-
-</details>
-
 <details><summary><h1>Quests</h1></summary>
 
-## (XXX) Template
+|           |           |           |           |           |           |           |           |           |           |           
+|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|:---------:|
+|[000](#000)|[001](#001)|[002](#002)|[003](#003)|[004](#004)|[005](#005)|[006](#006)|[007](#007)|[008](#008)|[009](#009)|
+|[010](#010)|[011](#011)|[012](#012)|[013](#013)|[014](#014)|[015](#015)|[016](#016)|[017](#017)|[018](#018)|[019](#019)|
+|[020](#020)|[021](#021)|[022](#022)|[023](#023)|[024](#024)|[025](#025)|[026](#026)|[027](#027)|[028](#028)|[029](#029)|
+|[030](#030)|[031](#031)|[032](#032)|[033](#033)|[034](#034)|[035](#035)|[036](#036)|[037](#037)|[038](#038)|[039](#039)|
+|[040](#040)|[041](#041)|[042](#042)|[043](#043)|[044](#044)|[045](#045)|[046](#046)|[047](#047)|[048](#048)|[049](#049)|
+|[050](#050)|[051](#051)|[052](#052)|[053](#053)|[054](#054)|[055](#055)|[056](#056)|[057](#057)|[058](#058)|[059](#059)|
+|[060](#060)|[061](#061)|[062](#062)|[063](#063)|[064](#064)|[065](#065)|[066](#066)|[067](#067)|[068](#068)|[069](#069)|
+|[070](#070)|[071](#071)|[072](#072)|[073](#073)|[074](#074)|[075](#075)|[076](#076)|[077](#077)|[078](#078)|[079](#079)|
+|[080](#080)|[081](#081)|[082](#082)|[083](#083)|[084](#084)|[085](#085)|[086](#086)|[087](#087)|[088](#088)|[089](#089)|
+|[090](#090)|[091](#091)|[092](#092)|[093](#093)|[094](#094)|[095](#095)|[096](#096)|[097](#097)|[098](#098)|[099](#099)|
+|[100](#100)|[101](#101)|[102](#102)|[103](#103)|[104](#104)|[105](#105)|[106](#106)|[107](#107)|[108](#108)|[109](#109)|
+|[110](#110)|[111](#111)|[112](#112)|[113](#113)|[114](#114)|[115](#115)|[116](#116)|[117](#117)|[118](#118)|[119](#119)|
+|[120](#120)|[121](#121)|[122](#122)|[123](#123)|[124](#124)|[125](#125)|[126](#126)|[127](#127)|[128](#128)|[129](#129)|
+|[130](#130)|[131](#131)|[132](#132)|[133](#133)|[134](#134)|[135](#135)|[136](#136)|[137](#137)|[138](#138)|[139](#139)|
+|[140](#140)|[141](#141)|[142](#142)|[143](#143)|[144](#144)|[145](#145)|[146](#146)|[147](#147)|[148](#148)|[149](#149)|
+|[150](#150)|[151](#151)|[152](#152)|[153](#153)|[154](#154)|[155](#155)|[156](#156)|[157](#157)|[158](#158)|[159](#159)|
+|[160](#160)|[161](#161)|[162](#162)|[163](#163)|[164](#164)|[165](#165)|[166](#166)|[167](#167)|[168](#168)|[169](#169)|
+|[170](#170)|[171](#171)|[172](#172)|[173](#173)|[174](#174)|[175](#175)|[176](#176)|[177](#177)|[178](#178)|[179](#179)|
+|[180](#180)|[181](#181)|[182](#182)|[183](#183)|[184](#184)|[185](#185)|[186](#186)|[187](#187)|[188](#188)|[189](#189)|
+|[190](#190)|[191](#191)|[192](#192)|[193](#193)|[194](#194)|[195](#195)|[196](#196)|[197](#197)|[198](#198)|[199](#199)|
+|[200](#200)|[201](#201)|[202](#202)|[203](#203)|[204](#204)|[205](#205)|[206](#206)|[207](#207)|[208](#208)|[209](#209)|
+|[210](#210)|[211](#211)|[212](#212)|[213](#213)|[214](#214)|[215](#215)|[216](#216)|[217](#217)|[218](#218)|[219](#219)|
+|[220](#220)|[221](#221)|[222](#222)|[223](#223)|[224](#224)|[225](#225)|[226](#226)|[227](#227)|[228](#228)|[229](#229)|
+|[230](#230)|[231](#231)|[232](#232)|[233](#233)|[234](#234)|[235](#235)|[236](#236)|[237](#237)|[238](#238)|[239](#239)|
+|[240](#240)|[241](#241)|[242](#242)|[243](#243)|[244](#244)|[245](#245)|[246](#246)|[247](#247)|[248](#248)|[249](#249)|
+|[250](#250)|[251](#251)|[252](#252)|[253](#253)|[254](#254)|[255](#255)|[256](#256)|[257](#257)|[258](#258)|[259](#259)|
+|[260](#260)|[261](#261)|[262](#262)|[263](#263)|[264](#264)|[265](#265)|[266](#266)|[267](#267)|[268](#268)|[269](#269)|
+|[270](#270)|[271](#271)|[272](#272)|[273](#273)|[274](#274)|[275](#275)|[276](#276)|[277](#277)|[278](#278)|[279](#279)|
+|[280](#280)|[281](#281)|[282](#282)|[283](#283)|[284](#284)|[285](#285)|[286](#286)|[287](#287)|
+
+<!--
+REGEX for QuestIDs
+
+SEARCH:
+```
+(?<= ?## \((\d\d\d)\).*)(?=$)
+```
+REPLACE:
+```
+ <a id="$1"></a>
+```
+-->
+
+## (XXX) Template <a id="000"></a>
  Cutscenes
   - `TBD`
 
@@ -1012,7 +1044,7 @@
           - (Collected some items)
           - (Collected all items)
 
- ## (001) Love & Trust Depository {Super Useful}
+ ## (001) Love & Trust Depository {Super Useful} <a id="001"></a>
  Dialog
   - `eventTextSysQuestsServer.win32`
     - 43979
@@ -1021,7 +1053,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_001_1
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_001_1_10_2
 
- ## (002) Welcome to the Adventurers' Tavern! {Super Useful}
+ ## (002) Welcome to the Adventurers' Tavern! {Super Useful} <a id="002"></a>
  Dialog
   - `eventTextSysQuestsServer.win32`
     - 61924
@@ -1029,7 +1061,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_007
 
-## (003) Travel Concierge {Super Useful}
+## (003) Travel Concierge {Super Useful} <a id="003"></a>
  Dialog
   - `eventTextSysQuestsServer.win32`
     - 48565
@@ -1038,7 +1070,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_005_1
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_005_1_10
 
-## (004) Put Your Feelings Into Flowers {Sub Story}
+## (004) Put Your Feelings Into Flowers {Sub Story} <a id="004"></a>
  Dialog
   - `eventTextIeE2AzurTownServer.win32` (Windy City Azlan)
 
@@ -1052,7 +1084,7 @@
         - ``STT_UIDouguSys``:ID\_TEXT\_DAIJINAMONO\_KAZAOTONOYURI (Item usage)
       - 020,030,040,200
 
- ## (005) Herbal Warrior & Rich Soil {Sub Story}
+ ## (005) Herbal Warrior & Rich Soil {Sub Story} <a id="005"></a>
  Dialog
   - eventTextIeO2GlenTownServer.win32
 
@@ -1066,7 +1098,7 @@
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_MADOHANDORO (Item usage)
       - 200
 
- ## (006) Washed-Up Love Letter {Sub Story}
+ ## (006) Washed-Up Love Letter {Sub Story} <a id="006"></a>
  Dialog
   - `eventTextIeW2JureTownServer.win32`
   - `eventTextIeW2MuzeFldnServer.win32` (Kyurarana Coast)
@@ -1075,7 +1107,7 @@
    - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_010_1
    - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_010_1_10
 
- ## (007) An Immature Old Man's Big Trick {Sub Story}
+ ## (007) An Immature Old Man's Big Trick {Sub Story} <a id="007"></a>
  Dialog
   - `eventTextIeD2GataTownServer.win32` (Mount Gatara)
   - `eventTextIeD2GataFldServer.win32` (Gatara Fields)
@@ -1084,21 +1116,21 @@
    - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_011_1
 
 
- ## (010) Actress In A Rugged Town
+ ## (010) Actress In A Rugged Town <a id="010"></a>
  Dialog
   - `eventTextIeO2GlenTownServer.win32`
 
  The Story So Far
    - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_033_1
 
- ## (011) Spellbound By Equipment Sets {Sub Story}
+ ## (011) Spellbound By Equipment Sets {Sub Story} <a id="011"></a>
  Dialog
   - `eventTextIeW2JureTownServer.win32`
 
  The Story So Far
    - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_034_1
 
-## (013) Show Me A Nostalgic Title! {Sub Story}
+## (013) Show Me A Nostalgic Title! {Sub Story} <a id="013"></a>
  Dialog
   - eventTextIeP2OlfeTownServer.win32
 
@@ -1110,7 +1142,7 @@
         - `STT_Syougou`:NAME_SYOUGOU_ITEM_COUNT_03
       - 200
 
- ## (014) Stubborn Craftsman's Son [Rumored Item Bag Workshop] {Super Useful}
+ ## (014) Stubborn Craftsman's Son [Rumored Item Bag Workshop] {Super Useful} <a id="014"></a>
  Dialog
   - `eventTextIeW2JureIdo1Server.win32` (Julet - Well)
 
@@ -1121,7 +1153,7 @@
    - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_BattleFin_KQ_002_1_10
    - `STT_Quest_PerticularReward`:TEXT_QUESTPARTICULARREWARD_KQ_002_1
 
-## (016) Pit-A-Pat Steam Incident {Useful}
+## (016) Pit-A-Pat Steam Incident {Useful} <a id="016"></a>
 
  Dialog
   - `eventTextIeE2AzurTownServer.win32:48794
@@ -1130,7 +1162,7 @@
  The Story So Far
   - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_KQ_024_1_XXX
 
-## (017) Ride On, Dolboard! {Super Useful}
+## (017) Ride On, Dolboard! {Super Useful} <a id="017"></a>
 
  Cutscenes
   - `eventTextCsKq10251Client.win32`
@@ -1142,7 +1174,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_025_1
 
- ## (019) Medal Owner's Remorse {Super Useful}
+ ## (019) Medal Owner's Remorse {Super Useful} <a id="019"></a>
 
  Cutscenes
   - `eventTextCsY11Client.win32` (Introduction to Mini Medal Mansion Owner, Golek)
@@ -1154,7 +1186,7 @@
  The Story So Far
    - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_006_1
 
- ## (020) Super Sorting Technique [Teach Me! Miracle Sorting Technique] {Super Useful}
+ ## (020) Super Sorting Technique [Teach Me! Miracle Sorting Technique] {Super Useful} <a id="020"></a>
 
  Dialog
   - `eventTextIeG1RackTownServer.win32` (Luckland Island)
@@ -1173,7 +1205,7 @@
   - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_WAKUTINNOHUKURO (Vaccine Bag - item info)
   - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_WAKUTINNOHUKURO (Vaccine Bag - item use)
 
- ## (021) The Master of Fishing [Faraway Fishing Path] {Sub Story}
+ ## (021) The Master of Fishing [Faraway Fishing Path] {Sub Story} <a id="021"></a>
 
  Dialog
   - `eventTextIeG1RendPortServer.win32` (South Port Lendor)
@@ -1181,7 +1213,7 @@
  The Story So Far
    - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_112_1
 
- ## (025) Cook Around The Clock {Sub Story}
+ ## (025) Cook Around The Clock {Sub Story} <a id="025"></a>
 
  Dialog
   - `eventTextIeO3GartCastServer.win32` (Gartlant Castle)
@@ -1191,7 +1223,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_014_1
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_014_1_10
 
- ## (028) In Search of True Beauty {Sub Story}
+ ## (028) In Search of True Beauty {Sub Story} <a id="028"></a>
  Cutscenes
   - TBD
 
@@ -1201,7 +1233,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_017_1
 
-## (030) Keymaster's Box [Keymasters' Challenges] {Super Useful}
+## (030) Keymaster's Box [Keymasters' Challenges] {Super Useful} <a id="030"></a>
  Dialog
   - `eventTextIeP3MegiCastServer.win32`
 
@@ -1209,7 +1241,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_020
   - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_NAZONOKOBAKO_*
 
- ## (033) I Love To Cook ♪
+ ## (033) I Love To Cook ♪ <a id="033"></a>
  Cutscenes
   - TBD
 
@@ -1219,7 +1251,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_022_1
 
- ## (046) Oath Of The Red Sun {Useful}
+ ## (046) Oath Of The Red Sun {Useful} <a id="046"></a>
  Cutscenes
   - TBD
 
@@ -1231,7 +1263,7 @@
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_043_1_10
   - `STT_Quest_PerticularReward`:TEXT_QUESTPARTICULARREWARD_KQ_043_1
 
- ## (050) Wandering Monster [Spirit Swordsman's Sorrow] {Sub Story}
+ ## (050) Wandering Monster [Spirit Swordsman's Sorrow] {Sub Story} <a id="050"></a>
  Cutscenes
   - `eventTextCsAq10111Client.win32`
 
@@ -1241,7 +1273,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_011_1
 
- ## (051) The Past Revealed [Spirit Swordsman's Sorrow] {Sub Story}
+ ## (051) The Past Revealed [Spirit Swordsman's Sorrow] {Sub Story} <a id="051"></a>
  Cutscenes
   - `eventTextCsAq10112Client.win32`
 
@@ -1252,7 +1284,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_011_2
 
- ## (052) Awakened Swordsman [Spirit Swordsman's Sorrow] {Sub Story}
+ ## (052) Awakened Swordsman [Spirit Swordsman's Sorrow] {Sub Story} <a id="052"></a>
  Cutscenes
   - `eventTextCsAq10113Client.win32`
 
@@ -1263,7 +1295,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_011_3
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_AQ_011_3_10
 
- ## (053) The Standing Guardian [Spirit Swordsman's Sorrow] {Sub Story}
+ ## (053) The Standing Guardian [Spirit Swordsman's Sorrow] {Sub Story} <a id="053"></a>
  Cutscenes
   - `eventTextCsAq10114Client.win32`
 
@@ -1273,7 +1305,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_011_4
 
- ## (054) Passed-Down Proof [Spirit Swordsman's Sorrow] {Sub Story}
+ ## (054) Passed-Down Proof [Spirit Swordsman's Sorrow] {Sub Story} <a id="054"></a>
  Cutscenes
   - `eventTextCsAq10115Client.win32`
 
@@ -1284,7 +1316,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_011_5
   - `STT_Syougou`:NAME_SYOUGOU_QUEST_STORY_11
 
- ## (060) Cat Burglary Is No Good Meow [I Want To Forgive Meow] {Sub Story}
+ ## (060) Cat Burglary Is No Good Meow [I Want To Forgive Meow] {Sub Story} <a id="060"></a>
  Cutscenes
   - `eventTextCsAq10051Client.win32`
 
@@ -1295,7 +1327,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_005_1
 
-## (065) Find Nibel's Ring! [Dolls' Ragnarok] {Sub Story}
+## (065) Find Nibel's Ring! [Dolls' Ragnarok] {Sub Story} <a id="065"></a>
  Cutscenes
   - eventTextCsAq10021Client.win32
 
@@ -1312,7 +1344,7 @@
         - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_SENSISIGURUDO (Item usage)
       - 030, 200
 
- ## (076) Father & Son [Rumored Item Bag Workshop] {Super Useful}
+ ## (076) Father & Son [Rumored Item Bag Workshop] {Super Useful} <a id="076"></a>
 
  Dialog
   - `eventTextIeW2JureIdo1Server.win32` (Julet - Bolter's Bag Workshop)
@@ -1324,7 +1356,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_002_3
 
-## (077) Super Secret Sorting Technique [Teach Me! Miracle Sorting Technique] {Super Useful}
+## (077) Super Secret Sorting Technique [Teach Me! Miracle Sorting Technique] {Super Useful} <a id="077"></a>
  Cutscenes
   - n/a
 
@@ -1345,7 +1377,7 @@
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_UMIKAZENOKOWAKEBUKURO (Item usage)
       - 030, 040, 200
 
-## (078) Floriography of Asters {Sub Story}
+## (078) Floriography of Asters {Sub Story} <a id="078"></a>
  Dialog
   - `eventTextIeW3VeriCastServer.win32` (Verinard Castle)
   - `eventTextIeW3VeriFldeServer.win32` (Verinard South - Daybreak Coast)
@@ -1355,7 +1387,7 @@
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_FQ_021_1_10
   - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_SIONNOHANA
 
-## (084) That's Worrying [Girl Detective Rubecca] {Sub Story}
+## (084) That's Worrying [Girl Detective Rubecca] {Sub Story} <a id="084"></a>
  Cutscenes
   - `eventTextCsAq10041Client.win32`
 
@@ -1366,7 +1398,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_004_1
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_AQ_004_1_10
 
-## (085) Forbidden Lullaby [Girl Detective Rubecca] {Sub Story}
+## (085) Forbidden Lullaby [Girl Detective Rubecca] {Sub Story} <a id="085"></a>
  Cutscenes
   - `eventTextCsAq10042Client.win32`
 
@@ -1377,7 +1409,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_004_2
 
-## (086) A Girl Who Invokes Death [Girl Detective Rubecca] {Sub Story}
+## (086) A Girl Who Invokes Death [Girl Detective Rubecca] {Sub Story} <a id="086"></a>
  Cutscenes
   - `eventTextCsAq10043Client.win32`
 
@@ -1387,7 +1419,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_004_3
 
-## (087) The End's Voice [Girl Detective Rubecca] {Sub Story}
+## (087) The End's Voice [Girl Detective Rubecca] {Sub Story} <a id="087"></a>
  Cutscenes
   - `eventTextCsAq10044Client.win32`
 
@@ -1406,7 +1438,7 @@
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_SINKANNOKAGITABA (Item usage)
       - 200
 
-## (088) Rubecca & Fiya [Girl Detective Rubecca] {Sub Story}
+## (088) Rubecca & Fiya [Girl Detective Rubecca] {Sub Story} <a id="088"></a>
  Cutscenes
   - `eventTextCsAq10045Client.win32`
 
@@ -1421,7 +1453,7 @@
         - `STT_EventMonsterName`:AQ_WED1_5
       - 030, 200
 
-## (089) Snowy Mountain Search [Champion of Rangao Village] {Sub Story}
+## (089) Snowy Mountain Search [Champion of Rangao Village] {Sub Story} <a id="089"></a>
  Cutscenes
   - `eventTextCsAq10101Client.win32`
 
@@ -1437,7 +1469,7 @@
         - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_NUKUSOU (Item usage)
       - 020, 200
 
- ## (090) Village Sanctum [Champion of Rangao Village] {Sub Story}
+ ## (090) Village Sanctum [Champion of Rangao Village] {Sub Story} <a id="090"></a>
  Cutscenes
   - `eventTextCsAq10102Client.win32`
 
@@ -1448,7 +1480,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_010_2
 
- ## (091) Village King's Decision [Champion of Rangao Village] {Sub Story}
+ ## (091) Village King's Decision [Champion of Rangao Village] {Sub Story} <a id="091"></a>
  Cutscenes
   - `eventTextCsAq10103Client.win32`
 
@@ -1459,7 +1491,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_010_3
 
- ## (092) Battle's Curse [Champion of Rangao Village] {Sub Story}
+ ## (092) Battle's Curse [Champion of Rangao Village] {Sub Story} <a id="092"></a>
  Cutscenes
   - `eventTextCsAq10104Client.win32`
 
@@ -1469,7 +1501,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_010_4
 
- ## (093) Reaper's Judgment [Champion of Rangao Village] {Sub Story}
+ ## (093) Reaper's Judgment [Champion of Rangao Village] {Sub Story} <a id="093"></a>
  Cutscenes
   - `eventTextCsAq10105Client.win32`
 
@@ -1479,7 +1511,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_010_5
 
- ## (104) To Purchase A Plushie {Sub Story}
+ ## (104) To Purchase A Plushie {Sub Story} <a id="104"></a>
  Cutscenes
   - `eventTextCsFq10011Client.win32`
 
@@ -1491,7 +1523,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_001_1
   - `STT_DaijinamonoItem`:NAME_ID_ITEM_DAIJINAMONO_TYOKOSINNUIGURUMI
 
- ## (106) King's Hunting [Gazbaran's Fang] {Sub Story}
+ ## (106) King's Hunting [Gazbaran's Fang] {Sub Story} <a id="106"></a>
  Cutscenes
   - `eventTextCsAq10121Client.win32`
 
@@ -1503,7 +1535,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_012_1
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_AQ_012_1_20
 
- ## (107) Move Out! Rescue Party [Gazbaran's Fang] {Sub Story}
+ ## (107) Move Out! Rescue Party [Gazbaran's Fang] {Sub Story} <a id="107"></a>
  Cutscenes
   - `eventTextCsAq10122Client.win32`
 
@@ -1513,7 +1545,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_012_2
 
- ## (108) Who's The Traitor!? [Gazbaran's Fang] {Sub Story}
+ ## (108) Who's The Traitor!? [Gazbaran's Fang] {Sub Story} <a id="108"></a>
  Cutscenes
   - `eventTextCsAq10123Client.win32`
 
@@ -1523,7 +1555,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_012_3
 
- ## (109) The Sword's Successor [Gazbaran's Fang] {Sub Story}
+ ## (109) The Sword's Successor [Gazbaran's Fang] {Sub Story} <a id="109"></a>
  Cutscenes
   - `eventTextCsAq10124Client.win32`
 
@@ -1534,7 +1566,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_012_4
 
- ## (110) Princess, Fang, And Plushie [Gazbaran's Fang] {Sub Story}
+ ## (110) Princess, Fang, And Plushie [Gazbaran's Fang] {Sub Story} <a id="110"></a>
  Cutscenes
   - `eventTextCsAq10125Client.win32`
 
@@ -1545,7 +1577,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_AQ_012_5
   - `STT_Syougou`:NAME_SYOUGOU_QUEST_STORY_12
 
-## (131) The Way of the Bag Craftsman [Rumored Item Bag Workshop] {Super Useful}
+## (131) The Way of the Bag Craftsman [Rumored Item Bag Workshop] {Super Useful} <a id="131"></a>
  Cutscenes
   - n/a
 
@@ -1580,7 +1612,7 @@
       - 110
       - 200
 
-## (132) Difficult Order [Rumored Item Bag Workshop] {Super Useful}
+## (132) Difficult Order [Rumored Item Bag Workshop] {Super Useful} <a id="132"></a>
  Cutscenes
   - `TBD`
 
@@ -1603,7 +1635,7 @@
           - (Collected some items)
           - (Collected all items)
 
- ## (134) An Old Ascetic's Trial [Warriors' Gate] {Job Quests}
+ ## (134) An Old Ascetic's Trial [Warriors' Gate] {Job Quests} <a id="134"></a>
  Cutscenes
   - `eventTextCsJq10011Client.win32`
 
@@ -1614,7 +1646,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_001
 
-## (135) The Road To Carnage [Warriors' Gate] {Job Quests}
+## (135) The Road To Carnage [Warriors' Gate] {Job Quests} <a id="135"></a>
  Cutscenes
   - `eventTextCsJq10012Client.win32`
 
@@ -1625,7 +1657,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_001
 
-## (136) Dark Boundaries [Warriors' Gate] {Job Quests}
+## (136) Dark Boundaries [Warriors' Gate] {Job Quests} <a id="136"></a>
  Cutscenes
   - `eventTextCsJq10013Client.win32`
 
@@ -1636,7 +1668,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_001
 
-## (137) Strength's End [Warriors' Gate] {Job Quests}
+## (137) Strength's End [Warriors' Gate] {Job Quests} <a id="137"></a>
  Cutscenes
   - `eventTextCsJq10014Client.win32`
 
@@ -1646,7 +1678,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_001
 
-## (138) True Enemy [Warriors' Gate] {Job Quests}
+## (138) True Enemy [Warriors' Gate] {Job Quests} <a id="138"></a>
  Cutscenes
   - `eventTextCsJq10015Client.win32`
 
@@ -1656,7 +1688,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_001
 
-## (139) An Incense Maker's Request [High Priest's Pick] {Job Quest}
+## (139) An Incense Maker's Request [High Priest's Pick] {Job Quest} <a id="139"></a>
  Cutscenes
   - `eventTextCsJq10021Client.win32`
 
@@ -1668,7 +1700,7 @@
  The Story So Far
   - ``STT_QuestListName``:SYSTEXT_QUESTLIST_NAME_JQ_002_1
 
- ## (164) Busyworking Battle Master! [Masked Battle Master] {Job Quest}
+ ## (164) Busyworking Battle Master! [Masked Battle Master] {Job Quest} <a id="164"></a>
 
  Dialog
   - `eventTextIeG1RackColoServer.win32` (Luckland Island - Colosseum B1F)
@@ -1677,7 +1709,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_TQ_001_1
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_TQ_001_1_10
 
- ## (170) The Paladins' Principles [A True Paladin Is...] {Job Quest}
+ ## (170) The Paladins' Principles [A True Paladin Is...] {Job Quest} <a id="170"></a>
  Cutscenes
   - `eventTextCsTq10021Client.win32`
 
@@ -1692,7 +1724,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_TQ_002_1
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_TQ_002_1_10
 
- ## (188) The Gateway To Success For Sages [Sage & Fool] {Job Quest}
+ ## (188) The Gateway To Success For Sages [Sage & Fool] {Job Quest} <a id="188"></a>
  Cutscenes
   - `eventTextCsTq10051Client.win32`
 
@@ -1705,7 +1737,7 @@
     - SYSTEXT_GetItemText_Mid_TQ_005_1_20 (Defeated some Fightgeists)
     - SYSTEXT_GetItemText_Comp_TQ_005_1_20 (Defeated all Fightgeists)
 
- ## (189) Zam ★ Lessons [Sage & Fool] {Job Quest}
+ ## (189) Zam ★ Lessons [Sage & Fool] {Job Quest} <a id="189"></a>
  Cutscenes
   - `eventTextCsJq10111Client.win32`
 
@@ -1718,7 +1750,7 @@
     - SYSTEXT_GetItemText_Mid_JQ_011_1_10 (Defeated some Pickeerers)
     - SYSTEXT_GetItemText_Comp_JQ_011_1_10 (Defeated all Pickeerers)
 
- ## (190) A Friend's Future [Sage & Fool] {Job Quest}
+ ## (190) A Friend's Future [Sage & Fool] {Job Quest} <a id="190"></a>
  Cutscenes
   - `eventTextCsJq10112Client.win32`
 
@@ -1728,7 +1760,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_011_2
 
- ## (191) A Friend's Future [Sage & Fool] {Job Quest}
+ ## (191) A Friend's Future [Sage & Fool] {Job Quest} <a id="191"></a>
  Cutscenes
   - `eventTextCsJq10113Client.win32`
 
@@ -1738,7 +1770,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_JQ_011_3
 
- ## (200) Dancer's Desideration [Legendary Dancer's Revival] {Job Quest}
+ ## (200) Dancer's Desideration [Legendary Dancer's Revival] {Job Quest} <a id="200"></a>
  Cutscenes
   - `eventTextCsTq30091Client.win32`
 
@@ -1749,7 +1781,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_TQ_009_1
   - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_TQ_009_1_10
 
- ## (212) The Goddess' Will: Time of Liberation [Level Cap Increase] {Sub Story}
+ ## (212) The Goddess' Will: Time of Liberation [Level Cap Increase] {Sub Story} <a id="212"></a>
  Cutscenes
   - `eventTextCsKq10221Client.win32` (Sunset Meadow)
   - `eventTextCsKq10222Client.win32` (Lionsgate)
@@ -1774,7 +1806,7 @@
         - `STT_WeaponItem`: *_ID_ITEM_EQUIP_*_SEIOUNO* (Weapon descriptions)
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_SEIOUNOHEKIGA (Item usage)
 
-## (213) Titus' Compass {Main Story}
+## (213) Titus' Compass {Main Story} <a id="213"></a>
 
  Dialog
   - `eventTextSysQuestsServer.win32` (Travel Concierge)
@@ -1787,7 +1819,7 @@
   - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_MUGENNOZIRYOKUSEKI
   - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_MUGENNOZIRYOKUSEKI
 
-## (216) Denny's Hat {Sub Story}
+## (216) Denny's Hat {Sub Story} <a id="216"></a>
  Dialog
   - `eventTextIeR3MelsTownfServer.win32`
   - `eventTextIeR3RonuFldfServer.win32` (F. Rhone Forest Belt)
@@ -1797,7 +1829,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_101
   - `STT_DaijinamonoItem`:NAME_ID_ITEM_DAIJINAMONO_HINAIRIBOUSI
 
-## (217) I Wanna Go To The Flower Field! {Sub Story}
+## (217) I Wanna Go To The Flower Field! {Sub Story} <a id="217"></a>
 
  Dialog
   - `eventTextIeR4CeleCrchfServer.win32` (F. Celed - High Church)
@@ -1815,7 +1847,7 @@
         - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_UWASANOMAMONONOSYASIN (Item usage)
       - SYSTEXT_QUESTLIST_NAME_FQ_102_1_200
 
-## (218) Desert People Like Meat? {Sub Story}
+## (218) Desert People Like Meat? {Sub Story} <a id="218"></a>
  Dialog
   - eventTextIeR5ArahTownfServer.win32 (F. Arahaghiro Kingdom (2F) - Dining Room)
   - eventTextIeR3MelsTownfServer.win32 (F. Melsandy Village - Chief's House)
@@ -1830,7 +1862,7 @@
         - `STT_SystemQuest`:SYSTXT_QUEST_030[2-7]0 (Choose which Bronze Knife to give)
       - 030, 200
 
- ## (219) Eat My Cuisine {Sub Story}
+ ## (219) Eat My Cuisine {Sub Story} <a id="219"></a>
 
  Dialog
   - `eventTextIeR2GranCastfServer.win32` (F. Gran Zedora Castle - Kitchen)
@@ -1846,7 +1878,7 @@
   - `STT_DaijinamonoItem`:\*\_ID\_ITEM\_DAIJINAMONO\_SORUTOKWOTU (Item description)
   - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_SORUTOKWOTU (Item usage)
 
-## (220) A Friend's Request {Sub Story}
+## (220) A Friend's Request {Sub Story} <a id="220"></a>
 
  Dialog
   - `eventTextIeR4CeleCrchfServer.win32` (F. Celed - High Church (2F))
@@ -1872,7 +1904,7 @@
         - `STT_UIDouguSys`:ID\_TEXT\_DAIJINAMONO\_KODOMOMUKENOMOKKOKYOHON (Item usage)
       - SYSTEXT_QUESTLIST_NAME_FQ_106_1_200
 
-## (221) Fun-Famished Desert Dwellers {Sub Story}
+## (221) Fun-Famished Desert Dwellers {Sub Story} <a id="221"></a>
  Dialog
   - eventTextIeR5ArahTownfServer.win32 (F. Arahaghiro Kingdom)
   - eventTextIeL3CasiEntrServer.win32 (Luckland Island - Casino)
@@ -1887,7 +1919,7 @@
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_MANEKINOREITEKI (Item usage)
       - 040, 200
 
-## (222) Woven Wish {Sub Story}
+## (222) Woven Wish {Sub Story} <a id="222"></a>
  Dialog
   - `eventTextIeR2GranBrigfServer.win32`
   - `eventTextSysQuestsServer.win32:78525
@@ -1895,7 +1927,7 @@
  The Story So Far
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_FQ_108
 
-## (226) At Fairy-Tale Town [Tale Of A Hero & A Girl] {Main Story}
+## (226) At Fairy-Tale Town [Tale Of A Hero & A Girl] {Main Story} <a id="226"></a>
  Cutscenes
   - `eventTextCsMq2001hClient.win32`
   - `eventTextCsMq20011Client.win32`
@@ -1931,7 +1963,7 @@
       - 200
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_392_200_x_x
 
-## (227) Chasing Rabbits [Tale Of A Hero & A Girl] {Main Story}
+## (227) Chasing Rabbits [Tale Of A Hero & A Girl] {Main Story} <a id="227"></a>
  Cutscenes
   - `eventTextCsMq20012Client.win32`
   - `eventTextCsC22Client.win32` (Gate of Trials)
@@ -1955,7 +1987,7 @@
       - 200
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_393_200_x_x
 
-## (228) Sinful Hero [Tale Of A Hero & A Girl] {Main Story}
+## (228) Sinful Hero [Tale Of A Hero & A Girl] {Main Story} <a id="228"></a>
  Cutscenes
   - `eventTextCsMq20013Client.win32`
 
@@ -1978,7 +2010,7 @@
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_394_200_x_x
 
-## (229) Witch and Chicken [Tale Of A Hero & A Girl] {Main Story}
+## (229) Witch and Chicken [Tale Of A Hero & A Girl] {Main Story} <a id="229"></a>
  Cutscenes
   - `eventTextCsMq20014Client.win32`
   - `eventTextCsMq2001hClient.win32` (Epilogue)
@@ -2003,7 +2035,7 @@
     - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_395_200_x_x
 
-## (230) Little Hero Zankrone [Tale Of A Hero & A Girl] {Main Story}
+## (230) Little Hero Zankrone [Tale Of A Hero & A Girl] {Main Story} <a id="230"></a>
  Cutscenes
   - `eventTextCsMq20015Client.win32`
 
@@ -2024,7 +2056,7 @@
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_396_200_x_x
 
-## (231) Words Buried In The Rubble [When Life & Death Overlap] {Main Story}
+## (231) Words Buried In The Rubble [When Life & Death Overlap] {Main Story} <a id="231"></a>
  Cutscenes
   - `eventTextCsS32Client.win32`
   - `eventTextCsMq20021Client.win32` (T. Celed - Mayor's House)
@@ -2048,7 +2080,7 @@
           - (Collected some items)
           - SYSTEXT_GetItemText_Comp_MQ_002_1_10 (Collected all items)
 
-## (232) Letter To Heaven [When Life & Death Overlap] {Main Story}
+## (232) Letter To Heaven [When Life & Death Overlap] {Main Story} <a id="232"></a>
  Cutscenes
   - `eventTextCsMq2002hClient.win32` (Accepted quest, went downstairs)
   - `eventTextCsMq20022Client.win32`
@@ -2070,7 +2102,7 @@
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_398_200_x_x
 
-## (233) Glimpse Of The Scenery [When Life & Death Overlap] {Main Story}
+## (233) Glimpse Of The Scenery [When Life & Death Overlap] {Main Story} <a id="233"></a>
  Cutscenes
   - `eventTextCsMq20023Client.win32`
 
@@ -2097,7 +2129,7 @@
       - 200
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_399_200_x_x
 
-## (234) Seeking Peace [When Life & Death Overlap] {Main Story}
+## (234) Seeking Peace [When Life & Death Overlap] {Main Story} <a id="234"></a>
  Cutscenes
   - `eventTextCsMq20024Client.win32`
 
@@ -2119,7 +2151,7 @@
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_400_200_x_x
 
-## (235) Sole Connection [When Life & Death Overlap] {Main Story}
+## (235) Sole Connection [When Life & Death Overlap] {Main Story} <a id="235"></a>
  Cutscenes
   - `eventTextCsMq20025Client.win32`
 
@@ -2142,7 +2174,7 @@
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_20_401_200_x_x
 
-## (236) Mysterious Black Lump [Dawn of Arahaghiro] {Main Story}
+## (236) Mysterious Black Lump [Dawn of Arahaghiro] {Main Story} <a id="236"></a>
  Cutscenes
   - `eventTextCsMq20031Client.win32`
 
@@ -2154,7 +2186,7 @@
   - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_MQ_003_1
   - `STT_PT_Talk`:PT_TALK_TXT_27_20_402_x_x_x
 
-## (237) Kelp King's Grief [Dawn of Arahaghiro] {Main Story}
+## (237) Kelp King's Grief [Dawn of Arahaghiro] {Main Story} <a id="237"></a>
  Cutscenes
   - `eventTextCsMq20032Client.win32`
 
@@ -2177,7 +2209,7 @@
       - 200
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_403_200_x_x
 
-## (238) I Can't Wait To Be Human [Dawn of Arahaghiro] {Main Story}
+## (238) I Can't Wait To Be Human [Dawn of Arahaghiro] {Main Story} <a id="238"></a>
  Cutscenes
   - `eventTextCsMq20033Client.win32`
 
@@ -2196,7 +2228,7 @@
       - 200
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_404_200_x_x
 
-## (239) Missing Person: Kalevan [Dawn of Arahaghiro] {Main Story}
+## (239) Missing Person: Kalevan [Dawn of Arahaghiro] {Main Story} <a id="239"></a>
  Cutscenes
   - `eventTextCsMq20034Client.win32`
 
@@ -2220,7 +2252,7 @@
       - 200
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_405_200_x_x
 
-## (240) Return To Your Family [Dawn of Arahaghiro] {Main Story}
+## (240) Return To Your Family [Dawn of Arahaghiro] {Main Story} <a id="240"></a>
  Cutscenes
   - `eventTextCsMq20035Client.win32`
 
@@ -2241,7 +2273,7 @@
       - 200
         - `STT_PT_Talk`:PT_TALK_TXT_27_20_406_200_x_x
 
-## (241) Lushenda's Assignment {Main Story}
+## (241) Lushenda's Assignment {Main Story} <a id="241"></a>
  Cutscenes
   - `eventTextCsMq200511To*Client.win32` (Ride the Ark of the Earth, part 1)
   - `eventTextCsMq200512To*Client.win32` (Ride the Ark of the Earth, part 2)
@@ -2273,7 +2305,7 @@
         - `STT_PT_Talk`: PT_TALK_TXT_27_23_408_200_x_x
 
 
-## (242) The Story Gets Going [Hero & Witch Finale] {Sub Story}
+## (242) The Story Gets Going [Hero & Witch Finale] {Sub Story} <a id="242"></a>
  Cutscenes
   - `eventTextCsAq20161Client.win32`
 
@@ -2288,7 +2320,7 @@
         - `STT_EventMonsterName_2nd`: AQ_016_1
       - 020, 200
 
-## (243) The Witch Laughs Loudly [Hero & Witch Finale] {Sub Story}
+## (243) The Witch Laughs Loudly [Hero & Witch Finale] {Sub Story} <a id="243"></a>
  Cutscenes
   - `eventTextCsAq20162Client.win32`
 
@@ -2312,7 +2344,7 @@
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ZANKURONEPAN (Item usage)
       - 040, 200
 
-## (244) A Hero Saves All [Hero & Witch Finale] {Sub Story}
+## (244) A Hero Saves All [Hero & Witch Finale] {Sub Story} <a id="244"></a>
  Cutscenes
   - `eventTextCsAq20163Client.win32`
 
@@ -2327,7 +2359,7 @@
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_PANPANININOTO (Item usage)
       - 020, 030, 040, 050, 060, 200
 
-## (248) Frozen Folk [Desert Thirst Quenchers] {Sub Story}
+## (248) Frozen Folk [Desert Thirst Quenchers] {Sub Story} <a id="248"></a>
  Cutscenes
   - `eventTextCsAq20181Client.win32`
 
@@ -2349,7 +2381,7 @@
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_SARYUUKOTU (Item usage)
       - 200
 
-## (249) The Vengeful Spirit's Identity [Desert Thirst Quenchers] {Sub Story}
+## (249) The Vengeful Spirit's Identity [Desert Thirst Quenchers] {Sub Story} <a id="249"></a>
  Cutscenes
   - `eventTextCsAq20182Client.win32`
 
@@ -2361,7 +2393,7 @@
     - `STT_QuestListDetail`:SYSTEXT_QUESTLIST_NAME_AQ_018_2_*
       - 000, 005, 010, 020, 030, 040, 200
 
-## (250) The Monsters' Elegy [Desert Thirst Quenchers] {Sub Story}
+## (250) The Monsters' Elegy [Desert Thirst Quenchers] {Sub Story} <a id="250"></a>
  Cutscenes
   - `eventTextCsAq20183Client.win32`
 
@@ -2385,7 +2417,7 @@
       - 200
         - `STT_Syougou`: NAME_SYOUGOU_QUEST_STORY_18
 
-## (252) The Master's Special Lesson [Teacher of All Things] {Super Useful}
+## (252) The Master's Special Lesson [Teacher of All Things] {Super Useful} <a id="252"></a>
  Cutscenes
   - `eventTextCsKq21111Client.win32`
 
@@ -2400,7 +2432,7 @@
         - `STT_EventMonsterName_2nd`: KQ\_111\_1
       - 200
 
-## (253) The Master's Source of Worry [Teacher of All Things] {Super Useful}
+## (253) The Master's Source of Worry [Teacher of All Things] {Super Useful} <a id="253"></a>
  Cutscenes
   - `eventTextCsKq21112Client.win32`
 
@@ -2415,7 +2447,7 @@
         - `STT_EventMonsterName_2nd`: KQ\_111\_2
       - 200
 
-## (254) The Master's Top Disciple [Teacher of All Things] {Super Useful}
+## (254) The Master's Top Disciple [Teacher of All Things] {Super Useful} <a id="254"></a>
  Cutscenes
   - `eventTextCsKq21113Client.win32`
 
@@ -2430,7 +2462,7 @@
         - `STT_EventMonsterName_2nd`: KQ\_111\_3
       - 200
 
-## (255) [Teacher of All Things] {Super Useful}
+## (255) [Teacher of All Things] {Super Useful} <a id="255"></a>
  Cutscenes
   - `eventTextCsKq21113Client.win32`
 
@@ -2445,7 +2477,7 @@
         - `STT_EventMonsterName_2nd`: KQ\_111\_4
       - 200
 
-## (256) Forbidden Box [Keymasters' Challenges] {Super Useful}
+## (256) Forbidden Box [Keymasters' Challenges] {Super Useful} <a id="256"></a>
  Dialog
   - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
   - `eventTextIeP3MegiCastServer.win32` (Megistris Castle)
@@ -2466,7 +2498,7 @@
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_AKAZUNOKOBAKO_04 (Item usage)
       - 200
 
-## (257) Wish For Legendary Armor {Super Useful}
+## (257) Wish For Legendary Armor {Super Useful} <a id="257"></a>
  Dialog
   - `eventTextIeR2GranTownrServer.win32`
   - `eventTextIeR5ArahTownrServer.win32`
@@ -2487,7 +2519,7 @@
         - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_TETSUNOKINKONO (Item description)
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_TETSUNOKINKONO (Item usage)
 
-## (258) Queen Julia's Wish {Main Story}
+## (258) Queen Julia's Wish {Main Story} <a id="258"></a>
  Cutscenes
   - `eventTextCsMq20081Client.win32`
   - `eventTextCsC22Client.win32` (Pendulum of Fate)
@@ -2521,7 +2553,7 @@
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_23_411_200_x_x
 
-## (259) Creeping Dark Footsteps {Main Story}
+## (259) Creeping Dark Footsteps {Main Story} <a id="259"></a>
  Cutscenes
   - `eventTextCsMq20061Client.win32`
 
@@ -2556,7 +2588,7 @@
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_25_409_200_x_x
 
-## (260) Where's Toma? {Main Story}
+## (260) Where's Toma? {Main Story} <a id="260"></a>
  Cutscenes
   - `eventTextCsMq20091Client.win32`
 
@@ -2579,7 +2611,7 @@
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_30_436_200_\*_\*
 
- ## (261) Secret Hot Spring Flower {Main Story}
+ ## (261) Secret Hot Spring Flower {Main Story} <a id="261"></a>
  Cutscenes
   - n/a
 
@@ -2609,7 +2641,7 @@
       - 200
         - `STT_PT_Talk`: PT_TALK_TXT_27_30_438_200_\*_\*
 
-## (262) Singing On The Waves {Main Story}
+## (262) Singing On The Waves {Main Story} <a id="262"></a>
  Cutscenes
   - n/a
 
@@ -2629,7 +2661,7 @@
       - 200
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_30\_372\_200\_\*
 
-## (263) The Troubled Instrument Maker {Main Story}
+## (263) The Troubled Instrument Maker {Main Story} <a id="263"></a>
  Cutscenes
   - ``
 
@@ -2650,7 +2682,7 @@
           - (Collected some items)
           - (Collected all items)
 
-## (266) Juaro & Zodera [Career Change & Calling] {Main Story}
+## (266) Juaro & Zodera [Career Change & Calling] {Main Story} <a id="266"></a>
  Cutscenes
   - TBD
 
@@ -2675,7 +2707,7 @@
           - (Collected some items)
           - (Collected all items)
 
-## (272) Gathering! Crown of Wisdom {Main Story}
+## (272) Gathering! The Crown of Wisdom {Main Story} <a id="272"></a>
  Cutscenes
   - `eventTextCsMq20191Client.win32`
 
@@ -2701,7 +2733,66 @@
       - 200
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_447\_200\_\*\_\*
 
- ## (286) Like A Guiding Light [Level Cap Increase] {Super Useful}
+## (273) True Or False {Main Story} <a id="273"></a>
+ Cutscenes
+  - `eventTextCsMq20201Client.win32`
+
+ Dialog
+  - `eventTextIeR2GranScrtrServer.win32` (T. Gran Zedora Castle - Secret Meeting Room)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_020\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_020\_1\_\*
+      - 000, 005, 010
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_448\_10\_x\_x
+      - 020
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_448\_20\_x\_x
+      - 200
+
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
+          - (Collected some items)
+          - (Collected all items)
+
+## (274) Safeguard {Main Story} <a id="274"></a>
+ Cutscenes
+  - `TBD`
+
+ Dialog
+  - `eventTextIeR2GranScrtrServer.win32` (T. Gran Zedora Castle - Secret Meeting Room)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
+
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
+          - (Collected some items)
+          - (Collected all items)
+
+## (275) Fighting Spirit {Main Story} <a id="275"></a>
+ Cutscenes
+  - `TBD`
+
+ Dialog
+  - `eventTextIeR2GranScrtrServer.win32` (T. Gran Zedora Castle - Secret Meeting Room)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
+
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+        - `STT_PT_Talk`:
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
+          - (Collected some items)
+          - (Collected all items)
+
+ ## (286) Like A Guiding Light [Level Cap Increase] {Super Useful} <a id="286"></a>
  Cutscenes
   - `eventTextCsKq21101Client.win32` (Booner Rainforest - Jungle Camp)
   - `eventTextCsKq31102Client.win32` (Orphea Region East - Pipi's Inn)
@@ -2731,8 +2822,11 @@
           - 07909
       - 090, 200
 
+<hr>
+
 </details>
 
+<!--
  ## Level Cap Increases
  Cutscenes
   - `eventTextCsKq10221Client.win32`
@@ -2776,50 +2870,58 @@
    - `eventTextIeG1RackColoServer.win32`
 
 </details>
+-->
 
 > [!NOTE]  
 > Sound Effects
->  ## <me ##>
->    - 57: Leveled Up!
->    - 60: Obtained Key Item!
->    - 71: Obtained Super Useful Item!
->    - 2401: has joined the party!
+> |`<me .*>`|Description|Comment(s)|
+> |:--|:-:|:-:|
+> |`57`|Leveled Up!||
+> |`60`|Obtained Key Item!||
+> |`71`|Obtained Super Useful Item!||
+> |`2401`|\_ has joined the party!||
 >
->  ## <se_nots .*>
->    - Joutyu_SE 57: Door unlocks
->    - joutyu glass_parin:Red Phial glass shatters, Quest 020
->    - joutyu kapoon: Glasses fog up, Quest 016
->    - joutyu mizuganagareru: Unclogged the hot water outlet, Quest 016
->    - joutyu sekihi: stone monument moves, Quest 020
->    - joutyu tag_AQ_019_1_Special_lunch: TBD
->    - joutyu tag_ev_FQ_101_1_chick: baby birds chirping, Quest 216
->    - joutyu tag_ev_FQ_101_1_wing: bird flapping wings, Quest 216
->    - joutyu tag_KQ_139_1_000_kagi_tsukuru: Hammer on anvil
->    - joutyu tag_nots_map_r2020_8: Iron Safe opens
->    - joutyu tag_map_common_kagi_akeru: Door unlocks
->    - system medalget: obtained mini medal!
->    - System Item: obtained quest item!
-> 
-> ## misc.
->    - <pipipi_mid>: "the next morning" flute
+> |`<se_nots .*>`|Description|Comment(s)|
+> |:--|:-:|:-:|
+> |`Joutyu_SE 57`|Door unlocks||
+> |`joutyu glass_parin`|Red Phial glass shatters|Quest 020|
+> |`joutyu kapoon`|Glasses fog up|Quest 016|
+> |`joutyu mizuganagareru`|Unclogged the hot water outlet|Quest 016|
+> |`joutyu sekihi`|stone monument moves|Quest 020|
+> |`joutyu tag_AQ_019_1_Special_lunch`|TBD||
+> |`joutyu tag_ev_FQ_101_1_chick`|baby birds chirping|Quest 216|
+> |`joutyu tag_ev_FQ_101_1_wing`|bird flapping wings|Quest 216|
+> |`joutyu tag_KQ_139_1_000_kagi_tsukuru`|Hammer on anvil||
+> |`joutyu tag_nots_map_r2020_8`|Iron Safe opens||
+> |`joutyu tag_map_common_kagi_akeru`|Door unlocks||
+> |`system medalget`|obtained mini medal!||
+> |`System Item`|obtained quest item!||
 >
 
- ## STT_GameOption
-  - \<emoji FaceButton_\>
-    - Top = `X`
-    - Right = `A`
-    - Bottom = `B`
-    - Left = `Y`
+## STT_GameOption
+|`<emoji FaceButton_>`|Nintendo|Sony|Xbox|
+|:-:|:-:|:-:|:-:|
+|`Top`    |`X`||`Y`|
+|`Right`  |`A`||`B`|
+|`Bottom` |`B`||`A`|
+|`Left`   |`Y`||`X`|
+<!-- ||||| -->
 
- ## `STT_PT_Talk`
-  - PT_TALK_TXT_\*_**#**_\*
-    - 1 = Maiyu
-    - 2 = Hyuza
-    - 3 = Fuura
-    - 4 = Duston
-    - 5 = Raguas
-    - 6 = Anlucia
-    - 21 = King Moonis
+## `STT_PT_Talk`
+`PT_TALK_TXT_<QuestID>_<QuestDetail>_<SpeakerID>_<Sentence>`
+> |SpeakerID|SpeakerName|Comment(s)|
+> |:-:|:-:|:-:|
+> |1|Maiyu||
+> |2|Hyuza||
+> |3|Fuura||
+> |4|Duston||
+> |5|Raguas||
+> |6|Anlucia||
+> |16|Firo||
+> |17|Seraphy||
+> |19|Mishua||
+> |20|Mishua||
+> |21|King Moonis||
 
 > [!NOTE]
 > Special Event Placeholders
