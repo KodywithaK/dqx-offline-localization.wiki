@@ -2739,6 +2739,7 @@ REPLACE:
 
  Dialog
   - `eventTextIeR2GranScrtrServer.win32` (T. Gran Zedora Castle - Secret Meeting Room)
+  - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom - Courtyard)
 
  The Story So Far
   - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_020\_1
@@ -2747,14 +2748,11 @@ REPLACE:
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_448\_10\_x\_x
       - 020
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_448\_20\_x\_x
+        - `STT_PartyMainSys`: SYSTXT\_PARTY\_MAIN\_10010 (Required Battle Line-Up)
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_BATTLE\_00032 (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_BATTLE\_00032 (Tip Content)
+        - `STT_EventMonsterName_2nd`: MQ\_020\_1
       - 200
-
-        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
-        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
-        - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
-          - (Collected some items)
-          - (Collected all items)
 
 ## (274) Safeguard {Main Story} <a id="274"></a>
  Cutscenes
