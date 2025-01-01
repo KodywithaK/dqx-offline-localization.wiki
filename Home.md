@@ -1033,13 +1033,12 @@ REPLACE:
 
  The Story So Far
   - `(0/)` `STT_CareerStoryVer2`: SYSTXT\_CAREER\_STORY\_
-    - `STT_PT_Talk`:
   - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
     - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
 
         - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
-        - `STT_PT_Talk`:
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_
         - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
           - (Collected some items)
           - (Collected all items)
@@ -2736,6 +2735,7 @@ REPLACE:
 ## (273) True Or False {Main Story} <a id="273"></a>
  Cutscenes
   - `eventTextCsMq20201Client.win32`
+  - `eventTextCsC22Client.win32` (Pendulum of Fate)
 
  Dialog
   - `eventTextIeR2GranScrtrServer.win32` (T. Gran Zedora Castle - Secret Meeting Room)
@@ -2756,36 +2756,128 @@ REPLACE:
 
 ## (274) Safeguard {Main Story} <a id="274"></a>
  Cutscenes
-  - `TBD`
+  - `eventTextCsMq20211Client.win32`
+  - `eventTextCsC22Client.win32` (Pendulum of Fate)
+
+ Dialog
+  - `eventTextIeR2GranScrtrServer.win32` (T. Gran Zedora Castle - Secret Meeting Room)
+  - `eventTextIeP1EidsDungServer.win32` (Sage's Lair)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_021_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_021_1\_\*
+      - 000, 005
+      - 010
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_449\_10\_\*_\*
+      - 020
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_449\_20\_\*_\*
+        - `STT_PartyMainSys`: SYSTXT\_PARTY\_MAIN\_10010 (Required Battle Line-Up)
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_BATTLE\_00033 (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_BATTLE\_00033 (Tip Content)
+        - `STT_EventMonsterName_2nd`: MQ\_021\_1
+      - 200
+
+## (275) Fighting Spirit {Main Story} <a id="275"></a>
+ Cutscenes
+  - `eventTextCsMq20221Client.win32`
+  - `eventTextCsMq202213To\*Client.win32` (Train)
+  - `eventTextCsC22Client.win32` (Pendulum of Fate)
+  - `eventTextCsMq2022hClient.win32` (Lushenda's Office - Epilogue)
 
  Dialog
   - `eventTextIeR2GranScrtrServer.win32` (T. Gran Zedora Castle - Secret Meeting Room)
 
  The Story So Far
-  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
-    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_022\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_022\_1\_\*
+        - 000, 005
+        - 010
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_10\_\*\_\*
+        - 020
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_20\_\*\_\*
+        - 030
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_30\_\*\_\*
+        - `STT_PartyMainSys`: SYSTXT\_PARTY\_MAIN\_10010 (Required Battle Line-Up)
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_BATTLE\_00034 (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_BATTLE\_00034 (Tip Content)
+        - `STT_EventMonsterName_2nd`: MQ\_022\_1
+        - 200
 
-        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
-        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
-        - `STT_PT_Talk`:
-        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
-          - (Collected some items)
-          - (Collected all items)
-
-## (275) Fighting Spirit {Main Story} <a id="275"></a>
+## (276) Desert Treasure <a id="276"></a>
  Cutscenes
   - `TBD`
 
  Dialog
-  - `eventTextIeR2GranScrtrServer.win32` (T. Gran Zedora Castle - Secret Meeting Room)
+  - `TBD`
 
  The Story So Far
-  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
-    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_015\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_015\_1\_\*
+      - 000, 005
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_37\_\*\_\*
+      - 010
+      - 020
+      - 030
+      - 040
+      - 041
+      - 044
+      - 050
+      - 200
 
         - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
-        - `STT_PT_Talk`:
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
+          - (Collected some items)
+          - (Collected all items)
+
+## (277) Life Or Death! Mountain Hot Springs <a id="277"></a>
+ Cutscenes
+  - `TBD`
+
+ Dialog
+  - `TBD`
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_016\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_016\_1\_\*
+      - 000, 005
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_37\_\*\_\*
+010
+020
+023
+030
+200
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
+          - (Collected some items)
+          - (Collected all items)
+
+## (278) The Time For Prayer Has Come <a id="278"></a>
+ Cutscenes
+  - `TBD`
+
+ Dialog
+  - `TBD`
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_017\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_017\_1\_\*
+      - 000, 005
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_37\_\*\_\*
+010
+020
+030
+040
+043
+050
+200
+
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_
         - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
           - (Collected some items)
           - (Collected all items)
