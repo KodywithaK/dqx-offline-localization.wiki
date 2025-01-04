@@ -1043,6 +1043,47 @@ REPLACE:
           - (Collected some items)
           - (Collected all items)
 
+<!-- 
+## (XXX) Pyramid <a id="Pyramid"></a>
+ Cutscenes
+  - `eventTextCsKq21091Client.win32` (tombs)
+
+ Dialog
+  - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
+  - `eventTextIeR5PyraDungfServer.win32` (F. Pyramid)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_FACILITY\_00065 (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_FACILITY\_00065 (Tip Content)
+        - `STT_BattleMonsterName`: ID\_MONSTER\_NAME\_\*
+          - 04701\_PY
+          - 04900\_PY
+          - 06500\_PY
+          - 06802\_PY
+          - 08100\_PY
+          - 08602\_PY
+          - 08900\_PY
+          - 09000\_PY
+          - 09501\_PY
+          - 10200\_PY
+        - `STT_AccessoryItem`: NAME\_ID\_ITEM\_EQUIP\_ACCESSORIES\_\*
+          - ISHISUNOANKU (1st tomb)
+          - OSHIRISUNOANKU (2nd tomb)
+          - (3rd tomb)
+          - (4th tomb)
+          - (5th tomb)
+          - (6th tomb)
+        - `STT_CommonItem`: NAME\_ID\_ITEM\_MATERIAL\_\*
+          - OUGONNOKAZARIBUMERAN (1st tomb)
+          - OUGONNOKAZARIOUGI (2nd tomb)
+          - (3rd tomb)
+          - (4th tomb)
+          - (5th tomb)
+          - (6th tomb)
+-->
+
  ## (001) Love & Trust Depository {Super Useful} <a id="001"></a>
  Dialog
   - `eventTextSysQuestsServer.win32`
@@ -2780,7 +2821,7 @@ REPLACE:
 ## (275) Fighting Spirit {Main Story} <a id="275"></a>
  Cutscenes
   - `eventTextCsMq20221Client.win32`
-  - `eventTextCsMq202213To\*Client.win32` (Train)
+  - `eventTextCsMq202213To*Client.win32` (Train)
   - `eventTextCsC22Client.win32` (Pendulum of Fate)
   - `eventTextCsMq2022hClient.win32` (Lushenda's Office - Epilogue)
 
@@ -2792,23 +2833,23 @@ REPLACE:
     - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_022\_1\_\*
         - 000, 005
         - 010
-        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_10\_\*\_\*
+          - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_10\_\*\_\*
         - 020
-        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_20\_\*\_\*
+          - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_20\_\*\_\*
         - 030
-        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_30\_\*\_\*
-        - `STT_PartyMainSys`: SYSTXT\_PARTY\_MAIN\_10010 (Required Battle Line-Up)
-        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_BATTLE\_00034 (Tip Title)
-        - `STT_Tips_Content`: Content\_ID\_TIPS\_BATTLE\_00034 (Tip Content)
-        - `STT_EventMonsterName_2nd`: MQ\_022\_1
+          - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_30\_\*\_\*
+          - `STT_PartyMainSys`: SYSTXT\_PARTY\_MAIN\_10010 (Required Battle Line-Up)
+          - `STT_Tips_Category`: TITLE\_ID\_TIPS\_BATTLE\_00034 (Tip Title)
+          - `STT_Tips_Content`: Content\_ID\_TIPS\_BATTLE\_00034 (Tip Content)
+          - `STT_EventMonsterName_2nd`: MQ\_022\_1
         - 200
 
-## (276) Desert Treasure <a id="276"></a>
+## (276) Desert Treasure {Main Story} <a id="276"></a>
  Cutscenes
-  - `TBD`
+  - `eventTextCsMq20151Client.win32`
 
  Dialog
-  - `TBD`
+  - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
 
  The Story So Far
   - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_015\_1
@@ -2816,13 +2857,22 @@ REPLACE:
       - 000, 005
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_37\_\*\_\*
       - 010
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_443\_10\_\*_\*
       - 020
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_443\_20\_\*_\*
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_Comp\_MQ\_015\_1\_20 (Collected all items)
       - 030
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_443\_30\_\*_\*
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_GENZITUNOKAGAMI (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_GENZITUNOKAGAMI (Item usage)
       - 040
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_443\_40\_\*_\*
       - 041
       - 044
       - 050
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_443\_50\_\*_\*
       - 200
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_443\_200\_\*_\*
 
         - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
@@ -2831,7 +2881,7 @@ REPLACE:
           - (Collected some items)
           - (Collected all items)
 
-## (277) Life Or Death! Mountain Hot Springs <a id="277"></a>
+## (277) Life Or Death! Mountain Hot Springs {Main Story} <a id="277"></a>
  Cutscenes
   - `TBD`
 
@@ -2843,11 +2893,12 @@ REPLACE:
     - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_016\_1\_\*
       - 000, 005
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_37\_\*\_\*
-010
-020
-023
-030
-200
+          - 010
+          - 020
+          - 023
+          - 030
+          - 200
+
         - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
         - `STT_PT_Talk`: PT\_TALK\_TXT\_
@@ -2855,7 +2906,7 @@ REPLACE:
           - (Collected some items)
           - (Collected all items)
 
-## (278) The Time For Prayer Has Come <a id="278"></a>
+## (278) The Time For Prayer Has Come {Main Story} <a id="278"></a>
  Cutscenes
   - `TBD`
 
@@ -2867,13 +2918,13 @@ REPLACE:
     - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_017\_1\_\*
       - 000, 005
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_37\_\*\_\*
-010
-020
-030
-040
-043
-050
-200
+          - 010
+          - 020
+          - 030
+          - 040
+          - 043
+          - 050
+          - 200
 
         - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
