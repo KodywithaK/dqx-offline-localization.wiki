@@ -2831,25 +2831,27 @@ REPLACE:
  The Story So Far
   - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_022\_1
     - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_022\_1\_\*
-        - 000, 005
-        - 010
-          - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_10\_\*\_\*
-        - 020
-          - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_20\_\*\_\*
-        - 030
-          - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_30\_\*\_\*
-          - `STT_PartyMainSys`: SYSTXT\_PARTY\_MAIN\_10010 (Required Battle Line-Up)
-          - `STT_Tips_Category`: TITLE\_ID\_TIPS\_BATTLE\_00034 (Tip Title)
-          - `STT_Tips_Content`: Content\_ID\_TIPS\_BATTLE\_00034 (Tip Content)
-          - `STT_EventMonsterName_2nd`: MQ\_022\_1
-        - 200
+      - 000, 005
+      - 010
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_10\_\*\_\*
+      - 020
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_20\_\*\_\*
+      - 030
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_450\_30\_\*\_\*
+        - `STT_PartyMainSys`: SYSTXT\_PARTY\_MAIN\_10010 (Required Battle Line-Up)
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_BATTLE\_00034 (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_BATTLE\_00034 (Tip Content)
+        - `STT_EventMonsterName_2nd`: MQ\_022\_1
+      - 200
 
-## (276) Desert Treasure {Main Story} <a id="276"></a>
+## (276) The Desert's Hidden Treasure {Main Story} <a id="276"></a>
  Cutscenes
   - `eventTextCsMq20151Client.win32`
+  - `eventTextCsC22Client.win32` (Pendulum of Fate)
 
  Dialog
   - `eventTextIeR5ArahTownrServer.win32` (T. Arahaghiro Kingdom)
+  - `eventTextIeR5PyraBos2rServer.win32` (T. Pyramid - Sun Chamber)
 
  The Story So Far
   - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_015\_1
@@ -2868,47 +2870,48 @@ REPLACE:
       - 040
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_443\_40\_\*_\*
       - 041
+        - `STT_Emote`: NAME\_EMOTE\_NO\_OPEN\_DOOR
+        - `eventTextSysBookshelfsServer.win32`: 
+          - 92255 (Obelisk in front of the Sun Chamber)
+          - 92249 (Dawn Chamber's door)
+          - 93036 (After performing the Sun Dance in front of Dawn Chamber's door)
+          - 94232 (After performing the Sun Dance in front of Dawn Chamber's door)
       - 044
+        - `STT_PartyMainSys`: SYSTXT\_PARTY\_MAIN\_10010 (Required Battle Line-Up)
+        - `STT_EventMonsterName_2nd`: MQ\_015\_1
       - 050
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_443\_50\_\*_\*
       - 200
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_443\_200\_\*_\*
 
-        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
-        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
-        - `STT_PT_Talk`: PT\_TALK\_TXT\_
-        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
-          - (Collected some items)
-          - (Collected all items)
-
 ## (277) Life Or Death! Mountain Hot Springs {Main Story} <a id="277"></a>
  Cutscenes
-  - `TBD`
+  - `eventTextCsMq20161Client.win32`
+  - `eventTextCsC22Client.win32` (Pendulum of Fate)
 
  Dialog
-  - `TBD`
+  - `eventTextIeR2MonsFldrServer.win32` (Monsero Hot Springs)
+  - `eventTextIeR3SuisFldrServer.win32` (T. Melun Waterwheel)
 
  The Story So Far
   - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_016\_1
     - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_016\_1\_\*
       - 000, 005
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_37\_\*\_\*
-          - 010
-          - 020
-          - 023
-          - 030
-          - 200
-
-        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
-        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
-        - `STT_PT_Talk`: PT\_TALK\_TXT\_
-        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
-          - (Collected some items)
-          - (Collected all items)
+      - 010
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_444\_10\_\*_\*
+      - 020, 023
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_444\_20\_\*_\*
+      - 030
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_444\_30\_\*_\*
+        - `STT_EventMonsterName_2nd`: MQ\_016\_1
+      - 200
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_35\_444\_200\_\*_\*
 
 ## (278) The Time For Prayer Has Come {Main Story} <a id="278"></a>
  Cutscenes
-  - `TBD`
+  - `eventTextCsMq20171Client.win32`
+  - `eventTextCsC22Client.win32` (Pendulum of Fate)
 
  Dialog
   - `TBD`
@@ -2918,13 +2921,13 @@ REPLACE:
     - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_017\_1\_\*
       - 000, 005
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_37\_\*\_\*
-          - 010
-          - 020
-          - 030
-          - 040
-          - 043
-          - 050
-          - 200
+      - 010
+      - 020
+      - 030
+      - 040
+      - 043
+      - 050
+      - 200
 
         - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
