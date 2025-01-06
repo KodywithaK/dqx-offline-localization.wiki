@@ -2971,25 +2971,26 @@ REPLACE:
       - 200
         - `STT_PT_Talk`: 27\_80\_466\_200\_\*\_\*
 
-## (280) Template [A Reunion Across Time] {Main Story} <a id="280"></a>
+## (280) Pay Me For The Trouble! [A Reunion Across Time] {Main Story} <a id="280"></a>
  Cutscenes
-  - `TBD`
+  - n/a
 
  Dialog
-  - `TBD`
+  - `eventTextIeR6SureFldrServer.win32` (Surea Coast - Isshou's House)
 
  The Story So Far
-  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
-    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
-
-        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
-        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
-        - `STT_PT_Talk`: PT\_TALK\_TXT\_
-        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
-          - (Collected some items)
-          - (Collected all items)
-        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_ (Tip Title)
-        - `STT_Tips_Content`: Content\_ID\_TIPS\_ (Tip Content)
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_025\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_025\_1\_\*
+      - 000, 005
+      - 010
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_83\_467\_10\_\*\_\*
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_Comp\_MQ\_025\_1\_10 (Collected all items)
+      - 020
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_83\_467\_20\_\*\_\*
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_NIZIIRONOKISEKI (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_NIZIIRONOKISEKI (Item usage)
+      - 200
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_83\_467\_200\_\*\_\*
 
 ## (281) Locate Lyriol! [A Reunion Across Time] {Main Story} <a id="281"></a>
  Cutscenes
