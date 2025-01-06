@@ -1042,6 +1042,8 @@ REPLACE:
         - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
           - (Collected some items)
           - (Collected all items)
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_ (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_ (Tip Content)
 
 <!-- 
 ## (XXX) Pyramid <a id="Pyramid"></a>
@@ -2929,12 +2931,105 @@ REPLACE:
       - 050
       - 200
 
+## (279) To the Dragon's Nest {Main Story} <a id="279"></a>
+ Cutscenes
+  - `eventTextCsMq20241Client.win32`
+  - `eventTextIeR7HikoSkyrServer.win32` (Flying)
+  - `eventTextCsS92Client.win32` (Arriving at T. Ethene Village)
+  - `eventTextCsA21Client.win32` (Wandering Alchemist, Vol. 01)
+  - `eventTextCsMq20251Client.win32` (Isshou's House)
+
+ Dialog
+  - `eventTextIeR2GranCastrServer.win32` (T. Gran Zedora Castle)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_024\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_024\_1\_\*
+      - 000, 005
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_80\_\*\_\*
+      - 010
+        - `STT_PT_Talk`: 27\_80\_466\_10\_\*\_\*
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_RYUUBUE (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_RYUUBUE\_01 (Item usage)
+      - 020
+        - `STT_PT_Talk`: 27\_80\_466\_20\_\*\_\*
+      - 030
+        - `STT_PT_Talk`: 27\_80\_466\_30\_\*\_\*
+      - 040
+        - `STT_PT_Talk`: 27\_80\_466\_40\_\*\_\*
+      - 041, 042, 043, 044
+      - 046
+        - `STT_PT_Talk`: 27\_80\_466\_46\_\*\_\*
+      - 050
+        - `STT_PT_Talk`: 27\_80\_466\_50\_\*\_\*
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_RYUUBUE\_02 (Item usage)
+      - 060
+        - `STT_PT_Talk`: 27\_80\_466\_60\_\*\_\*\_r7000 (Flying)
+        - `STT_PT_Talk`: 27\_80\_466\_60\_\*\_\*
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_FIELD\_00070 (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_FIELD\_00070 (Tip Content)
+      - 200
+        - `STT_PT_Talk`: 27\_80\_466\_200\_\*\_\*
+
+## (280) Template [A Reunion Across Time] {Main Story} <a id="280"></a>
+ Cutscenes
+  - `TBD`
+
+ Dialog
+  - `TBD`
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
+
         - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
         - `STT_PT_Talk`: PT\_TALK\_TXT\_
         - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
           - (Collected some items)
           - (Collected all items)
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_ (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_ (Tip Content)
+
+## (281) Locate Lyriol! [A Reunion Across Time] {Main Story} <a id="281"></a>
+ Cutscenes
+  - `TBD`
+
+ Dialog
+  - `TBD`
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
+
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
+          - (Collected some items)
+          - (Collected all items)
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_ (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_ (Tip Content)
+
+## (282) Template [A Reunion Across Time] {Main Story} <a id="282"></a>
+ Cutscenes
+  - `TBD`
+
+ Dialog
+  - `TBD`
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
+
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
+          - (Collected some items)
+          - (Collected all items)
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_ (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_ (Tip Content)
 
  ## (286) Like A Guiding Light [Level Cap Increase] {Super Useful} <a id="286"></a>
  Cutscenes
