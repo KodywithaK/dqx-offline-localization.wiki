@@ -1,10 +1,16 @@
 <details><summary><h1>Main Story</h1></summary>
 
+|Story Of \_|Type|
+|:---------:|:---------:|
+|[Ethene](#story-of-ethene)|Prologue|
+|[Gatara](#story-of-gatara)|Version 1|
+|[The Endgame of Eternity](#endgame-of-eternity)|Version 2|
+
 # Version 1
 
 ## Prologues
 
-### Story of Ethene Village [Prologue] {Main Story}
+### Story of Ethene Village [Prologue] {Main Story} <a id="story-of-ethene"></a>
   Cutscenes
   - `eventTextCsA11Client.win32`
 
@@ -107,7 +113,7 @@
 ---
 ## Key Emblems
 
-## Story of Gatara [Key Emblem - Yellow] {Main Story}
+## Story of Gatara [Key Emblem - Yellow] {Main Story} <a id="story-of-gatara"></a>
  Cutscenes
   - `eventTextCsD21Client.win32`
 
@@ -974,6 +980,51 @@
 
  Dialog
   - TBD
+
+## The Endgame of Eternity <a id="endgame-of-eternity"></a>
+ Cutscenes
+  - `eventTextCsS92Client.win32`
+
+ Dialog
+  - `eventTextIeR6HikaTmplrServer.win32` (Temple of Light)
+  - `eventTextIeR6JadoDungfServer.win32` (Cave of Creation)
+  - `eventTextIeR4MagnDungrServer.win32` (Phantom Palace)
+  - `eventTextIeR6YukyEtenrServer.win32` (Yucky Ethene)
+  - `eventTextIeR6YukyCasirServer.win32` (Yucky Casino)
+  - `eventTextIeR6YukyHarlrServer.win32` (Yucky Mysterious Isle)
+
+ The Story So Far
+  - `(0/)` `STT_CareerStoryVer2`: SYSTXT\_CAREER\_STORY\_
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
+
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_110\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_111\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_112\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_118\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_120\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_150\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_160\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_161\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_163\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_165\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_166\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_167\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_168\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_200\_\*\_\*
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_200\_\*\_\*\_flag10035 (Visit Sage's Office)
+
+
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
+          - (Collected some items)
+          - (Collected all items)
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_ (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_ (Tip Content)
+
+
 
 </details>
 
@@ -2994,10 +3045,13 @@ REPLACE:
 
 ## (281) Locate Lyriol! [A Reunion Across Time] {Main Story} <a id="281"></a>
  Cutscenes
-  - `TBD`
+  - `eventTextCsMq20252Client.win32`
 
  Dialog
-  - `TBD`
+  - `eventTextIeR6SureFldrServer.win32` (Surea Coast - Isshou's House)
+  - `eventTextIeR2GranTownrServer.win32` (Gran Zedora Castle Town - Houses)
+  - `eventTextIeR6NaruTownrServer.win32` (Nalbia)
+  - `eventTextIeR7MadeTwn2rServer.win32` (Made Island)
 
  The Story So Far
   - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
@@ -3012,7 +3066,41 @@ REPLACE:
         - `STT_Tips_Category`: TITLE\_ID\_TIPS\_ (Tip Title)
         - `STT_Tips_Content`: Content\_ID\_TIPS\_ (Tip Content)
 
-## (282) Template [A Reunion Across Time] {Main Story} <a id="282"></a>
+## (282) A Gift From The Past [A Reunion Across Time] {Main Story} <a id="282"></a>
+ Cutscenes
+  - `eventTextCsMq20253Client.win32`
+  - `eventTextCsS92Client.win32` (T. Ethene - Underground)
+
+ Dialog
+  - `eventTextIeR6EtenTownrServer.win32` (T. Ethene Village)
+  - `eventTextIeR6SureFldrServer.win32` (Surea Coast - Isshou's House)
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_025\_3
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_MQ\_025\_3\_\*
+      - 000, 005
+      - 010
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_83\_469\_10\_\*\_\*
+      - 020
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_83\_469\_20\_\*\_\*
+      - 030
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_83\_469\_30\_\*\_\*
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_KAZENOSINJYU (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_KAZENOSINJYU (Item usage)
+      - 050
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_83\_469\_50\_\*\_\*
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_KAGAYAKUTENSUNOHANA (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_KAGAYAKUTENSUNOHANA (Item usage)
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_\* (Item description)
+          - ANEKARANOTEGAMI, ANIKARANOTEGAMI, IMOUTOKARANOTEGAMI, OTOUTOKARANOTEGAMI
+          - KAKOKARANOTEGAMI_ANE, KAKOKARANOTEGAMI_ANI, KAKOKARANOTEGAMI_IMOUTO, KAKOKARANOTEGAMI_OTOUTO
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_\* (Item usage)
+          - ANEKARANOTEGAMI, ANIKARANOTEGAMI, IMOUTOKARANOTEGAMI, OTOUTOKARANOTEGAMI
+          - KAKOKARANOTEGAMI_ANE, KAKOKARANOTEGAMI_ANI, KAKOKARANOTEGAMI_IMOUTO, KAKOKARANOTEGAMI_OTOUTO
+      - 200
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_90\_\*\_\*
+
+## (283) The Man Who Lived [A Kingdom Revived] {Sub Story} <a id="283"></a>
  Cutscenes
   - `TBD`
 
@@ -3020,8 +3108,48 @@ REPLACE:
   - `TBD`
 
  The Story So Far
-  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
-    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_AQ\_019\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_AQ\_019\_1\_\*
+
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
+          - (Collected some items)
+          - (Collected all items)
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_ (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_ (Tip Content)
+
+## (284) The Man Who Became Hope [A Kingdom Revived] {Sub Story} <a id="284"></a>
+ Cutscenes
+  - `TBD`
+
+ Dialog
+  - `TBD`
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_AQ\_019\_2
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_AQ\_019\_2\_\*
+
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
+          - (Collected some items)
+          - (Collected all items)
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_ (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_ (Tip Content)
+
+## (284) The Man Who Realized Truth [A Kingdom Revived] {Sub Story} <a id="284"></a>
+ Cutscenes
+  - `TBD`
+
+ Dialog
+  - `TBD`
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_AQ\_019\_3
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_AQ\_019\_3\_\*
 
         - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
