@@ -3190,6 +3190,32 @@ REPLACE:
           - 07909
       - 090, 200
 
+## (287) Winner! Dream Zoomstone [A Special Stone For You] {Useful} <a id="287"></a>
+ Cutscenes
+  - `n/a`
+
+ Dialog
+  - `eventTextIeR2GranTownrServer.win32` (T. Gran Zedora Kingdom - Inn)
+  - `eventTextIeR2RnksJimurServer.win32` (T. Gran Zedora Kingdom - Lynx's Office)
+  - `eventTextIeR4CeleFldrServer.win32` (T. Celedot Mountain Pass)
+  - `eventTextIeG1RendTownServer.win32` (Port Lendor)
+    - 165947, 165948
+
+ The Story So Far
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_138\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_138\_1\_\*
+      - 000, 005, 010, 020
+      - 030
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_RURAMUUNSOU (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_RURAMUUNSOU (Item usage)
+      - 040
+        - `STT_EventMonsterName_2nd`: KQ\_138\_1
+      - 050, 060, 070
+      - 200
+        - `STT_Quest_PerticularReward`: TEXT\_QUESTPARTICULARREWARD\_KQ\_138\_1
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_FIELD\_00031 (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_FIELD\_00031 (Tip Content)
+
 <hr>
 
 </details>
