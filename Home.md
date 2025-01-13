@@ -1,16 +1,22 @@
 <details><summary><h1>Main Story</h1></summary>
 
-|Story Of \_|Type|
-|:---------:|:---------:|
-|[Ethene](#story-of-ethene)|Prologue|
-|[Gatara](#story-of-gatara)|Version 1|
-|[The Endgame of Eternity](#endgame-of-eternity)|Version 2|
+|Type|Story Of \_||
+|:---------:|:---------:|:---------:|
+|Prologue||
+||[Ethene](#story-of-ethene)||
+||[Agrani](#agrani)||
+||[Tsuskul Village](#tsuskul-village)||
+||[Rangao Village](#rangao-village)||
+||[ Village](#pukulett-village)||
+||[Leen Village](#leen-village)||
+|Version 1||
+||[Gatara](#story-of-gatara)||
+|Version 2||
+||[The Endgame of Eternity](#endgame-of-eternity)||
 
-# Version 1
+# Prologues
 
-## Prologues
-
-### Story of Ethene Village [Prologue] {Main Story} <a id="story-of-ethene"></a>
+## Story of Ethene Village [Prologue] {Main Story} <a id="story-of-ethene"></a>
   Cutscenes
   - `eventTextCsA11Client.win32`
 
@@ -45,12 +51,37 @@
 
 </details>
 
-### Story of Tsusukul Village [Prologue - Elf] {Main Story}
+## Story of Agrani [Prologue - Dwarf] {Main Story} <a id="agrani"></a>
+ Cutscenes
+  - `TBD`
+
+ Dialog
+  - `TBD`
+
+ The Story So Far
+  - `(0/)` `STT_CareerStoryVer2`: SYSTXT\_CAREER\_STORY\_
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
+
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
+          - (Collected some items)
+          - (Collected all items)
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_ (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_ (Tip Content)
+
+<details><summary>The Story So Far</summary>
+
+</details>
+
+## Story of Tsuskul Village [Prologue - Elf] {Main Story} <a id="tsuskul-village"></a>
   Cutscenes
   - `eventTextCsAq10011Client.win32`
 
   Dialog
-  - `eventTextIeE1TuskTownServer.win32` (Tsusukul Village)
+  - `eventTextIeE1TuskTownServer.win32` (Tsuskul Village)
 
 <details><summary>The Story So Far</summary>
 
@@ -77,12 +108,12 @@
 
 </details>
 
-## Story of Rangao Village [Prologue - Ogre] {Main Story}
+## Story of Rangao Village [Prologue - Ogre] {Main Story} <a id="rangao-village"></a>
  Cutscenes
   - `eventTextCsO11Client.win32`
 
  Dialog
-  - `eventTextIeO1RangTownServer.win32`
+  - `eventTextIeO1RangTownServer.win32` (Rangao Village)
 
 <details><summary>The Story So Far</summary>
 
@@ -96,7 +127,32 @@
 
 </details>
 
-## Story of Leen Village [Prologue - Weddie] {Main Story}
+## Story of Pukulett Village [Prologue - Pukulipo] {Main Story} <a id="pukulett-village"></a>
+ Cutscenes
+  - `TBD`
+
+ Dialog
+  - `TBD`
+
+ The Story So Far
+  - `(0/)` `STT_CareerStoryVer2`: SYSTXT\_CAREER\_STORY\_
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
+
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+        - `STT_PT_Talk`: PT\_TALK\_TXT\_
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
+          - (Collected some items)
+          - (Collected all items)
+        - `STT_Tips_Category`: TITLE\_ID\_TIPS\_ (Tip Title)
+        - `STT_Tips_Content`: Content\_ID\_TIPS\_ (Tip Content)
+
+<details><summary>The Story So Far</summary>
+
+</details>
+
+## Story of Leen Village [Prologue - Weddie] {Main Story} <a id="leen-village"></a>
  Cutscenes
   - `eventTextCsW11Client.win32`
 
@@ -111,7 +167,8 @@
 </details>
 
 ---
-## Key Emblems
+
+# Version 1
 
 ## Story of Gatara [Key Emblem - Yellow] {Main Story} <a id="story-of-gatara"></a>
  Cutscenes
@@ -1014,7 +1071,6 @@
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_200\_\*\_\*
         - `STT_PT_Talk`: PT\_TALK\_TXT\_27\_200\_\*\_\*\_flag10035 (Visit Sage's Office)
 
-
         - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ (Item description)
         - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
         - `STT_PT_Talk`: PT\_TALK\_TXT\_
@@ -1023,8 +1079,6 @@
           - (Collected all items)
         - `STT_Tips_Category`: TITLE\_ID\_TIPS\_ (Tip Title)
         - `STT_Tips_Content`: Content\_ID\_TIPS\_ (Tip Content)
-
-
 
 </details>
 
