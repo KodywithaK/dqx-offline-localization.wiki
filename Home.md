@@ -3,51 +3,74 @@
 |Type|Story Of \_||
 |:---------:|:---------:|:---------:|
 |Prologue||
-||[Ethene](#story-of-ethene)||
+||[Ethene](#ethene)||
 ||[Agrani](#agrani)||
 ||[Tsuskul Village](#tsuskul-village)||
 ||[Rangao Village](#rangao-village)||
 ||[ Village](#pukulett-village)||
 ||[Leen Village](#leen-village)||
 |Version 1||
-||[Gatara](#story-of-gatara)||
+||[Gatara](#gatara)||
 |Version 2||
 ||[The Endgame of Eternity](#endgame-of-eternity)||
 
+<!--
+## Story of Template [Series] {Story Type} <a id="story-of-"></a>
+  Cutscenes
+    - TBD
+  Dialog
+    - TBD ()
+
+  <details><summary>The Story So Far</summary>
+
+    - `SYSTXT_(CAREER_STORY|LOADING_ARASUJI)_ _*`
+      - TBD
+
+    - `STT_QuestListName`:
+      - `STT_QuestListDetail`:
+        - `STT_DaijinamonoItem`: (Item description)
+        - `STT_UIDouguSys`: (Item usage)
+        - `STT_PT_Talk`:
+      - `STT_Quest_ItemGet`:
+        - (Collected some items)
+        - (Collected all items)
+
+  </details>
+
+-->
+
 # Prologues
 
-## Story of Ethene Village [Prologue] {Main Story} <a id="story-of-ethene"></a>
+## Story of Ethene Village [Prologue - Human] {Main Story} <a id="ethene"></a>
   Cutscenes
   - `eventTextCsA11Client.win32`
 
   Dialog
   - `eventTextIeRpEtenTownServer.win32` (Ethene Village)
   - `eventTextIeRpHaguFldServer.win32` (Nameless Field)
+  - `eventTextSysWldrencServer.win32` (Nameless Field - Signs)
   - `eventTextIeRpKiyoDungServer.win32` (Dungeon)
   - `eventTextIeRpHikaRaceServer.win32` (Realm of Resurrection)
 
-<details><summary>The Story So Far</summary>
+  <details><summary>The Story So Far</summary>
 
-  - `STT_QuestListName`:
-    - `STT_QuestListDetail`:
-      - `STT_DaijinamonoItem`: (Item description)
-      - `STT_UIDouguSys`: (Item usage)
-      - `STT_PT_Talk`:
-    - `STT_Quest_ItemGet`:
-      - (Collected some items)
-      - (Collected all items)
-
--  `STT_CareerStoryVer1`:`SYSTXT_(CAREER_STORY|LOADING_ARASUJI)_ATH1_*`
-    - `001` (01/10)
-    - `002` (02/10)
-    - `003` (03/10)
-    - `004` (04/10)
-    - `005` (05/10)
-    - `007` (06/10)
-    - `008` (07/10)
-    - `012` (08/10)
-    - `013` (09/10)
-    - `014` (10/10)
+  - `SYSTXT_(CAREER_STORY|LOADING_ARASUJI)_ATH1_*`
+    - 001, 002
+    - 003
+      - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_HOSHIDOKUKES(H)ISOU (Item description)
+      - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_HOSHIDOKUKES(H)ISOU (Item usage)
+      - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_HUKAHUKANOMOMIGARA (Item description)
+      - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_HUKAHUKANOMOMIGARA (Item usage)
+    - 004, 005, 006
+    - 007
+      - `STT_BattleEquipItem`: NAME\_ID\_ITEM\_EQUIP\_HELM\_GOKIGENNABOUSHI
+    - 008
+    - 009
+    - 010
+    - 011
+    - 012
+    - 013
+    - 014
 
 </details>
 
@@ -170,7 +193,7 @@
 
 # Version 1
 
-## Story of Gatara [Key Emblem - Yellow] {Main Story} <a id="story-of-gatara"></a>
+## Story of Gatara [Key Emblem - Yellow] {Main Story} <a id="gatara"></a>
  Cutscenes
   - `eventTextCsD21Client.win32`
 
