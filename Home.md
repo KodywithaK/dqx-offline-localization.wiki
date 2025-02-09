@@ -1214,14 +1214,26 @@ REPLACE:
           - (6th tomb)
 -->
 
- ## (001) Love & Trust Depository {Super Useful} <a id="001"></a>
+## (001) Love & Trust Gold Bank {Super Useful} <a id="001"></a>
+ Cutscenes
+  - `n/a`
+
  Dialog
   - `eventTextSysQuestsServer.win32`
-    - 43979
+    - 43979‒44001
 
  The Story So Far
-  - `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_001_1
-  - `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_001_1_10_2
+  - `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_001\_1
+    - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_001\_1\_\*
+      - 000, 005
+      - 010
+        - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_Comp\_KQ\_001\_1\_10\_2 (Collected all items)
+      - 020
+        - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_KIRAMEKIINKU (Item description)
+        - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_KIRAMEKIINKU (Item usage)
+      - 200
+        - `STT_Quest_PerticularReward`: TEXT\_QUESTPARTICULARREWARD\_KQ\_001\_1
+        - `STT_SystemQuest`: SYSTXT\_QUEST\_06010
 
  ## (002) Welcome to the Adventurers' Tavern! {Super Useful} <a id="002"></a>
  Dialog
