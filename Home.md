@@ -1375,16 +1375,13 @@ Dialog
 The Story So Far
 
 - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_KQ_007_1
-
   - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_KQ_007_1\_\*
-
     - 000, 005
     - 015
     - 200
-
       - `STT_Quest_PerticularReward`: TEXT_QUESTPARTICULARREWARD_KQ_007_1
       - `STT_SystemQuest`: SYSTXT_QUEST_06018
-
+    - TBD
       - `STT_Quest_ItemGet`: SYSTEXT_GetItemText\_ (Collected all items)
       - `STT_DaijinamonoItem`: \*\_ID_ITEM_DAIJINAMONO\_ (Item description)
       - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO\_ (Item usage)
@@ -1403,21 +1400,16 @@ Dialog
 The Story So Far
 
 - `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_KQ_005_1
-
   - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_KQ_005_1\_\*
-
     - 000, 005
     - 010
     - 020
     - 200
-
       - `STT_Quest_PerticularReward`: TEXT_QUESTPARTICULARREWARD_KQ_005_1
-
+    - TBD
       - `STT_DaijinamonoItem`: \*\_ID_ITEM_DAIJINAMONO\_ (Item description)
       - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO\_ (Item usage)
-
       - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_KQ_005_1_10 (Collected all items)
-
       - `STT_Tips_Category`: TITLE_ID_TIPS\_ (Tip Title)
       - `STT_Tips_Content`: Content_ID_TIPS\_ (Tip Content)
 
