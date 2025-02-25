@@ -3777,32 +3777,23 @@ The Story So Far
     - 200
       - `STT_PT_Talk`: PT_TALK_TXT_27_90\_\*\_\*
 
-## (283) The Man Who Lived [A Kingdom Revived] {Sub Story} <a id="283"></a>
+## (283) The Man Who Lived [The Revived Kingdom] {Sub Story} <a id="283"></a>
 
 Cutscenes
 
-- `TBD`
+- `eventTextCsAq20191Client.win32`
 
 Dialog
 
-- `TBD`
+- `eventTextIeR2GranCastfServer.win32` (F. Gran Zedora Castle)
 
 The Story So Far
 
-- `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_AQ_019_1
+- `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_AQ\_019\_1
+  - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_AQ\_019\_1\_\*
+    - 000, 005, 010, 020, 030, 200
 
-  - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_AQ_019_1\_\*
-
-    - `STT_DaijinamonoItem`: \*\_ID_ITEM_DAIJINAMONO\_ (Item description)
-    - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO\_ (Item usage)
-    - `STT_PT_Talk`: PT_TALK_TXT\_
-    - `STT_Quest_ItemGet`: SYSTEXT_GetItemText\_
-      - (Collected some items)
-      - (Collected all items)
-    - `STT_Tips_Category`: TITLE_ID_TIPS\_ (Tip Title)
-    - `STT_Tips_Content`: Content_ID_TIPS\_ (Tip Content)
-
-## (284) The Man Who Became Hope [A Kingdom Revived] {Sub Story} <a id="284"></a>
+## (284) The Man Who Became Hope [The Revived Kingdom] {Sub Story} <a id="284"></a>
 
 Cutscenes
 
@@ -3827,7 +3818,7 @@ The Story So Far
     - `STT_Tips_Category`: TITLE_ID_TIPS\_ (Tip Title)
     - `STT_Tips_Content`: Content_ID_TIPS\_ (Tip Content)
 
-## (284) The Man Who Realized Truth [A Kingdom Revived] {Sub Story} <a id="284"></a>
+## (284) The Man Who Realized Truth [The Revived Kingdom] {Sub Story} <a id="284"></a>
 
 Cutscenes
 
