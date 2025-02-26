@@ -1280,20 +1280,20 @@ Dialog
 
 The Story So Far
 
-- `(0/)` `STT_CareerStoryVer2`: SYSTXT_CAREER_STORY\_
-- `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME\_
+- `(0/)` `STT_CareerStoryVer2`: SYSTXT\_CAREER\_STORY\_
+- `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_
 
-  - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME\_
+  - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_
 
-    - `STT_DaijinamonoItem`: \*\_ID_ITEM_DAIJINAMONO\_ (Item description)
-    - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO\_ (Item usage)
-    - `STT_PT_Talk`: PT_TALK_TXT\_
-    - `STT_Quest_ItemGet`: SYSTEXT_GetItemText\_
+    - `STT_DaijinamonoItem`: \*\_ID\_ITEM_DAIJINAMONO\_ (Item description)
+    - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ (Item usage)
+    - `STT_PT_Talk`: PT\_TALK\_TXT\_
+    - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_
       - (Collected some items)
       - (Collected all items)
-    - `STT_Tips_Category`: TITLE_ID_TIPS\_ (Tip Title)
-    - `STT_Tips_Content`: Content_ID_TIPS\_ (Tip Content)
-    - `STT_Quest_PerticularReward`: TEXT_QUESTPARTICULARREWARD\_
+    - `STT_Tips_Category`: TITLE\_ID\_TIPS\_ (Tip Title)
+    - `STT_Tips_Content`: Content\_ID\_TIPS\_ (Tip Content)
+    - `STT_Quest_PerticularReward`: TEXT\_QUESTPARTICULARREWARD\_
 
 <!--
 ## (XXX) Pyramid <a id="Pyramid"></a>
@@ -3797,26 +3797,21 @@ The Story So Far
 
 Cutscenes
 
-- `TBD`
+- `eventTextCsAq20192Client.win32`
 
 Dialog
 
-- `TBD`
+- `eventTextIeR2GranCastfServer.win32` (F. Gran Zedora Castle)
+- `eventTextIeR2GranTownfServer.win32` (F. Gran Zedora Kingdom)
 
 The Story So Far
 
-- `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_AQ_019_2
-
-  - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_AQ_019_2\_\*
-
-    - `STT_DaijinamonoItem`: \*\_ID_ITEM_DAIJINAMONO\_ (Item description)
-    - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO\_ (Item usage)
-    - `STT_PT_Talk`: PT_TALK_TXT\_
-    - `STT_Quest_ItemGet`: SYSTEXT_GetItemText\_
-      - (Collected some items)
-      - (Collected all items)
-    - `STT_Tips_Category`: TITLE_ID_TIPS\_ (Tip Title)
-    - `STT_Tips_Content`: Content_ID_TIPS\_ (Tip Content)
+- `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_AQ\_019\_2
+  - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_AQ\_019\_2\_\*
+    - 000, 005, 010, 015, 016, 020
+    - 030, 043
+      - `STT_BattleMonsterName`: ID\_MONSTER\_NAME\_14504
+    - 050, 200
 
 ## (284) The Man Who Realized Truth [The Revived Kingdom] {Sub Story} <a id="284"></a>
 
