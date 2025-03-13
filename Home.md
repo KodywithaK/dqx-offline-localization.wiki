@@ -1370,21 +1370,19 @@ Cutscenes
 Dialog
 
 - `eventTextSysQuestsServer.win32`
-  - 61924-
+  - 61924-38
 
 The Story So Far
 
-- `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_KQ_007_1
-  - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_KQ_007_1\_\*
+- `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_007\_1
+  - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_007\_1\_\*
     - 000, 005
     - 015
+      - `STT_CommonItem`: NAME\_ID\_ITEM\_MATERIAL\_SAEZURINOMITU
+      - `STT_UIDouguSys`: ID\_TEXT\_DOUGUBUKURO\_UNUSEABLE\_NOTARGET\_2\_TOONE (item usage)
     - 200
-      - `STT_Quest_PerticularReward`: TEXT_QUESTPARTICULARREWARD_KQ_007_1
-      - `STT_SystemQuest`: SYSTXT_QUEST_06018
-    - TBD
-      - `STT_Quest_ItemGet`: SYSTEXT_GetItemText\_ (Collected all items)
-      - `STT_DaijinamonoItem`: \*\_ID_ITEM_DAIJINAMONO\_ (Item description)
-      - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO\_ (Item usage)
+      - `STT_Quest_PerticularReward`: TEXT\_QUESTPARTICULARREWARD\_KQ\_007\_1
+      - `STT_SystemQuest`: SYSTXT\_QUEST\_06018
 
 ## (003) Travel Concierge {Super Useful} <a id="003"></a>
 
