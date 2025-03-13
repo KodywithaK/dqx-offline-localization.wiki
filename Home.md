@@ -1393,26 +1393,20 @@ Cutscenes
 Dialog
 
 - `eventTextSysQuestsServer.win32`
-  - 48565-
+  - 48561-88
 
 The Story So Far
 
-- `STT_QuestListName`: SYSTEXT_QUESTLIST_NAME_KQ_005_1
-  - `STT_QuestListDetail`: SYSTEXT_QUESTLIST_NAME_KQ_005_1\_\*
+- `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_005\_1
+  - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_005\_1\_\*
     - 000, 005
     - 010
+      - `STT_Quest_ItemGet`: SYSTEXT\_GetItemText\_KQ\_005\_1\_10 (Collected all items)
     - 020
+      - `STT_DaijinamonoItem`: \*\_ID\_ITEM\_DAIJINAMONO\_ASUTORUNIUMU (Item description)
+      - `STT_UIDouguSys`: ID\_TEXT\_DAIJINAMONO\_ASUTORUNIUMU (Item usage)
     - 200
-      - `STT_Quest_PerticularReward`: TEXT_QUESTPARTICULARREWARD_KQ_005_1
-    - TBD
-      - `STT_DaijinamonoItem`: \*\_ID_ITEM_DAIJINAMONO\_ (Item description)
-      - `STT_UIDouguSys`: ID_TEXT_DAIJINAMONO\_ (Item usage)
-      - `STT_Quest_ItemGet`: SYSTEXT_GetItemText_KQ_005_1_10 (Collected all items)
-      - `STT_Tips_Category`: TITLE_ID_TIPS\_ (Tip Title)
-      - `STT_Tips_Content`: Content_ID_TIPS\_ (Tip Content)
-
-AFTER_BATTLE_KQ_005_1_A1
-AFTER_BATTLE_KQ_005_1_B1
+      - `STT_Quest_PerticularReward`: TEXT\_QUESTPARTICULARREWARD\_KQ\_005\_1
 
 ## (004) Put Your Feelings Into Flowers {Sub Story} <a id="004"></a>
 
