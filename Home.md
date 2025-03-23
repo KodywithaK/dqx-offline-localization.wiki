@@ -1500,19 +1500,45 @@ The Story So Far
       - `STT_Syougou`:NAME_SYOUGOU_ITEM_COUNT_03
     - 200
 
-## (014) Stubborn Craftsman's Son [Rumored Item Bag Workshop] {Super Useful} <a id="014"></a>
+## (014) The Stubborn Craftsman's Son [Rumored Item Bag Workshop] {Super Useful} <a id="014"></a>
+
+Cutscenes
+
+- `n/a`
 
 Dialog
 
 - `eventTextIeW2JureIdo1Server.win32` (Julet - Well)
+- `STT_SystemQuest`:SYSTXT\_QUEST\_06011 (particular reward in message box)
+
 
 The Story So Far
 
-- `STT_QuestListName`:SYSTEXT_QUESTLIST_NAME_KQ_002_1
-- `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_002_1_10_1
-- `STT_Quest_ItemGet`:SYSTEXT_GetItemText_Comp_KQ_002_1_10_2
-- `STT_Quest_ItemGet`:SYSTEXT_GetItemText_BattleFin_KQ_002_1_10
-- `STT_Quest_PerticularReward`:TEXT_QUESTPARTICULARREWARD_KQ_002_1
+- `STT_QuestListName`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_002\_1
+  - `STT_QuestListDetail`: SYSTEXT\_QUESTLIST\_NAME\_KQ\_002\_1\_\*
+    - 000
+      - `STT_NpcInfo`:NAME\_NPC\_00924 (Tote)
+    - 010
+      - `STT_BattleMonsterName`: 
+        - ID\_MONSTER\_NAME\_02201
+        - ID\_MONSTER\_NAME\_07800
+      - `STT_Quest_ItemGet`:
+        - SYSTEXT\_GetItemText\_Comp\_\*:
+          - KQ\_002\_1\_10\_1 (Collected item #1)
+          - KQ\_002\_1\_10\_2 (Collected item #2)
+        - SYSTEXT\_GetItemText\_BattleFin\_KQ\_002\_1\_10 (Collected all items)
+      - `STT_Quest_AfterBattle`:
+        - AFTER\_BATTLE\_KQ\_002\_1\_A1 (Unused?)
+        - AFTER\_BATTLE\_KQ\_002\_1\_B1 (Unused?)
+    - 020
+      - `STT_DaijinamonoItem`: 
+        - \*\_ID\_ITEM\_DAIJINAMONO\_OTOKAGENOKAWA (Item description)
+        - \*\_ID\_ITEM\_DAIJINAMONO\_NAMESIEKISU (Item description)
+      - `STT_UIDouguSys`:
+        - \_ID\_TEXT\_DAIJINAMONO\_OTOKAGENOKAWA (Item usage)
+        - \_ID\_TEXT\_DAIJINAMONO\_NAMESIEKISU (Item usage)
+    - 030, 200
+      - `STT_Quest_PerticularReward`:TEXT\_QUESTPARTICULARREWARD\_KQ\_002\_1
 
 ## (016) Pit-A-Pat Steam Incident {Useful} <a id="016"></a>
 
